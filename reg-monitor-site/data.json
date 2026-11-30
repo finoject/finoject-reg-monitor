@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:51:46.850Z",
+  "generatedAt": "2026-11-30T06:23:00.956Z",
   "items": [
     {
       "agency": "金融庁",
@@ -15,6 +15,22 @@
         "問合せは企画市場局信用課（電話0570-016811または03-5251-6811）で受け付け、平日10時～17時対応。"
       ],
       "aiSumV": 3
+    },
+    {
+      "agency": "日本証券業協会",
+      "title": "会員における複雑な仕組債の取扱状況等を公表しました。",
+      "url": "https://www.jsda.or.jp/shiryoshitsu/toukei/shikumisai.html",
+      "date": "2026-11-30",
+      "detectedAt": "2026-11-30T06:23:00.956Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "複雑な仕組債の取扱状況等について2023年7月から2026年3月までの統計データをExcel形式で公表し、会員各社の取扱状況を明示した。",
+        "日本証券業協会の会員各社は公表されたデータを参照し、自社の複雑な仕組債取扱状況を把握・確認すべき。",
+        "2026年5月29日付で日本証券業協会が統計・調査報告書として公表、業協会の監督下にある会員における複雑仕組債の継続的な監視に関わる。"
+      ],
+      "aiSumV": 3,
+      "updated": true,
+      "enriched": "2026-11-30T06:23:07.817Z"
     },
     {
       "agency": "日本銀行",
@@ -20502,21 +20518,6 @@
       "aiSumV": 3
     },
     {
-      "agency": "日本証券業協会",
-      "title": "会員における複雑な仕組債の取扱状況等を公表しました。",
-      "url": "https://www.jsda.or.jp/shiryoshitsu/toukei/shikumisai.html",
-      "date": "2026-05-29",
-      "detectedAt": "2026-06-15T04:55:51.471Z",
-      "enriched": "2026-06-19T06:02:13.107Z",
-      "enrichV": 2,
-      "aiSummary": [
-        "複雑な仕組債の取扱状況等について2023年7月から2026年3月までの統計データをExcel形式で公表し、会員各社の取扱状況を明示した。",
-        "日本証券業協会の会員各社は公表されたデータを参照し、自社の複雑な仕組債取扱状況を把握・確認すべき。",
-        "2026年5月29日付で日本証券業協会が統計・調査報告書として公表、業協会の監督下にある会員における複雑仕組債の継続的な監視に関わる。"
-      ],
-      "aiSumV": 3
-    },
-    {
       "agency": "JVCEA",
       "title": "「新規暗号資産の販売に関する規則」等の一部改正（案）に関する意見公募手続きについて 、パブリックコメントを募集いたします。",
       "url": "https://jvcea.or.jp/information/pc/20260529-001/",
@@ -22076,6 +22077,12 @@
   "lawnews": {
     "323AC0000000025": [
       {
+        "title": "金融庁、BeyonBankに暗号資産交換業者の無登録営業で警告",
+        "url": "https://news.yahoo.co.jp/articles/c2e3a1ee42907e1f344fed92e736563fa558069f",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "仮想通貨の国際ハブ、国内市場に可能性と取引所幹部──「日本は大きな転換期」──世界的なデジタル資産拠点になり得るとバイナンスアジア責任者＝報道",
         "url": "https://news.yahoo.co.jp/articles/a0e4ede1bfa30dcfbfc4a8dd6d9916cd07e09754",
         "source": "Yahoo",
@@ -22102,18 +22109,18 @@
       {
         "title": "個人向け国債が「プラス」に。一部の法人や団体も買えるが、基本的な商品性はそのまま",
         "url": "https://news.yahoo.co.jp/articles/caef8009444d61ef3a1fe5450a3061486cc53c04",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "米中間選挙で勢力図はどう変わる？ 政治の揺れが生む、オンチェーン化「日本の勝ち筋」｜渡辺創太",
-        "url": "https://news.yahoo.co.jp/articles/f9b1ab0e7a33dd4c12e40239c294658798095c04",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "340CO0000000321": [
       {
+        "title": "金融庁、BeyonBankに暗号資産交換業者の無登録営業で警告",
+        "url": "https://news.yahoo.co.jp/articles/c2e3a1ee42907e1f344fed92e736563fa558069f",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "仮想通貨の国際ハブ、国内市場に可能性と取引所幹部──「日本は大きな転換期」──世界的なデジタル資産拠点になり得るとバイナンスアジア責任者＝報道",
         "url": "https://news.yahoo.co.jp/articles/a0e4ede1bfa30dcfbfc4a8dd6d9916cd07e09754",
         "source": "Yahoo",
@@ -22140,18 +22147,18 @@
       {
         "title": "個人向け国債が「プラス」に。一部の法人や団体も買えるが、基本的な商品性はそのまま",
         "url": "https://news.yahoo.co.jp/articles/caef8009444d61ef3a1fe5450a3061486cc53c04",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "米中間選挙で勢力図はどう変わる？ 政治の揺れが生む、オンチェーン化「日本の勝ち筋」｜渡辺創太",
-        "url": "https://news.yahoo.co.jp/articles/f9b1ab0e7a33dd4c12e40239c294658798095c04",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "419M60000002052": [
       {
+        "title": "金融庁、BeyonBankに暗号資産交換業者の無登録営業で警告",
+        "url": "https://news.yahoo.co.jp/articles/c2e3a1ee42907e1f344fed92e736563fa558069f",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "仮想通貨の国際ハブ、国内市場に可能性と取引所幹部──「日本は大きな転換期」──世界的なデジタル資産拠点になり得るとバイナンスアジア責任者＝報道",
         "url": "https://news.yahoo.co.jp/articles/a0e4ede1bfa30dcfbfc4a8dd6d9916cd07e09754",
         "source": "Yahoo",
@@ -22178,18 +22185,18 @@
       {
         "title": "個人向け国債が「プラス」に。一部の法人や団体も買えるが、基本的な商品性はそのまま",
         "url": "https://news.yahoo.co.jp/articles/caef8009444d61ef3a1fe5450a3061486cc53c04",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "米中間選挙で勢力図はどう変わる？ 政治の揺れが生む、オンチェーン化「日本の勝ち筋」｜渡辺創太",
-        "url": "https://news.yahoo.co.jp/articles/f9b1ab0e7a33dd4c12e40239c294658798095c04",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-kantoku-kinsho": [
       {
+        "title": "金融庁、BeyonBankに暗号資産交換業者の無登録営業で警告",
+        "url": "https://news.yahoo.co.jp/articles/c2e3a1ee42907e1f344fed92e736563fa558069f",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "仮想通貨の国際ハブ、国内市場に可能性と取引所幹部──「日本は大きな転換期」──世界的なデジタル資産拠点になり得るとバイナンスアジア責任者＝報道",
         "url": "https://news.yahoo.co.jp/articles/a0e4ede1bfa30dcfbfc4a8dd6d9916cd07e09754",
         "source": "Yahoo",
@@ -22216,12 +22223,6 @@
       {
         "title": "個人向け国債が「プラス」に。一部の法人や団体も買えるが、基本的な商品性はそのまま",
         "url": "https://news.yahoo.co.jp/articles/caef8009444d61ef3a1fe5450a3061486cc53c04",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "米中間選挙で勢力図はどう変わる？ 政治の揺れが生む、オンチェーン化「日本の勝ち筋」｜渡辺創太",
-        "url": "https://news.yahoo.co.jp/articles/f9b1ab0e7a33dd4c12e40239c294658798095c04",
         "source": "Yahoo",
         "date": ""
       }
@@ -22304,6 +22305,18 @@
     ],
     "429M60000002007": [
       {
+        "title": "バイナンスペイ・DKバンク・テザー、ブータンでUSDT決済拡大へ覚書締結",
+        "url": "https://news.yahoo.co.jp/articles/460572a402ef7a90aa9612bd2810265162c69098",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "ようやく動き出した米国SEC・CFTCの委員人事",
+        "url": "https://news.yahoo.co.jp/articles/655de385887cb2e6b859f30e01034b19bb9eb5d6",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "バイナンス、ブラジル中銀から為替業務の認可取得。現地法人で3つ目",
         "url": "https://news.yahoo.co.jp/articles/9e2ab5d841557e35c5137e779ce9f7f25c3cdd16",
         "source": "Yahoo",
@@ -22324,24 +22337,24 @@
       {
         "title": "バイナンス、ブータンで暗号資産事業の承認獲得 アジア進出の拠点",
         "url": "https://news.yahoo.co.jp/articles/2fe511223f53e43c8a44a49f025b62ff0b62b5fd",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "コインチェック、あす導入の「顧客資産の全売却」条項めぐり回答",
-        "url": "https://news.yahoo.co.jp/articles/1f3c7b82c72ee21ba81d366232639a1f3833272b",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "最高値から約95％下落、トランプ一族が支援する暗号資産WLFIが週末に価格半減",
-        "url": "https://news.yahoo.co.jp/articles/d0cb8e375d8eb50ab64580b23b90f55670791528",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-16": [
       {
+        "title": "バイナンスペイ・DKバンク・テザー、ブータンでUSDT決済拡大へ覚書締結",
+        "url": "https://news.yahoo.co.jp/articles/460572a402ef7a90aa9612bd2810265162c69098",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "ようやく動き出した米国SEC・CFTCの委員人事",
+        "url": "https://news.yahoo.co.jp/articles/655de385887cb2e6b859f30e01034b19bb9eb5d6",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "バイナンス、ブラジル中銀から為替業務の認可取得。現地法人で3つ目",
         "url": "https://news.yahoo.co.jp/articles/9e2ab5d841557e35c5137e779ce9f7f25c3cdd16",
         "source": "Yahoo",
@@ -22362,18 +22375,6 @@
       {
         "title": "バイナンス、ブータンで暗号資産事業の承認獲得 アジア進出の拠点",
         "url": "https://news.yahoo.co.jp/articles/2fe511223f53e43c8a44a49f025b62ff0b62b5fd",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "コインチェック、あす導入の「顧客資産の全売却」条項めぐり回答",
-        "url": "https://news.yahoo.co.jp/articles/1f3c7b82c72ee21ba81d366232639a1f3833272b",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "最高値から約95％下落、トランプ一族が支援する暗号資産WLFIが週末に価格半減",
-        "url": "https://news.yahoo.co.jp/articles/d0cb8e375d8eb50ab64580b23b90f55670791528",
         "source": "Yahoo",
         "date": ""
       }
@@ -22532,6 +22533,18 @@
     ],
     "505M60000002048": [
       {
+        "title": "バイナンス、香港株・ETF1000銘柄超を取扱へ。AI・決済機能も拡充",
+        "url": "https://news.yahoo.co.jp/articles/c65ce07e25c95994b61c4ffd2f5ae10162e79be7",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "バイナンスペイ・DKバンク・テザー、ブータンでUSDT決済拡大へ覚書締結",
+        "url": "https://news.yahoo.co.jp/articles/460572a402ef7a90aa9612bd2810265162c69098",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "ブラジルB3と6金融機関、レアル連動型ステーブルコイン「Open BRL」開発へ",
         "url": "https://news.yahoo.co.jp/articles/166a9b40a95da44b88ce2cddc8971a910fd0831f",
         "source": "Yahoo",
@@ -22552,24 +22565,24 @@
       {
         "title": "ビットコイン価格の回復にはUSDTの供給増加が必要＝CryptoQuant",
         "url": "https://news.yahoo.co.jp/articles/8842f90b478ee2a77868f82969fe93ddd08cc33e",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "Tether、半導体規制で急落したBitdeer株を安値で買い増し",
-        "url": "https://news.yahoo.co.jp/articles/130e06986bf9702cab9ae3ee414559df3c9dfb2f",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ビットコイン11月総括──細る買い手資金、短期保有者とクジラに広がる損失負担【エックスウィン】",
-        "url": "https://news.yahoo.co.jp/articles/25ac7fe9d728b3cd8967e706e7a8616e575a7e4d",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-17": [
       {
+        "title": "バイナンス、香港株・ETF1000銘柄超を取扱へ。AI・決済機能も拡充",
+        "url": "https://news.yahoo.co.jp/articles/c65ce07e25c95994b61c4ffd2f5ae10162e79be7",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "バイナンスペイ・DKバンク・テザー、ブータンでUSDT決済拡大へ覚書締結",
+        "url": "https://news.yahoo.co.jp/articles/460572a402ef7a90aa9612bd2810265162c69098",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "ブラジルB3と6金融機関、レアル連動型ステーブルコイン「Open BRL」開発へ",
         "url": "https://news.yahoo.co.jp/articles/166a9b40a95da44b88ce2cddc8971a910fd0831f",
         "source": "Yahoo",
@@ -22590,18 +22603,6 @@
       {
         "title": "ビットコイン価格の回復にはUSDTの供給増加が必要＝CryptoQuant",
         "url": "https://news.yahoo.co.jp/articles/8842f90b478ee2a77868f82969fe93ddd08cc33e",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "Tether、半導体規制で急落したBitdeer株を安値で買い増し",
-        "url": "https://news.yahoo.co.jp/articles/130e06986bf9702cab9ae3ee414559df3c9dfb2f",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ビットコイン11月総括──細る買い手資金、短期保有者とクジラに広がる損失負担【エックスウィン】",
-        "url": "https://news.yahoo.co.jp/articles/25ac7fe9d728b3cd8967e706e7a8616e575a7e4d",
         "source": "Yahoo",
         "date": ""
       }
