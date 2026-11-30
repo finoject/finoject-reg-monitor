@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T07:54:18.916Z",
+  "generatedAt": "2026-11-30T08:55:17.909Z",
   "items": [
     {
       "agency": "金融庁",
@@ -13,6 +13,51 @@
         "金融審議会の成長企業への資金供給在り方等WG第4回を令和8年12月4日9時00分～11時00分、中央合同庁舎第7号館13階で開催（オンライン併用）。",
         "一般傍聴席は設置せず、YouTubeでの配信により傍聴可能。会議後に議事録を金融庁ウェブサイトで公表。",
         "問合せは企画市場局信用課（電話0570-016811または03-5251-6811）で受け付け、平日10時～17時対応。"
+      ],
+      "aiSumV": 3
+    },
+    {
+      "agency": "日本銀行",
+      "title": "長期国債買入れ（利回り・価格入札方式）の四半期予定（2026年10～12月）［日程更新］",
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
+      "date": "2026-11-30",
+      "detectedAt": "2026-11-30T08:55:17.909Z",
+      "enriched": "2026-11-30T08:55:24.976Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "日本銀行が2026年10～12月の長期国債買入れ（利回り・価格入札方式）について、残存期間別に月間オファー金額と具体的なオファー日程を更新公表。1年超3年以下6,600億円、5年超10年以下6,100億円など計23,000億円。",
+        "国債市場参加者・オファー予定者は公表された日程（10月7日から12月23日まで）を確認し、市場動向に基づく日本銀行の回数変更可能性を留意しつつ対応。実際のオファー金額はオファー通知で確認要。",
+        "日本銀行金融市場局による2026年10～12月の四半期予定更新。次期1～3月分は2026年12月25日17時に公表予定。財務省の流動性供給入札実施日には原則としてオファーしない。"
+      ],
+      "aiSumV": 3
+    },
+    {
+      "agency": "日本取引所グループ",
+      "title": "[OSE,JPX総研]JPX日経インデックス400及びJPX日経中小型株指数の構成銘柄の除外について",
+      "url": "https://www.jpx.co.jp/news/6030/20261130-01.html",
+      "date": "2026-11-30",
+      "detectedAt": "2026-11-30T08:55:17.909Z",
+      "enriched": "2026-11-30T08:55:24.976Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "JPX日経インデックス400及びJPX日経中小型株指数から、整理銘柄に指定されたフューチャー（銘柄コード4722）を除外する。",
+        "指数先物取引及び指数オプション取引の取引者は、2026年12月4日算出分からの銘柄除外に対応する必要がある。",
+        "除外後の構成銘柄数が所定数（400及び200）を下回る場合、原則として翌年8月末の定期入替時まで補充を行わない。"
+      ],
+      "aiSumV": 3
+    },
+    {
+      "agency": "日本取引所グループ",
+      "title": "[東証]上場廃止等の決定：フューチャー（株）",
+      "url": "https://www.jpx.co.jp/news/1023/20261130-11.html",
+      "date": "2026-11-30",
+      "detectedAt": "2026-11-30T08:55:17.909Z",
+      "enriched": "2026-11-30T08:55:24.976Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "フューチャー株式会社（コード4722、プライム市場）が特定株主以外の株式を1株未満の端数とする株式併合を実施するため、有価証券上場規程第601条第1項第18号に該当して上場廃止と決定された。",
+        "整理銘柄指定期間は2026年11月30日から12月22日まで、上場廃止日は2026年12月23日であり、同社株式は12月1日以降、信用取引委託保証金等の代用有価証券から除外される。",
+        "東京証券取引所が本決定を公表し、速やかに上場廃止すべき事情が発生した場合は整理銘柄指定期間および上場廃止日を変更する可能性を留保している。"
       ],
       "aiSumV": 3
     },
@@ -22350,6 +22395,12 @@
     ],
     "429M60000002007": [
       {
+        "title": "ICEとOKXの合弁、トークン化株式の取引の場を開設──許可制のAMMで売買する仕組みと、発行体67社の異議【MCB FinTechカタログ通信】",
+        "url": "https://news.yahoo.co.jp/articles/eef141f3a0724d737e3074bccef40eb2e6925673",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "ビットコイン8週連続下落──S&P500との相関でファン氏の上院公聴会と年内最後の雇用統計に注目【価格分析】",
         "url": "https://news.yahoo.co.jp/articles/23a9f1e47ae0dd49a383a87b60e53072910f35c4",
         "source": "Yahoo",
@@ -22376,18 +22427,18 @@
       {
         "title": "暗号資産は「暗号を破らずに盗める」──AIを悪用する攻撃者は資金を動かす権限を狙う",
         "url": "https://news.yahoo.co.jp/articles/2b4d92e4636cb272cf876b9e757582dfc32a3cc3",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "バイナンス、ブータンで原則承認を取得。アジア事業拠点の設立へ",
-        "url": "https://news.yahoo.co.jp/articles/0df50a5b6735fafdd7b492efee86837c63153977",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-16": [
       {
+        "title": "ICEとOKXの合弁、トークン化株式の取引の場を開設──許可制のAMMで売買する仕組みと、発行体67社の異議【MCB FinTechカタログ通信】",
+        "url": "https://news.yahoo.co.jp/articles/eef141f3a0724d737e3074bccef40eb2e6925673",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "ビットコイン8週連続下落──S&P500との相関でファン氏の上院公聴会と年内最後の雇用統計に注目【価格分析】",
         "url": "https://news.yahoo.co.jp/articles/23a9f1e47ae0dd49a383a87b60e53072910f35c4",
         "source": "Yahoo",
@@ -22414,12 +22465,6 @@
       {
         "title": "暗号資産は「暗号を破らずに盗める」──AIを悪用する攻撃者は資金を動かす権限を狙う",
         "url": "https://news.yahoo.co.jp/articles/2b4d92e4636cb272cf876b9e757582dfc32a3cc3",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "バイナンス、ブータンで原則承認を取得。アジア事業拠点の設立へ",
-        "url": "https://news.yahoo.co.jp/articles/0df50a5b6735fafdd7b492efee86837c63153977",
         "source": "Yahoo",
         "date": ""
       }
@@ -22578,6 +22623,18 @@
     ],
     "505M60000002048": [
       {
+        "title": "流通量25億割れのJPYC、横浜銀行系から3億円を調達",
+        "url": "https://news.yahoo.co.jp/articles/c17b081e27ee740a319b16675056afe4172f6d15",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "ICEとOKXの合弁、トークン化株式の取引の場を開設──許可制のAMMで売買する仕組みと、発行体67社の異議【MCB FinTechカタログ通信】",
+        "url": "https://news.yahoo.co.jp/articles/eef141f3a0724d737e3074bccef40eb2e6925673",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "JPYC、横浜キャピタルから新株予約権付融資で3億円調達",
         "url": "https://news.yahoo.co.jp/articles/34ac347482bb3b82f5f7cac6f948ffd749acd7ae",
         "source": "Yahoo",
@@ -22598,24 +22655,24 @@
       {
         "title": "バイナンスペイ・DKバンク・テザー、ブータンでUSDT決済拡大へ覚書締結",
         "url": "https://news.yahoo.co.jp/articles/460572a402ef7a90aa9612bd2810265162c69098",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ブラジルB3と6金融機関、レアル連動型ステーブルコイン「Open BRL」開発へ",
-        "url": "https://news.yahoo.co.jp/articles/166a9b40a95da44b88ce2cddc8971a910fd0831f",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "バイナンス、香港株・ETF取引を開始へ-伝統的金融に事業拡大",
-        "url": "https://news.yahoo.co.jp/articles/cc2f6db4ff8d7f63cbeba14c64374568f9f48994",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-17": [
       {
+        "title": "流通量25億割れのJPYC、横浜銀行系から3億円を調達",
+        "url": "https://news.yahoo.co.jp/articles/c17b081e27ee740a319b16675056afe4172f6d15",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "ICEとOKXの合弁、トークン化株式の取引の場を開設──許可制のAMMで売買する仕組みと、発行体67社の異議【MCB FinTechカタログ通信】",
+        "url": "https://news.yahoo.co.jp/articles/eef141f3a0724d737e3074bccef40eb2e6925673",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "JPYC、横浜キャピタルから新株予約権付融資で3億円調達",
         "url": "https://news.yahoo.co.jp/articles/34ac347482bb3b82f5f7cac6f948ffd749acd7ae",
         "source": "Yahoo",
@@ -22636,18 +22693,6 @@
       {
         "title": "バイナンスペイ・DKバンク・テザー、ブータンでUSDT決済拡大へ覚書締結",
         "url": "https://news.yahoo.co.jp/articles/460572a402ef7a90aa9612bd2810265162c69098",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ブラジルB3と6金融機関、レアル連動型ステーブルコイン「Open BRL」開発へ",
-        "url": "https://news.yahoo.co.jp/articles/166a9b40a95da44b88ce2cddc8971a910fd0831f",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "バイナンス、香港株・ETF取引を開始へ-伝統的金融に事業拡大",
-        "url": "https://news.yahoo.co.jp/articles/cc2f6db4ff8d7f63cbeba14c64374568f9f48994",
         "source": "Yahoo",
         "date": ""
       }
