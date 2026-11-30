@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T06:23:00.956Z",
+  "generatedAt": "2026-11-30T07:54:18.916Z",
   "items": [
     {
       "agency": "金融庁",
@@ -13,6 +13,67 @@
         "金融審議会の成長企業への資金供給在り方等WG第4回を令和8年12月4日9時00分～11時00分、中央合同庁舎第7号館13階で開催（オンライン併用）。",
         "一般傍聴席は設置せず、YouTubeでの配信により傍聴可能。会議後に議事録を金融庁ウェブサイトで公表。",
         "問合せは企画市場局信用課（電話0570-016811または03-5251-6811）で受け付け、平日10時～17時対応。"
+      ],
+      "aiSumV": 3
+    },
+    {
+      "agency": "日本取引所グループ",
+      "title": "データホライゾン（3628）",
+      "url": "https://www.jpx.co.jp/markets/equities/suspended/index.html",
+      "date": "2026-11-30",
+      "detectedAt": "2026-11-30T07:54:18.916Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "サツドラホールディングス（3544）の株式について、公開買付に関する発表に伴い東京証券取引所が監理銘柄に指定し、2026年6月19日17時30分から17時55分まで売買を停止した。",
+        "投資者の投資判断に重大な影響を与えるおそれがある情報（公開買付、経営統合、第三者割当増資等）が生じた場合、当該上場会社は速やかに発表を行い、取引所に報告する必要がある。",
+        "東京証券取引所は重要情報開示時に売買停止措置を講じ、情報の周知徹底と市場の適正性維持を図る運用を継続している。"
+      ],
+      "aiSumV": 3,
+      "updated": true,
+      "enriched": "2026-11-30T07:54:26.065Z"
+    },
+    {
+      "agency": "日本取引所グループ",
+      "title": "[東証]監理銘柄（確認中）の指定：（株）データホライゾン",
+      "url": "https://www.jpx.co.jp/news/1023/20261130-12.html",
+      "date": "2026-11-30",
+      "detectedAt": "2026-11-30T07:54:18.916Z",
+      "enriched": "2026-11-30T07:54:26.065Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "(株)データホライゾン（グロース市場、コード3628）が監理銘柄（確認中）に指定され、2026年11月30日から上場廃止基準該当認定日まで指定される。",
+        "日本生命保険相互会社による公開買付け成立後、特定の者以外の株主の全株式を1株に満たない端数とする株式併合が実施されると上場廃止となるため、同取引所が上場廃止のおそれがあると認定。",
+        "指定理由は有価証券上場規程施行規則第604条第1項第24号に該当する株式併合決議に基づき、取引所が上場廃止基準該当認定まで監理銘柄（確認中）の状態で市場監視を継続する措置。"
+      ],
+      "aiSumV": 3
+    },
+    {
+      "agency": "日本取引所グループ",
+      "title": "[東証]新規上場の承認（ETF）：AmovaETF 日経商社株トップ10（アモーヴァ・アセットマネジメント）",
+      "url": "https://www.jpx.co.jp/news/1070/20261130.html",
+      "date": "2026-11-30",
+      "detectedAt": "2026-11-30T07:54:18.916Z",
+      "enriched": "2026-11-30T07:54:26.065Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "アモーヴァ・アセットマネジメント株式会社が運用する「AmovaETF 日経商社株トップ10」（コード717A）が東京証券取引所に新規上場することが2026年11月30日に承認された。",
+        "証券会社は本ETFを2026年12月18日（上場予定日）から全国で取扱い可能であり、特定口座での取扱いが可能となる。信託報酬は0.15%（税込0.165%）以内。",
+        "投資信託法施行令第12条第2号に規定する投資信託の受益証券であり、日経商社株トップ10指数に連動する指標連動型ETF。上場日の売買から成行売呼値・成行買呼値が可能。"
+      ],
+      "aiSumV": 3
+    },
+    {
+      "agency": "日本取引所グループ",
+      "title": "[JPX,東証]Japan–Southeast Asia Market Forum 2026の開催報告について",
+      "url": "https://www.jpx.co.jp/corporate/news/news-releases/0060/20261130-01.html",
+      "date": "2026-11-30",
+      "detectedAt": "2026-11-30T07:54:18.916Z",
+      "enriched": "2026-11-30T07:54:26.065Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "JPXと日本貿易振興機構（ジェトロ）がシンガポールで「Japan-Southeast Asia Market Forum 2026」を開催し、約500名超が来場、日本とアジア地域の経済・金融関係者が情報交換の場を構築。",
+        "海外企業・投資家に対し、基調講演・パネルディスカッション・ネットワーキングセッション等を通じ日本の経済・金融情報を提供、加えてETFサミットおよび東証選定企業とのフォトセッションを実施。",
+        "2026年は日本とシンガポール外交関係樹立60周年の節目年であり、両国間の経済・金融連携強化および投資・ビジネス機会の開拓を促進する国際フォーラムとして機能。"
       ],
       "aiSumV": 3
     },
@@ -741,22 +802,6 @@
         "東証の自主規制に基づき、ストップ高安が2営業日連続発生した銘柄について、翌営業日から制限値幅拡大措置が適用される取扱い。"
       ],
       "aiSumV": 3
-    },
-    {
-      "agency": "日本取引所グループ",
-      "title": "ベイシス（4068）",
-      "url": "https://www.jpx.co.jp/markets/equities/suspended/index.html",
-      "date": "2026-11-25",
-      "detectedAt": "2026-11-25T05:18:16.839Z",
-      "enrichV": 2,
-      "aiSummary": [
-        "サツドラホールディングス（3544）の株式について、公開買付に関する発表に伴い東京証券取引所が監理銘柄に指定し、2026年6月19日17時30分から17時55分まで売買を停止した。",
-        "投資者の投資判断に重大な影響を与えるおそれがある情報（公開買付、経営統合、第三者割当増資等）が生じた場合、当該上場会社は速やかに発表を行い、取引所に報告する必要がある。",
-        "東京証券取引所は重要情報開示時に売買停止措置を講じ、情報の周知徹底と市場の適正性維持を図る運用を継続している。"
-      ],
-      "aiSumV": 3,
-      "updated": true,
-      "enriched": "2026-11-25T05:18:21.917Z"
     },
     {
       "agency": "日本銀行",
@@ -22305,6 +22350,12 @@
     ],
     "429M60000002007": [
       {
+        "title": "ビットコイン8週連続下落──S&P500との相関でファン氏の上院公聴会と年内最後の雇用統計に注目【価格分析】",
+        "url": "https://news.yahoo.co.jp/articles/23a9f1e47ae0dd49a383a87b60e53072910f35c4",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "バイナンスペイ・DKバンク・テザー、ブータンでUSDT決済拡大へ覚書締結",
         "url": "https://news.yahoo.co.jp/articles/460572a402ef7a90aa9612bd2810265162c69098",
         "source": "Yahoo",
@@ -22331,18 +22382,18 @@
       {
         "title": "バイナンス、ブータンで原則承認を取得。アジア事業拠点の設立へ",
         "url": "https://news.yahoo.co.jp/articles/0df50a5b6735fafdd7b492efee86837c63153977",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "バイナンス、ブータンで暗号資産事業の承認獲得 アジア進出の拠点",
-        "url": "https://news.yahoo.co.jp/articles/2fe511223f53e43c8a44a49f025b62ff0b62b5fd",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-16": [
       {
+        "title": "ビットコイン8週連続下落──S&P500との相関でファン氏の上院公聴会と年内最後の雇用統計に注目【価格分析】",
+        "url": "https://news.yahoo.co.jp/articles/23a9f1e47ae0dd49a383a87b60e53072910f35c4",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "バイナンスペイ・DKバンク・テザー、ブータンでUSDT決済拡大へ覚書締結",
         "url": "https://news.yahoo.co.jp/articles/460572a402ef7a90aa9612bd2810265162c69098",
         "source": "Yahoo",
@@ -22369,12 +22420,6 @@
       {
         "title": "バイナンス、ブータンで原則承認を取得。アジア事業拠点の設立へ",
         "url": "https://news.yahoo.co.jp/articles/0df50a5b6735fafdd7b492efee86837c63153977",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "バイナンス、ブータンで暗号資産事業の承認獲得 アジア進出の拠点",
-        "url": "https://news.yahoo.co.jp/articles/2fe511223f53e43c8a44a49f025b62ff0b62b5fd",
         "source": "Yahoo",
         "date": ""
       }
@@ -22533,6 +22578,18 @@
     ],
     "505M60000002048": [
       {
+        "title": "JPYC、横浜キャピタルから新株予約権付融資で3億円調達",
+        "url": "https://news.yahoo.co.jp/articles/34ac347482bb3b82f5f7cac6f948ffd749acd7ae",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "日銀・神山理事、トークン化金融で中央銀行マネーの役割を強調",
+        "url": "https://news.yahoo.co.jp/articles/0be04c17aa8ae80d6d893d0df62639b21e67aabc",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "バイナンス、香港株・ETF1000銘柄超を取扱へ。AI・決済機能も拡充",
         "url": "https://news.yahoo.co.jp/articles/c65ce07e25c95994b61c4ffd2f5ae10162e79be7",
         "source": "Yahoo",
@@ -22553,24 +22610,24 @@
       {
         "title": "バイナンス、香港株・ETF取引を開始へ-伝統的金融に事業拡大",
         "url": "https://news.yahoo.co.jp/articles/cc2f6db4ff8d7f63cbeba14c64374568f9f48994",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "最高値から約95％下落、トランプ一族が支援する暗号資産WLFIが週末に価格半減",
-        "url": "https://news.yahoo.co.jp/articles/d0cb8e375d8eb50ab64580b23b90f55670791528",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ビットコイン価格の回復にはUSDTの供給増加が必要＝CryptoQuant",
-        "url": "https://news.yahoo.co.jp/articles/8842f90b478ee2a77868f82969fe93ddd08cc33e",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-17": [
       {
+        "title": "JPYC、横浜キャピタルから新株予約権付融資で3億円調達",
+        "url": "https://news.yahoo.co.jp/articles/34ac347482bb3b82f5f7cac6f948ffd749acd7ae",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "日銀・神山理事、トークン化金融で中央銀行マネーの役割を強調",
+        "url": "https://news.yahoo.co.jp/articles/0be04c17aa8ae80d6d893d0df62639b21e67aabc",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "バイナンス、香港株・ETF1000銘柄超を取扱へ。AI・決済機能も拡充",
         "url": "https://news.yahoo.co.jp/articles/c65ce07e25c95994b61c4ffd2f5ae10162e79be7",
         "source": "Yahoo",
@@ -22591,18 +22648,6 @@
       {
         "title": "バイナンス、香港株・ETF取引を開始へ-伝統的金融に事業拡大",
         "url": "https://news.yahoo.co.jp/articles/cc2f6db4ff8d7f63cbeba14c64374568f9f48994",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "最高値から約95％下落、トランプ一族が支援する暗号資産WLFIが週末に価格半減",
-        "url": "https://news.yahoo.co.jp/articles/d0cb8e375d8eb50ab64580b23b90f55670791528",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ビットコイン価格の回復にはUSDTの供給増加が必要＝CryptoQuant",
-        "url": "https://news.yahoo.co.jp/articles/8842f90b478ee2a77868f82969fe93ddd08cc33e",
         "source": "Yahoo",
         "date": ""
       }
