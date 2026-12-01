@@ -509,6 +509,53 @@ t('公開中の data.json に海外の項目が残っていない', () => {
   assert.strictEqual(srcBad.length, 0, '出典一覧に海外が残っています');
 });
 
+console.log('■ [回帰] 関連ニュースにも日本以外の国の話を入れない（2026-12-01）');
+[
+  '【時論】市場経済の原則から外れる韓国金融委員会の政策',
+  '中国が越境賭博の取り締まり強化、資本流出抑制-最長3年の出国制限も',
+  '米FinCENとFRB、暗号資産含む国際送金のトラベルルール基準額引き下げ案を撤回',
+  '米SEC、投資顧問・ファンド向け暗号資産保管の規則案公表。セルフカストディを条件付き容認へ',
+  '米財務省、暗号資産取引所MEXCの米金融システム利用を遮断へ',
+  '仏上院、2027年予算案の第1部を可決。暗号資産事業者らへの罰金案を5倍に',
+  '豪ASIC、暗号資産事業者向け新規制の指針案を公表。2027年4月施行へ',
+  'スウェーデン中銀、デジタルクローナの法整備に向けた調査を議会に提起',
+  '韓国の郵便局、書留利用者73万人超の個人情報流出',
+  'バイナンス、ブータンで原則承認を取得。アジア事業拠点の設立へ',
+  'バイナンスペイ・DKバンク・テザー、ブータンでUSDT決済拡大へ覚書締結',
+].forEach(title => t('落とす: ' + title.slice(0, 18), () => {
+  assert.strictEqual(E.isForeignNews(title), true);
+}));
+console.log('■ [回帰] 外国名が出てくるだけの日本の記事は落とさない');
+[
+  '日本、ロシアに自動車を違法輸出した韓国籍の男性を逮捕',
+  'ロシアへの自動車不正輸出事件で韓国籍の男を追送致 さらに79台（約2.1億円分）輸出した疑い（島根）',
+  '【独自】デジタル庁、ステーブルコインで給付金を検討──シンガポールなど海外事例を調査',
+  'メタマスク、ステーブルコイン決済カードを日本で提供開始。マスターカード加盟店でmUSD利用可能に',
+  'バイナンス幹部、日本は世界的なデジタル資産拠点になり得ると評価',
+  '都心タワマン下落で中国人投資家が悲鳴',
+  '金融庁、暗号資産「販売所」への誘導を問題提起。JVCEAに利用者保護強化求める',
+  'ハイブリッド中古車など73台をロシアに不正輸出',
+  '中古車をロシアに不正に輸出',
+  '1:36ウクライナ侵攻で制裁措置のロシアへ中古車を不正輸出 韓国籍の男を起訴「韓国に運ぶ」と申告（島根）',
+].forEach(title => t('残す: ' + title.slice(0, 18), () => {
+  assert.strictEqual(E.isForeignNews(title), false);
+}));
+t('isForeignNews は空・未定義で落ちない', () => {
+  assert.strictEqual(E.isForeignNews(''), false);
+  assert.strictEqual(E.isForeignNews(undefined), false);
+  assert.strictEqual(E.isForeignNews(null), false);
+});
+t('公開中の data.json の関連ニュースに他国当局の記事が残っていない', () => {
+  const f = path.join(__dirname, '..', 'reg-monitor-site', 'data.json');
+  if (!fs.existsSync(f)) return;
+  const store = JSON.parse(fs.readFileSync(f, 'utf8'));
+  const bad = [];
+  for (const arr of Object.values(store.lawnews || {})) {
+    for (const n of (arr || [])) if (E.isForeignNews(n && n.title)) bad.push(n.title);
+  }
+  assert.strictEqual(bad.length, 0, '他国の記事が残っています: ' + [...new Set(bad)].slice(0, 3).join(' / '));
+});
+
 console.log('■ [回帰] 海外の日付の読み方');
 t('英語の月名を読む（略形・完全形・ピリオド付き）', () => {
   assert.strictEqual(C.findDate('26 Nov 2026'), '2026-11-26');

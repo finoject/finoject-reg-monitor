@@ -12,7 +12,7 @@ const fs = require('fs');
 const path = require('path');
 const os = require('os');
 const { execFileSync } = require('child_process');
-const { buildLawrefs, worthFetching, NEWS_QUERY, matchSource, dedupeNews, isNewsNoise, matchLaws } = require('./enrich');
+const { buildLawrefs, worthFetching, NEWS_QUERY, matchSource, dedupeNews, isNewsNoise, isForeignNews, matchLaws } = require('./enrich');
 
 const OUT = path.join(__dirname, '..', 'reg-monitor-site', 'data.json');
 const FEED_OUT = path.join(__dirname, '..', 'reg-monitor-site', 'feed.xml');   // RSS（誰でも自分のSlack等で購読可能にする）
@@ -618,6 +618,9 @@ async function yahooNews(q){
     const full = clean(a.text());
     const title = (full.split(/[……]/)[0] || full).trim();   // Yahooは「見出し…要約 媒体」。…の前が見出し
     if (!title || isNewsNoise(title)) return;
+    // 日本以外の国の当局・政府の話は入れない（2026-12-01 三根さん指示）。
+    // 関連ニュースは法令名でのYahoo検索なので、日本の法令で引いても他国当局の記事が混ざる。
+    if (isForeignNews(title)) return;
     // 日付はYahoo検索結果から確実に取れない（古い記事を当年と誤認する）ため付けない＝記事内で確認できる
     out.push({ title, url: href, source:'Yahoo', date:'' });
   });
@@ -862,6 +865,17 @@ async function main(){
     return res.data;
   };
   store.lawnews   = keepIfFailed('lawnews',   await fetchLawNews(),   store.lawnews);     // 各法令の関連ニュース（指定ソースの見出し＋リンク）
+  // ★取得に失敗した回は前回値をそのまま残すため、ここでも日本以外の国の記事を落とす。
+  // 落とさないと、以前に溜まった他国当局の記事が永久に残る（2026-12-01 三根さん指示）。
+  {
+    let removed = 0;
+    for (const id of Object.keys(store.lawnews || {})){
+      const before = (store.lawnews[id] || []).length;
+      store.lawnews[id] = (store.lawnews[id] || []).filter(n => !isForeignNews(n && n.title));
+      removed += before - store.lawnews[id].length;
+    }
+    if (removed) console.log(`  関連ニュースから日本以外の国の記事を ${removed}件 取り除きました`);
+  }
   store.dietbills = keepIfFailed('dietbills', await fetchDietBills(), store.dietbills);   // 各法令に関する国会の法律案の審議状況（衆議院議案一覧）
   store.items.sort((a,b)=> (b.date||'').localeCompare(a.date||'') || (b.detectedAt||'').localeCompare(a.detectedAt||''));
   await aiSummarize(store.items);                     // AI要点を事前生成（新しい更新から。lawrefs有のみ・上限あり・既生成はスキップ）
