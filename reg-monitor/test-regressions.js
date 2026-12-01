@@ -189,7 +189,7 @@ t('全機関の取得に失敗したら data.json を一切変更せず異常終
   // if (false && okSites === 0) に書き換えても通った。実際にネットワークを塞いで確かめる。
   const before = JSON.stringify({ generatedAt: '2026-01-01T00:00:00.000Z',
     items: [{ agency:'金融庁', title:'既存の公表物です', url:'https://www.fsa.go.jp/news/x.html', date:'2026-01-01', detectedAt:'2026-01-01T00:00:00.000Z' }],
-    lawnews: { '421AC0000000059': [{ title:'既存ニュース', url:'https://example.com/n' }] },
+    lawnews: { '421AC0000000059': [{ title:'資金決済法の改正について', url:'https://example.com/n' }] },
     dietbills: { '421AC0000000059': [{ title:'既存議案' }] } }, null, 2);
   const r = runCrawlerWith(before, { noNetwork: true });
   assert.notStrictEqual(r.code, 0, '異常終了すること');
@@ -205,7 +205,7 @@ t('巡回は成功したが補助データの取得が落ちた回に、lawnews 
   // 実際に起きる組み合わせで確かめる必要がある（全遮断では書き出しまで到達しない）。
   const before = JSON.stringify({ generatedAt: '2026-01-01T00:00:00.000Z',
     items: [{ agency:'金融庁', title:'既存の公表物です', url:'https://www.fsa.go.jp/news/x.html', date:'2026-01-01', detectedAt:'2026-01-01T00:00:00.000Z' }],
-    lawnews: { '421AC0000000059': [{ title:'既存ニュース', url:'https://example.com/n' }] },
+    lawnews: { '421AC0000000059': [{ title:'資金決済法の改正について', url:'https://example.com/n' }] },
     dietbills: { '421AC0000000059': [{ title:'既存議案' }] } }, null, 2);
   const r = runCrawlerWith(before, { noNetwork: true, netstub: 'aux-fail' });
   const after = JSON.parse(r.after);
@@ -515,6 +515,51 @@ t('公開中の data.json に海外の項目が残っていない', () => {
   assert.strictEqual(bad.length, 0, '海外の項目が ' + bad.length + '件 残っています（例: ' + (bad[0] && bad[0].agency) + '）');
   const srcBad = (store.sources || []).filter(x => C.SITES.some(s => s.region === 'overseas' && s.name === x.name));
   assert.strictEqual(srcBad.length, 0, '出典一覧に海外が残っています');
+});
+
+console.log('■ [回帰] 関連ニュースに、その法令と関係のない記事を入れない（2026-12-01）');
+// 実際に出ていた題名。左が見出し、右がその法令に割り当てている検索語。
+[
+  ['パワハラ、不倫', '会社法 改正'],
+  ['「胸を触られ、ホテルに誘われた」就活生につけ込む悪質セクハラ', '会社法 改正'],
+  ['丸井グループ人事部長が語る、「赤字2回」からの文化変革（前編）', '貸金業法'],
+  ['「元アイドルという職業への偏見」“共産党の論客”が今井絵理子議員へのバッシングに苦言', '貸金業法'],
+  ['『ドラえもん』ひみつ道具「フエール銀行」に1万円を預けたら1日でいくら？ 高校数学から学ぶ「お金が増える・減る仕組み」', '貸金業法'],
+  ['義父母に500万円の借金があり、夫は援助したいと言っています。自分たちの生活や老後資金も心配ですが、義実家の借金はどこまで援助すべきでしょうか？', '貸金業法'],
+  ['実家を片付けていたら、昔もらった未使用の「商品券」が何枚も出てきました。何十年も前のものでも、額面どおり使えるのでしょうか？', '前払式支払手段'],
+  ['久しぶりに電子マネーを使おうとしたら、残高「2万円」が有効期限切れで使えなくなっていました', '前払式支払手段'],
+  ['今週のWeb3ニュースをおさらい！【毎週土曜日はNADAクイズ_Vol.3】', '銀行法 改正'],
+  ['北陸の小さな「無料の鉄道連絡船」先行き不透明!? “電車～船～巨大橋”乗り継ぎ 楽しむなら今のうちか', '銀行法 改正'],
+  ['もし日本政府が「JT株」をすべて売却したら？──「約4兆円」が持つ意味を考える', '会社法 改正'],
+  ['「なんで鍋食べとんですか！ビールまで飲んで！」真冬の夜9時、1,700円を回収するために震えていたノンバンク社員が〈大家〉になって気づいたこと【現役大家CFPが語る実話】', '貸金業法'],
+  ['東京海上など損保が上方修正、JTは想定内も下方修正＆減配/日経平均急落【今日の注目株＆日本株市場見通し】', '金融商品取引法'],
+].forEach(([title, q]) => t('関係なし: ' + title.slice(0, 16), () => {
+  assert.ok(E.isNewsNoise(title) || !E.isTopicalNews(q, title),
+    'この記事はその法令の話ではないので落とすべきです');
+}));
+
+console.log('■ [回帰] 関連ニュースの、その法令の話は残す');
+[
+  ['金融庁、暗号資産交換業者の「販売所」誘導を懸念', '暗号資産 規制'],
+  ['ステーブルコインとトークン化預金──3メガ銀は「両にらみ」、2大証券は実需を見極め', 'ステーブルコイン'],
+  ['【独自】地銀出資先に減税優遇措置を検討 中小企業の再生後押し、金融庁', '銀行法 改正'],
+  ['ゲノム・医療・金融３分野の個人情報流出を保護、違反した事業者に罰則', '個人情報保護法'],
+  ['アクティビストの排除？ 法務省が進める株主提案権の要件見直しが「改悪」となる理由', '会社法 改正'],
+  ['1,000万件超の漏洩が相次ぐ今、CICの開示手数料500円を企業負担にすべき理由', '貸金業法'],
+  ['ハイブリッド中古車など73台をロシアに不正輸出', '外為法 制裁'],
+  ['免許証をスマホでパシャッ！の本人確認、銀行やPayPayがやめるワケ', 'マネーロンダリング 金融庁'],
+].forEach(([title, q]) => t('その法令の話: ' + title.slice(0, 16), () => {
+  assert.ok(!E.isNewsNoise(title), 'ノイズ判定で落ちています');
+  assert.ok(E.isTopicalNews(q, title), 'その法令の話なので残すべきです');
+}));
+
+t('検索語に表が無いときは落とさない（表の付け忘れで全部消えないこと）', () => {
+  assert.strictEqual(E.isTopicalNews('知らない検索語', 'なんらかの見出し'), true);
+  assert.strictEqual(E.isTopicalNews(undefined, 'なんらかの見出し'), true);
+});
+t('NEWS_QUERY に出てくる検索語には、すべて話題の表がある', () => {
+  const missing = [...new Set(Object.values(E.NEWS_QUERY))].filter(q => !E.NEWS_TOPIC[q]);
+  assert.strictEqual(missing.length, 0, '話題の表が無い検索語: ' + missing.join('、'));
 });
 
 console.log('■ [回帰] 巡回を実際に走らせて、日本以外の国が data.json に残らないことを確かめる');

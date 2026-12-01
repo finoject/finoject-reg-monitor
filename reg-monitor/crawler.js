@@ -12,7 +12,7 @@ const fs = require('fs');
 const path = require('path');
 const os = require('os');
 const { execFileSync } = require('child_process');
-const { buildLawrefs, worthFetching, NEWS_QUERY, matchSource, dedupeNews, isNewsNoise, isForeignNews, matchLaws } = require('./enrich');
+const { buildLawrefs, worthFetching, NEWS_QUERY, matchSource, dedupeNews, isNewsNoise, isForeignNews, isTopicalNews, matchLaws } = require('./enrich');
 
 const OUT = path.join(__dirname, '..', 'reg-monitor-site', 'data.json');
 const FEED_OUT = path.join(__dirname, '..', 'reg-monitor-site', 'feed.xml');   // RSS（誰でも自分のSlack等で購読可能にする）
@@ -634,7 +634,9 @@ async function fetchLawNews(){
   let qOk = 0, qFail = 0;
   for (const [q,ids] of Object.entries(q2ids)){
     let news = [];
-    try { news = dedupeNews(await yahooNews(q)).slice(0, 6); qOk++; }
+    // ★その法令の話になっていない記事は入れない（2026-12-01 三根さん指示）。
+    // 絞ってから6件に切る。先に切ると、関係ある記事が下位にあったときに落ちる。
+    try { news = dedupeNews(await yahooNews(q)).filter(n => isTopicalNews(q, n.title)).slice(0, 6); qOk++; }
     catch (e){ qFail++; console.error(`  関連ニュース取得失敗 (${q}): ${e.message||e}`); }
     for (const id of ids) out[id] = news;
   }
@@ -871,13 +873,19 @@ async function main(){
   // ★取得に失敗した回は前回値をそのまま残すため、ここでも日本以外の国の記事を落とす。
   // 落とさないと、以前に溜まった他国当局の記事が永久に残る（2026-12-01 三根さん指示）。
   {
-    let removed = 0;
+    let removed = 0, offtopic = 0;
     for (const id of Object.keys(store.lawnews || {})){
       const before = (store.lawnews[id] || []).length;
       store.lawnews[id] = (store.lawnews[id] || []).filter(n => !isForeignNews(n && n.title));
       removed += before - store.lawnews[id].length;
+      // その法令の話になっていない記事・読み物も、前回値に残っている分を取り除く。
+      const mid = store.lawnews[id].length;
+      store.lawnews[id] = store.lawnews[id].filter(n =>
+        n && !isNewsNoise(n.title) && isTopicalNews(NEWS_QUERY[id], n.title));
+      offtopic += mid - store.lawnews[id].length;
     }
-    if (removed) console.log(`  関連ニュースから日本以外の国の記事を ${removed}件 取り除きました`);
+    if (removed)  console.log(`  関連ニュースから日本以外の国の記事を ${removed}件 取り除きました`);
+    if (offtopic) console.log(`  関連ニュースから法令と関係のない記事を ${offtopic}件 取り除きました`);
   }
   store.dietbills = keepIfFailed('dietbills', await fetchDietBills(), store.dietbills);   // 各法令に関する国会の法律案の審議状況（衆議院議案一覧）
   store.items.sort((a,b)=> (b.date||'').localeCompare(a.date||'') || (b.detectedAt||'').localeCompare(a.detectedAt||''));

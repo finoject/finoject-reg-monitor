@@ -1,108 +1,12 @@
 {
-  "generatedAt": "2026-12-01T07:59:52.434Z",
+  "generatedAt": "2026-12-01T08:58:51.933Z",
   "items": [
-    {
-      "agency": "日本銀行",
-      "title": "債券市場サーベイ（2026年11月調査）",
-      "url": "https://www.boj.or.jp/paym/bond/bond_list/bond2611.pdf",
-      "date": "2026-12-01",
-      "region": "japan",
-      "detectedAt": "2026-12-01T07:59:52.434Z",
-      "enriched": "2026-12-01T07:59:57.421Z",
-      "enrichV": 2,
-      "aiSummary": [
-        "機関投資家を含む77先対象の2026年11月調査で、長期国債流通市場の機能度判断DIが前回-12から-8に改善し、機能度改善との回答が8先から10先に増加した。",
-        "債券市場参加者は、ビッド・アスク・スプレッド判断DIが-25から-21へ改善、注文量判断DIが-33から-25に改善、取引頻度判断DIが-6から-8に悪化するなど、スプレッド縮小と注文増加傾向を示した。",
-        "国債売買オペ対象先および大手機関投資家は同調査に協力し、市場の流動性・機能状況を定期的に報告する立場にあり、2026年11月2日～9日の回答期間に各指標について前回比で評価・変化を示した。"
-      ],
-      "aiSumV": 3
-    },
-    {
-      "agency": "日本取引所グループ",
-      "title": "[東証]新規上場の承認（ETF）：iFreeETF 日本債券インデックス（DBI総合）（大和アセットマネジメント）",
-      "url": "https://www.jpx.co.jp/news/1070/20261201.html",
-      "date": "2026-12-01",
-      "region": "japan",
-      "detectedAt": "2026-12-01T07:59:52.434Z",
-      "enriched": "2026-12-01T07:59:57.421Z",
-      "enrichV": 2,
-      "aiSummary": [
-        "大和アセットマネジメント運用のiFreeETF日本債券インデックス（DBI総合）が東京証券取引所に新規上場承認され、コード718A、2026年12月18日上場予定。",
-        "投資家および証券会社は、ダイワ・ボンド・インデックス（DBI）総合指数に連動する本ETFを、全国の証券会社での売買・特定口座での取扱いが可能。",
-        "信託報酬0.06%（税込0.066%）以内、年2回（6月22日・12月22日）の分配、1口単位での売買、租税特別措置法第9条の4の2の上場証券投資信託等に該当。"
-      ],
-      "aiSumV": 3
-    },
-    {
-      "agency": "日本取引所グループ",
-      "title": "[JPX]警察機関との取引所市場における反社会的勢力排除対策連絡協議会の第21回総会の開催について",
-      "url": "https://www.jpx.co.jp/corporate/news/news-releases/0020/20261201-01.html",
-      "date": "2026-12-01",
-      "region": "japan",
-      "detectedAt": "2026-12-01T07:59:52.434Z",
-      "enriched": "2026-12-01T07:59:57.421Z",
-      "enrichV": 2,
-      "aiSummary": [
-        "警察庁・警視庁とJPXが組織する反社会的勢力排除対策連絡協議会の第21回総会を2026年12月1日開催し、現物市場（東京証券取引所）及びデリバティブ市場（大阪取引所・東京商品取引所）への暴力団等の介入防止に関する1年間の活動を総括した。",
-        "JPXは警察機関との連携強化、市場における反社会的勢力の排除活動、警察の暴力団排除活動への参加協力を継続実施し、現物及びデリバティブ市場の信頼性向上に取り組む。",
-        "当連絡協議会は、取引所市場に介入しようとする反社会的勢力との一切の関係遮断を目的として、警察機関及びJPXが連携する継続的な組織（特定の施行日・法令条項の記載なし）。"
-      ],
-      "aiSumV": 3
-    },
-    {
-      "agency": "日本取引所グループ",
-      "title": "[JPX,東証,OSE,TOCOM]2026年11月の売買状況について",
-      "url": "https://www.jpx.co.jp/corporate/news/news-releases/0063/20261201-11.html",
-      "date": "2026-12-01",
-      "region": "japan",
-      "detectedAt": "2026-12-01T07:59:52.434Z",
-      "enriched": "2026-12-01T07:59:57.421Z",
-      "enrichV": 2,
-      "aiSummary": [
-        "東証プライム市場の1日平均売買代金が10兆1,857億円、ETF市場が3,912億円、デリバティブ合計取引代金が418兆円（11月として過去最高）と2026年11月の売買実績を公表。",
-        "市場参加者はデリバティブ市場の日経225mini（1,824万単位）やナイト・セッション（シェア50.9%）の活況を踏まえた取引戦略立案に活用。",
-        "2026年11月データ公表（12月1日）により、金融機関・証券会社は投資判断・リスク管理の基礎情報として利用する。"
-      ],
-      "aiSumV": 3
-    },
-    {
-      "agency": "日本取引所グループ",
-      "title": "[JPX]JPXマンスリー・ヘッドライン（11月分）について",
-      "url": "https://www.jpx.co.jp/corporate/news/news-releases/0060/20261201-02.html",
-      "date": "2026-12-01",
-      "region": "japan",
-      "detectedAt": "2026-12-01T07:59:52.434Z",
-      "enriched": "2026-12-01T07:59:57.421Z",
-      "enrichV": 2,
-      "aiSummary": [
-        "JPXは非上場株式の流動性向上を目的としてスマートラウンドへ約3億円を出資すると公表し、証券業界向け共通データ基盤「S-BASE」のβ環境利用募集を11月17日に開始した。",
-        "市場利用者はJPXマンスリー・ヘッドラインを通じて毎月の市場改革動向やイベント情報を確認し、必要に応じてS-BASEのβ版利用や各種取り組みに参加・活用することが可能。",
-        "2026年11月時点でTOCOM電力先物の月間取引高が過去最高を更新し、ETF設定・交換プラットフォーム「CredNex」がPM Award 2026で優秀プロジェクト賞を受賞するなど、JPXの各事業で具体的な成果が生じている。"
-      ],
-      "aiSumV": 3
-    },
-    {
-      "agency": "日本取引所グループ",
-      "title": "[東証]「東証 アジア スタートアップ ハブ」オブザーバーへの外務省の参加について",
-      "url": "https://www.jpx.co.jp/corporate/news/news-releases/1071/20261201-01.html",
-      "date": "2026-12-01",
-      "region": "japan",
-      "detectedAt": "2026-12-01T07:59:52.434Z",
-      "enriched": "2026-12-01T07:59:57.421Z",
-      "enrichV": 2,
-      "aiSummary": [
-        "外務省が2026年12月に「東証アジアスタートアップハブ」のオブザーバーとして参加し、パートナーは計58者、オブザーバーは計5者となった。",
-        "東証は外務省と世界各地の在外公館と連携して、本取組の各国・地域への発信と海外の有望なスタートアップに関する情報共有に努め、支援対象企業に対し日本における事業展開・資金調達・IPO等のサポートを行う。",
-        "2026年9月に10の国・地域から23社が2026年支援対象企業として選定された「東証アジアスタートアップハブ」は、日本市場でのビジネス拡大と東証でのIPO支援を目的とした取組である。"
-      ],
-      "aiSumV": 3
-    },
     {
       "agency": "日本証券業協会",
       "title": "会長記者会見の要旨を公開しました。",
       "url": "https://www.jsda.or.jp/houdou/kaiken/kaiken_2026.html",
       "date": "2026-12-01",
-      "detectedAt": "2026-12-01T06:28:24.170Z",
+      "detectedAt": "2026-12-01T08:57:10.386Z",
       "enrichV": 2,
       "aiSummary": [
         "2026年3月18日付けの会長記者会見で、新規上場時の会計不正事例を踏まえた引受審査に関するガイドラインを公開し、協会員に対する監査基準の強化を示唆した。",
@@ -111,7 +15,23 @@
       ],
       "aiSumV": 3,
       "updated": true,
-      "enriched": "2026-12-01T06:28:53.052Z"
+      "enriched": "2026-12-01T08:57:13.403Z"
+    },
+    {
+      "agency": "日本銀行",
+      "title": "債券市場サーベイ（2026年11月調査）",
+      "url": "https://www.boj.or.jp/paym/bond/bond_list/bond2611.pdf",
+      "date": "2026-12-01",
+      "region": "japan",
+      "detectedAt": "2026-12-01T08:57:10.386Z",
+      "enriched": "2026-12-01T08:57:13.404Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "2026年11月調査で77先を対象に債券市場機能度を調査した結果、機能度判断DI（現状）が前回の-12から-8に改善し、3か月前との比較でも変化DI（変化）が0から10へ上昇した。",
+        "国債売買オペ対象先および大手機関投資家（生保・損保・投信委託会社等）は、ビッド・アスク・スプレッド判断DI（現在地-21）やスプレッド拡大（3先から2先に減少）等により市場流動性の軽微な改善を報告している。",
+        "市場参加者の注文量判断DIが-33から-25に改善し、同時に取引頻度判断DIの低下幅が-11から-3に縮小するなど、2026年11月時点で債券市場の流動性指標が前回比で部分的な改善傾向を示している。"
+      ],
+      "aiSumV": 3
     },
     {
       "agency": "日本銀行",
@@ -119,13 +39,13 @@
       "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261201a.pdf",
       "date": "2026-12-01",
       "region": "japan",
-      "detectedAt": "2026-12-01T06:28:24.170Z",
-      "enriched": "2026-12-01T06:28:53.053Z",
+      "detectedAt": "2026-12-01T08:57:10.386Z",
+      "enriched": "2026-12-01T08:57:13.404Z",
       "enrichV": 2,
       "aiSummary": [
-        "日銀は6月・9月に利上げを実施し、現在の金融環境は株価下落や為替変動を受けつつも全体として依然緩和状態にあると判断。金融資本市場の動きを丁寧に分析しつつ金融政策を決定する方針を継続。",
-        "金融機関・企業は、AI関連投資の増加に伴う外部資金調達需要の増加を注視し、事業者の資金調達困難化の可能性や投資家心理の弱気化への対応を準備。今後の中東情勢・為替・AI期待値変化の影響を注視。",
-        "中立金利が1.1～2.5％のレンジとされる中、日銀は利上げの最終局面判断に向けマクロデータに加え中小企業・建設・不動産分野のヒアリングを通じ、過去6回の利上げ影響を きめ細かく把握（2026年12月時点）。"
+        "日銀は6月・9月に続き、AI関連投資の実体面での強い動きと企業収益の良好さを踏まえつつ、金融市場の不安定性をも総合判断して利上げを実施してきており、次回会合を含め適切に政策判断する方針（政策決定会合で毎回判断、特定時期との比較は避ける）",
+        "AI関連事業者の外部資金調達依存が増える中で、期待と収益のギャップが広がった場合、一部事業者の資金調達困難化と投資家心理の弱気化波及のリスクを注視し、金融システム影響を丹念に点検する必要があると日銀が認識",
+        "利上げの実体経済影響（マンション価格下落など民間報告）を踏まえ、中立金利（1.1～2.5％レンジ）への接近状況を、マクロデータと中小企業・建設不動産セクターのヒアリングで検証しながら段階的に把握する意向を総裁が示示"
       ],
       "aiSumV": 3
     },
@@ -135,13 +55,93 @@
       "url": "https://www.boj.or.jp/intl_finance/cooperate/coop261201a.pdf",
       "date": "2026-12-01",
       "region": "japan",
-      "detectedAt": "2026-12-01T06:28:24.170Z",
-      "enriched": "2026-12-01T06:28:53.053Z",
+      "detectedAt": "2026-12-01T08:57:10.386Z",
+      "enriched": "2026-12-01T08:57:13.404Z",
       "enrichV": 2,
       "aiSummary": [
-        "日本銀行と韓国銀行が既存の日本・韓国間第三次二国間通貨スワップ契約を更新し、交換上限額は100億米ドルで変更なし。",
-        "日本及び韓国当局が自国通貨と米ドルを相互に交換することが可能となり、金融セーフティネット強化を通じて両国間の金融協力を深化させる。",
-        "本契約更新は2026年12月1日付で、アジア域内および国際的な金融安定に貢献する目的で実施。"
+        "日本銀行と韓国銀行は第三次日本・韓国間二国間通貨スワップ契約を更新し、相互に自国通貨と米ドルを交換可能とする枠組みを継続した。",
+        "両国当局は本契約により金融セーフティネットを強化し、金融協力を深化させるとともにアジア域内および国際的な金融安定への貢献を期待する。",
+        "交換上限額は100億米ドルで変更なく、令和8年12月1日付で契約が更新された。"
+      ],
+      "aiSumV": 3
+    },
+    {
+      "agency": "日本取引所グループ",
+      "title": "[東証]新規上場の承認（ETF）：iFreeETF 日本債券インデックス（DBI総合）（大和アセットマネジメント）",
+      "url": "https://www.jpx.co.jp/news/1070/20261201.html",
+      "date": "2026-12-01",
+      "region": "japan",
+      "detectedAt": "2026-12-01T08:57:10.386Z",
+      "enriched": "2026-12-01T08:57:13.404Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "大和アセットマネジメント株式会社が運用する「iFreeETF 日本債券インデックス（DBI総合）」（コード718A）の東京証券取引所への新規上場が2026年12月1日に承認された。信託報酬は0.06%（税込0.066%）以内で、上場予定日は2026年12月18日。",
+        "証券会社の営業担当等は、全国の証券会社での取扱い開始に向けて、特定口座対応・成行売呼値及び成行買呼値対応・Indicative NAV/PCF情報開示予定などの商品特性を顧客に説明できるよう準備する必要がある。",
+        "租税特別措置法第9条の4の2に規定される上場証券投資信託等の受益証券であり、2026年12月18日より東証ETF市場での売買が開始され、ダイワ・ボンド・インデックス（DBI）総合指数との連動型指標連動ETFとして運用される。"
+      ],
+      "aiSumV": 3
+    },
+    {
+      "agency": "日本取引所グループ",
+      "title": "[JPX]警察機関との取引所市場における反社会的勢力排除対策連絡協議会の第21回総会の開催について",
+      "url": "https://www.jpx.co.jp/corporate/news/news-releases/0020/20261201-01.html",
+      "date": "2026-12-01",
+      "region": "japan",
+      "detectedAt": "2026-12-01T08:57:10.386Z",
+      "enriched": "2026-12-01T08:57:13.404Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "JPXは警察庁・警視庁と共同で、東京証券取引所現物市場および大阪取引所・東京商品取引所のデリバティブ市場への反社会的勢力介入防止を目的とした連絡協議会を運営し、第21回総会を開催した。",
+        "JPXは同協議会を通じ、現物市場・デリバティブ市場における反社会的勢力排除活動、警察との情報交換、暴力団排除活動への協力に取り組む。",
+        "協議会活動は継続的に実施され、市場の信頼性向上と関係遮断の強化を図る。"
+      ],
+      "aiSumV": 3
+    },
+    {
+      "agency": "日本取引所グループ",
+      "title": "[JPX,東証,OSE,TOCOM]2026年11月の売買状況について",
+      "url": "https://www.jpx.co.jp/corporate/news/news-releases/0063/20261201-11.html",
+      "date": "2026-12-01",
+      "region": "japan",
+      "detectedAt": "2026-12-01T08:57:10.386Z",
+      "enriched": "2026-12-01T08:57:13.404Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "東証プライム市場の2026年11月1日平均売買代金は10兆1,857億円、ETF市場は3,912億円、前年同月比でそれぞれ+37.5%・-0.4%となった。",
+        "デリバティブ合計取引代金は418兆円（過去最高・11月ベース）、ナイト・セッション取引高は2,717万3,846単位で全体の50.9%を占める状況を2026年11月の市場統計として報告。",
+        "市場参加者は東証プライム・デリバティブ各市場の月次売買状況を確認し、自社の取引戦略や流動性判断に当該統計数値を参照すべき（特にNSシェア上昇・長期国債先物の過去2番目取引高を注視）。"
+      ],
+      "aiSumV": 3
+    },
+    {
+      "agency": "日本取引所グループ",
+      "title": "[JPX]JPXマンスリー・ヘッドライン（11月分）について",
+      "url": "https://www.jpx.co.jp/corporate/news/news-releases/0060/20261201-02.html",
+      "date": "2026-12-01",
+      "region": "japan",
+      "detectedAt": "2026-12-01T08:57:10.386Z",
+      "enriched": "2026-12-01T08:57:13.404Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "JPXが非上場株式流動性向上支援としてスマートラウンドへ約3億円出資を公表し、TOCOM電力先物は2026年10月に月間取引高が過去最高を更新した。",
+        "証券業界向け共通データ基盤「S-BASE」の名称が決定され、β環境利用募集が11月17日に開始された。",
+        "JPXは毎月の市場改革動向・イベント報告を「JPXマンスリー・ヘッドライン」として市場利用者に情報提供している。"
+      ],
+      "aiSumV": 3
+    },
+    {
+      "agency": "日本取引所グループ",
+      "title": "[東証]「東証 アジア スタートアップ ハブ」オブザーバーへの外務省の参加について",
+      "url": "https://www.jpx.co.jp/corporate/news/news-releases/1071/20261201-01.html",
+      "date": "2026-12-01",
+      "region": "japan",
+      "detectedAt": "2026-12-01T08:57:10.386Z",
+      "enriched": "2026-12-01T08:57:13.404Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "外務省が2026年12月1日に「東証アジアスタートアップハブ」のオブザーバーとして新規参加し、オブザーバーは計5者、パートナーは計58者となった。",
+        "東証は外務省と世界各地の在外公館が連携して、本取組の各国・地域への発信と海外の有望スタートアップ情報の共有を実施する。",
+        "支援対象企業は2026年9月時点で10の国・地域から23社が選定され、東証でのIPO等各社のニーズに応じたサポートを行う。"
       ],
       "aiSumV": 3
     },
@@ -184,7 +184,13 @@
       "date": "2026-12-01",
       "detectedAt": "2026-12-01T01:23:54.963Z",
       "enriched": "2026-12-01T01:24:01.927Z",
-      "enrichV": 2
+      "enrichV": 2,
+      "aiSummary": [
+        "本文が取得できず、具体的な内容を抽出することができません。日本証券業協会から改めて完全な公表物の提供を求めます。",
+        "登録金融機関の本協会加入に関する制度変更等の詳細が不明であるため、対象事業者の対応要件を特定できません。",
+        "タイトルのみでは加入要件の変更時期や手続方法など実務上必要な具体情報（施行日・改正条項・提出書類等）を判断できません。"
+      ],
+      "aiSumV": 3
     },
     {
       "agency": "JVCEA",
@@ -22749,164 +22755,134 @@
   "lawnews": {
     "323AC0000000025": [
       {
-        "title": "バイナンス幹部、日本は世界的なデジタル資産拠点になり得ると評価",
-        "url": "https://news.yahoo.co.jp/articles/00f912100a6c579aa0fbc127138c0ee47d54cb1c",
+        "title": "日産元役員の一部有罪が確定へ ゴーン氏の「報酬隠し」、大半は無罪 日産自動車のカルロス・ゴーン元会長（72）の巨額の役員報酬を開示しなかったとして、金融商品取引法違反罪に問われた日産元代表取締役グレッグ・ケリー被告（70）について",
+        "url": "https://news.yahoo.co.jp/articles/3be19f975bd4546ceb4a402b1c16e219ff1bb474",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "パスキーでも防げない情報漏えいとは？ 楽天証券に学ぶ「テスト環境」と顧客保護",
-        "url": "https://news.yahoo.co.jp/articles/07e4e9c73c5cdede11942be72c9f431f0dfaf983",
+        "title": "日産元役員の有罪確定へ ゴーン元会長報酬隠し 起訴内容の大半無罪・最高裁 日産自動車元会長カルロス・ゴーン被告（72）の報酬隠しに関与したとして、金融商品取引法違反罪に問われた元代表取締役グレッグ・ケリー被告（70）について、最",
+        "url": "https://news.yahoo.co.jp/articles/cd15b93c801ba0c703838ac00c9bd54c7364dd6f",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "金融庁、BeyonBankに暗号資産交換業者の無登録営業で警告",
-        "url": "https://news.yahoo.co.jp/articles/c2e3a1ee42907e1f344fed92e736563fa558069f",
+        "title": "経団連「日本の上場企業は『開示地獄』、有価証券報告書など開示制度の抜本的な改革を」",
+        "url": "https://news.yahoo.co.jp/articles/ed497d60c53a89e89fe5c50123b096fbab966592",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "仮想通貨の国際ハブ、国内市場に可能性と取引所幹部──「日本は大きな転換期」──世界的なデジタル資産拠点になり得るとバイナンスアジア責任者＝報道",
-        "url": "https://news.yahoo.co.jp/articles/a0e4ede1bfa30dcfbfc4a8dd6d9916cd07e09754",
+        "title": "楽天証券に報告徴求命令 金融庁、顧客情報漏えいで 金融庁は19日、顧客情報漏えいの可能性が発覚した楽天証券に対し、金融商品取引法と個人情報保護法に基づく報告徴求命令を出した。原因や顧客への影響、再",
+        "url": "https://news.yahoo.co.jp/articles/fcb93db9e2b2978c6d6e042c1e78675a0b34aa12",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "NISAの成長投資枠で投資できる「株以外」の資産。金ETFは1口約0.94gから、J-REITのETFは約1.8万円から。ビットコインは国内でETFを組成できず対象外",
-        "url": "https://news.yahoo.co.jp/articles/49c2bd707d318c9756670487c16facf3e2a97c90",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "＜12月に買える債券カレンダー＞個人向け国債は12月4日に利率発表、名鉄などリテール社債も3銘柄が予定",
-        "url": "https://news.yahoo.co.jp/articles/49bcd33bd9499d40a5af986912cb50c4a029fab7",
+        "title": "金融庁が楽天証券に報告徴求命令 金融庁は19日、顧客情報漏えいの可能性が発覚した楽天証券に対し、金融商品取引法などに基づく報告徴求命令を出した。楽天証券が公表した。共同通信経済総合11/19(木) 21:09",
+        "url": "https://news.yahoo.co.jp/articles/2e3ef18b1d5a615f760688404fa756f8a3069ae5",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "340CO0000000321": [
       {
-        "title": "バイナンス幹部、日本は世界的なデジタル資産拠点になり得ると評価",
-        "url": "https://news.yahoo.co.jp/articles/00f912100a6c579aa0fbc127138c0ee47d54cb1c",
+        "title": "日産元役員の一部有罪が確定へ ゴーン氏の「報酬隠し」、大半は無罪 日産自動車のカルロス・ゴーン元会長（72）の巨額の役員報酬を開示しなかったとして、金融商品取引法違反罪に問われた日産元代表取締役グレッグ・ケリー被告（70）について",
+        "url": "https://news.yahoo.co.jp/articles/3be19f975bd4546ceb4a402b1c16e219ff1bb474",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "パスキーでも防げない情報漏えいとは？ 楽天証券に学ぶ「テスト環境」と顧客保護",
-        "url": "https://news.yahoo.co.jp/articles/07e4e9c73c5cdede11942be72c9f431f0dfaf983",
+        "title": "日産元役員の有罪確定へ ゴーン元会長報酬隠し 起訴内容の大半無罪・最高裁 日産自動車元会長カルロス・ゴーン被告（72）の報酬隠しに関与したとして、金融商品取引法違反罪に問われた元代表取締役グレッグ・ケリー被告（70）について、最",
+        "url": "https://news.yahoo.co.jp/articles/cd15b93c801ba0c703838ac00c9bd54c7364dd6f",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "金融庁、BeyonBankに暗号資産交換業者の無登録営業で警告",
-        "url": "https://news.yahoo.co.jp/articles/c2e3a1ee42907e1f344fed92e736563fa558069f",
+        "title": "経団連「日本の上場企業は『開示地獄』、有価証券報告書など開示制度の抜本的な改革を」",
+        "url": "https://news.yahoo.co.jp/articles/ed497d60c53a89e89fe5c50123b096fbab966592",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "仮想通貨の国際ハブ、国内市場に可能性と取引所幹部──「日本は大きな転換期」──世界的なデジタル資産拠点になり得るとバイナンスアジア責任者＝報道",
-        "url": "https://news.yahoo.co.jp/articles/a0e4ede1bfa30dcfbfc4a8dd6d9916cd07e09754",
+        "title": "楽天証券に報告徴求命令 金融庁、顧客情報漏えいで 金融庁は19日、顧客情報漏えいの可能性が発覚した楽天証券に対し、金融商品取引法と個人情報保護法に基づく報告徴求命令を出した。原因や顧客への影響、再",
+        "url": "https://news.yahoo.co.jp/articles/fcb93db9e2b2978c6d6e042c1e78675a0b34aa12",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "NISAの成長投資枠で投資できる「株以外」の資産。金ETFは1口約0.94gから、J-REITのETFは約1.8万円から。ビットコインは国内でETFを組成できず対象外",
-        "url": "https://news.yahoo.co.jp/articles/49c2bd707d318c9756670487c16facf3e2a97c90",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "＜12月に買える債券カレンダー＞個人向け国債は12月4日に利率発表、名鉄などリテール社債も3銘柄が予定",
-        "url": "https://news.yahoo.co.jp/articles/49bcd33bd9499d40a5af986912cb50c4a029fab7",
+        "title": "金融庁が楽天証券に報告徴求命令 金融庁は19日、顧客情報漏えいの可能性が発覚した楽天証券に対し、金融商品取引法などに基づく報告徴求命令を出した。楽天証券が公表した。共同通信経済総合11/19(木) 21:09",
+        "url": "https://news.yahoo.co.jp/articles/2e3ef18b1d5a615f760688404fa756f8a3069ae5",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "419M60000002052": [
       {
-        "title": "バイナンス幹部、日本は世界的なデジタル資産拠点になり得ると評価",
-        "url": "https://news.yahoo.co.jp/articles/00f912100a6c579aa0fbc127138c0ee47d54cb1c",
+        "title": "日産元役員の一部有罪が確定へ ゴーン氏の「報酬隠し」、大半は無罪 日産自動車のカルロス・ゴーン元会長（72）の巨額の役員報酬を開示しなかったとして、金融商品取引法違反罪に問われた日産元代表取締役グレッグ・ケリー被告（70）について",
+        "url": "https://news.yahoo.co.jp/articles/3be19f975bd4546ceb4a402b1c16e219ff1bb474",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "パスキーでも防げない情報漏えいとは？ 楽天証券に学ぶ「テスト環境」と顧客保護",
-        "url": "https://news.yahoo.co.jp/articles/07e4e9c73c5cdede11942be72c9f431f0dfaf983",
+        "title": "日産元役員の有罪確定へ ゴーン元会長報酬隠し 起訴内容の大半無罪・最高裁 日産自動車元会長カルロス・ゴーン被告（72）の報酬隠しに関与したとして、金融商品取引法違反罪に問われた元代表取締役グレッグ・ケリー被告（70）について、最",
+        "url": "https://news.yahoo.co.jp/articles/cd15b93c801ba0c703838ac00c9bd54c7364dd6f",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "金融庁、BeyonBankに暗号資産交換業者の無登録営業で警告",
-        "url": "https://news.yahoo.co.jp/articles/c2e3a1ee42907e1f344fed92e736563fa558069f",
+        "title": "経団連「日本の上場企業は『開示地獄』、有価証券報告書など開示制度の抜本的な改革を」",
+        "url": "https://news.yahoo.co.jp/articles/ed497d60c53a89e89fe5c50123b096fbab966592",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "仮想通貨の国際ハブ、国内市場に可能性と取引所幹部──「日本は大きな転換期」──世界的なデジタル資産拠点になり得るとバイナンスアジア責任者＝報道",
-        "url": "https://news.yahoo.co.jp/articles/a0e4ede1bfa30dcfbfc4a8dd6d9916cd07e09754",
+        "title": "楽天証券に報告徴求命令 金融庁、顧客情報漏えいで 金融庁は19日、顧客情報漏えいの可能性が発覚した楽天証券に対し、金融商品取引法と個人情報保護法に基づく報告徴求命令を出した。原因や顧客への影響、再",
+        "url": "https://news.yahoo.co.jp/articles/fcb93db9e2b2978c6d6e042c1e78675a0b34aa12",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "NISAの成長投資枠で投資できる「株以外」の資産。金ETFは1口約0.94gから、J-REITのETFは約1.8万円から。ビットコインは国内でETFを組成できず対象外",
-        "url": "https://news.yahoo.co.jp/articles/49c2bd707d318c9756670487c16facf3e2a97c90",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "＜12月に買える債券カレンダー＞個人向け国債は12月4日に利率発表、名鉄などリテール社債も3銘柄が予定",
-        "url": "https://news.yahoo.co.jp/articles/49bcd33bd9499d40a5af986912cb50c4a029fab7",
+        "title": "金融庁が楽天証券に報告徴求命令 金融庁は19日、顧客情報漏えいの可能性が発覚した楽天証券に対し、金融商品取引法などに基づく報告徴求命令を出した。楽天証券が公表した。共同通信経済総合11/19(木) 21:09",
+        "url": "https://news.yahoo.co.jp/articles/2e3ef18b1d5a615f760688404fa756f8a3069ae5",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-kantoku-kinsho": [
       {
-        "title": "バイナンス幹部、日本は世界的なデジタル資産拠点になり得ると評価",
-        "url": "https://news.yahoo.co.jp/articles/00f912100a6c579aa0fbc127138c0ee47d54cb1c",
+        "title": "日産元役員の一部有罪が確定へ ゴーン氏の「報酬隠し」、大半は無罪 日産自動車のカルロス・ゴーン元会長（72）の巨額の役員報酬を開示しなかったとして、金融商品取引法違反罪に問われた日産元代表取締役グレッグ・ケリー被告（70）について",
+        "url": "https://news.yahoo.co.jp/articles/3be19f975bd4546ceb4a402b1c16e219ff1bb474",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "パスキーでも防げない情報漏えいとは？ 楽天証券に学ぶ「テスト環境」と顧客保護",
-        "url": "https://news.yahoo.co.jp/articles/07e4e9c73c5cdede11942be72c9f431f0dfaf983",
+        "title": "日産元役員の有罪確定へ ゴーン元会長報酬隠し 起訴内容の大半無罪・最高裁 日産自動車元会長カルロス・ゴーン被告（72）の報酬隠しに関与したとして、金融商品取引法違反罪に問われた元代表取締役グレッグ・ケリー被告（70）について、最",
+        "url": "https://news.yahoo.co.jp/articles/cd15b93c801ba0c703838ac00c9bd54c7364dd6f",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "金融庁、BeyonBankに暗号資産交換業者の無登録営業で警告",
-        "url": "https://news.yahoo.co.jp/articles/c2e3a1ee42907e1f344fed92e736563fa558069f",
+        "title": "経団連「日本の上場企業は『開示地獄』、有価証券報告書など開示制度の抜本的な改革を」",
+        "url": "https://news.yahoo.co.jp/articles/ed497d60c53a89e89fe5c50123b096fbab966592",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "仮想通貨の国際ハブ、国内市場に可能性と取引所幹部──「日本は大きな転換期」──世界的なデジタル資産拠点になり得るとバイナンスアジア責任者＝報道",
-        "url": "https://news.yahoo.co.jp/articles/a0e4ede1bfa30dcfbfc4a8dd6d9916cd07e09754",
+        "title": "楽天証券に報告徴求命令 金融庁、顧客情報漏えいで 金融庁は19日、顧客情報漏えいの可能性が発覚した楽天証券に対し、金融商品取引法と個人情報保護法に基づく報告徴求命令を出した。原因や顧客への影響、再",
+        "url": "https://news.yahoo.co.jp/articles/fcb93db9e2b2978c6d6e042c1e78675a0b34aa12",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "NISAの成長投資枠で投資できる「株以外」の資産。金ETFは1口約0.94gから、J-REITのETFは約1.8万円から。ビットコインは国内でETFを組成できず対象外",
-        "url": "https://news.yahoo.co.jp/articles/49c2bd707d318c9756670487c16facf3e2a97c90",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "＜12月に買える債券カレンダー＞個人向け国債は12月4日に利率発表、名鉄などリテール社債も3銘柄が予定",
-        "url": "https://news.yahoo.co.jp/articles/49bcd33bd9499d40a5af986912cb50c4a029fab7",
+        "title": "金融庁が楽天証券に報告徴求命令 金融庁は19日、顧客情報漏えいの可能性が発覚した楽天証券に対し、金融商品取引法などに基づく報告徴求命令を出した。楽天証券が公表した。共同通信経済総合11/19(木) 21:09",
+        "url": "https://news.yahoo.co.jp/articles/2e3ef18b1d5a615f760688404fa756f8a3069ae5",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "421AC0000000059": [
       {
-        "title": "バイナンス幹部、日本は世界的なデジタル資産拠点になり得ると評価",
-        "url": "https://news.yahoo.co.jp/articles/00f912100a6c579aa0fbc127138c0ee47d54cb1c",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "サイバー犯罪に手を染めた少年に立ち直り支援 千葉県警、対象3人目 支援を受けたのは、専門学校に通う少年（19）。暗号資産の交換を無登録で行ったとして、資金決済法違反の疑いで県警の捜査を受けている。 県警が2月に立ち直り支援を開始",
         "url": "https://news.yahoo.co.jp/articles/1c6b1a3014f923449dfd7f5b2caab306e50fd5a4",
         "source": "Yahoo",
@@ -22919,32 +22895,32 @@
         "date": ""
       },
       {
-        "title": "「PayPayマネーライト」現金化サービス出現も、「企画・運営に一切関与していない」とPayPay 利用規約で禁止している",
-        "url": "https://news.yahoo.co.jp/articles/4011ed14277bf76fa325cb969a63b39656a77533",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "東証上場アステリア、約3億円分のJPYCを現金同等物に計上",
         "url": "https://news.yahoo.co.jp/articles/468453fe2ca5ee70a3006506dce27eabd2c87d6c",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "都心タワマン下落で中国人投資家が悲鳴「泣く泣く1億円値引き",
-        "url": "https://news.yahoo.co.jp/articles/4ce21576c7fe14932efdd2b4775f5b83e68137d5",
+        "title": "日本免税とUPBOND、JPYCによる免税還付を11/1開始へ。アバランチ活用",
+        "url": "https://news.yahoo.co.jp/articles/d37026bb8fc7fcf0f5566e1aa20bb51fc5710f54",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "【独自】JPYC岡部社長「率直に、伸びていない」──発行1年、誤算を語る",
+        "url": "https://news.yahoo.co.jp/articles/4efff3921bb110e120cfc29941a306ae3a030fae",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "香港レドットペイ、日本の暗号資産取引所BTCBOX買収",
+        "url": "https://news.yahoo.co.jp/articles/bc2bf969546c79bafb251b45f3213baa88f38053",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "422CO0000000019": [
       {
-        "title": "バイナンス幹部、日本は世界的なデジタル資産拠点になり得ると評価",
-        "url": "https://news.yahoo.co.jp/articles/00f912100a6c579aa0fbc127138c0ee47d54cb1c",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "サイバー犯罪に手を染めた少年に立ち直り支援 千葉県警、対象3人目 支援を受けたのは、専門学校に通う少年（19）。暗号資産の交換を無登録で行ったとして、資金決済法違反の疑いで県警の捜査を受けている。 県警が2月に立ち直り支援を開始",
         "url": "https://news.yahoo.co.jp/articles/1c6b1a3014f923449dfd7f5b2caab306e50fd5a4",
         "source": "Yahoo",
@@ -22957,20 +22933,26 @@
         "date": ""
       },
       {
-        "title": "「PayPayマネーライト」現金化サービス出現も、「企画・運営に一切関与していない」とPayPay 利用規約で禁止している",
-        "url": "https://news.yahoo.co.jp/articles/4011ed14277bf76fa325cb969a63b39656a77533",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "東証上場アステリア、約3億円分のJPYCを現金同等物に計上",
         "url": "https://news.yahoo.co.jp/articles/468453fe2ca5ee70a3006506dce27eabd2c87d6c",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "都心タワマン下落で中国人投資家が悲鳴「泣く泣く1億円値引き",
-        "url": "https://news.yahoo.co.jp/articles/4ce21576c7fe14932efdd2b4775f5b83e68137d5",
+        "title": "日本免税とUPBOND、JPYCによる免税還付を11/1開始へ。アバランチ活用",
+        "url": "https://news.yahoo.co.jp/articles/d37026bb8fc7fcf0f5566e1aa20bb51fc5710f54",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "【独自】JPYC岡部社長「率直に、伸びていない」──発行1年、誤算を語る",
+        "url": "https://news.yahoo.co.jp/articles/4efff3921bb110e120cfc29941a306ae3a030fae",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "香港レドットペイ、日本の暗号資産取引所BTCBOX買収",
+        "url": "https://news.yahoo.co.jp/articles/bc2bf969546c79bafb251b45f3213baa88f38053",
         "source": "Yahoo",
         "date": ""
       }
@@ -22989,26 +22971,26 @@
         "date": ""
       },
       {
-        "title": "バイナンス幹部、日本は世界的なデジタル資産拠点になり得ると評価",
-        "url": "https://news.yahoo.co.jp/articles/00f912100a6c579aa0fbc127138c0ee47d54cb1c",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "ICEとOKXの合弁、トークン化株式の取引の場を開設──許可制のAMMで売買する仕組みと、発行体67社の異議【MCB FinTechカタログ通信】",
         "url": "https://news.yahoo.co.jp/articles/eef141f3a0724d737e3074bccef40eb2e6925673",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "バイナンス、ブラジル中銀から為替業務の認可取得。現地法人で3つ目",
-        "url": "https://news.yahoo.co.jp/articles/9e2ab5d841557e35c5137e779ce9f7f25c3cdd16",
+        "title": "暗号資産は「暗号を破らずに盗める」──AIを悪用する攻撃者は資金を動かす権限を狙う",
+        "url": "https://news.yahoo.co.jp/articles/2b4d92e4636cb272cf876b9e757582dfc32a3cc3",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "暗号資産は「暗号を破らずに盗める」──AIを悪用する攻撃者は資金を動かす権限を狙う",
-        "url": "https://news.yahoo.co.jp/articles/2b4d92e4636cb272cf876b9e757582dfc32a3cc3",
+        "title": "最高値から約95％下落、トランプ一族が支援する暗号資産WLFIが週末に価格半減",
+        "url": "https://news.yahoo.co.jp/articles/d0cb8e375d8eb50ab64580b23b90f55670791528",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "仮想通貨の国際ハブ、国内市場に可能性と取引所幹部──「日本は大きな転換期」──世界的なデジタル資産拠点になり得るとバイナンスアジア責任者＝報道",
+        "url": "https://news.yahoo.co.jp/articles/a0e4ede1bfa30dcfbfc4a8dd6d9916cd07e09754",
         "source": "Yahoo",
         "date": ""
       }
@@ -23027,26 +23009,26 @@
         "date": ""
       },
       {
-        "title": "バイナンス幹部、日本は世界的なデジタル資産拠点になり得ると評価",
-        "url": "https://news.yahoo.co.jp/articles/00f912100a6c579aa0fbc127138c0ee47d54cb1c",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "ICEとOKXの合弁、トークン化株式の取引の場を開設──許可制のAMMで売買する仕組みと、発行体67社の異議【MCB FinTechカタログ通信】",
         "url": "https://news.yahoo.co.jp/articles/eef141f3a0724d737e3074bccef40eb2e6925673",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "バイナンス、ブラジル中銀から為替業務の認可取得。現地法人で3つ目",
-        "url": "https://news.yahoo.co.jp/articles/9e2ab5d841557e35c5137e779ce9f7f25c3cdd16",
+        "title": "暗号資産は「暗号を破らずに盗める」──AIを悪用する攻撃者は資金を動かす権限を狙う",
+        "url": "https://news.yahoo.co.jp/articles/2b4d92e4636cb272cf876b9e757582dfc32a3cc3",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "暗号資産は「暗号を破らずに盗める」──AIを悪用する攻撃者は資金を動かす権限を狙う",
-        "url": "https://news.yahoo.co.jp/articles/2b4d92e4636cb272cf876b9e757582dfc32a3cc3",
+        "title": "最高値から約95％下落、トランプ一族が支援する暗号資産WLFIが週末に価格半減",
+        "url": "https://news.yahoo.co.jp/articles/d0cb8e375d8eb50ab64580b23b90f55670791528",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "仮想通貨の国際ハブ、国内市場に可能性と取引所幹部──「日本は大きな転換期」──世界的なデジタル資産拠点になり得るとバイナンスアジア責任者＝報道",
+        "url": "https://news.yahoo.co.jp/articles/a0e4ede1bfa30dcfbfc4a8dd6d9916cd07e09754",
         "source": "Yahoo",
         "date": ""
       }
@@ -23059,32 +23041,32 @@
         "date": ""
       },
       {
-        "title": "PayPayクレジット障害でレジ決済できず現金もない",
-        "url": "https://news.yahoo.co.jp/articles/79acc9a826c493d602e7d5b6fe654d92277de501",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "メタマスク、ステーブルコイン決済カードを日本で提供開始。マスターカード加盟店でmUSD利用可能に",
         "url": "https://news.yahoo.co.jp/articles/b186ca1b6bf4abd2e8e6a628cfab9e44790f7ddd",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "焦点：バイナンス63億ドル被害、ハッカー対策で問われる交換所の内部統制",
-        "url": "https://news.yahoo.co.jp/articles/71258444dff4f8147d76426e8cb0bfa12b992b68",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "三井住友もブラックロックも──暗号資産事業は減収、それでもなぜSBIは“オンチェーン金融”を攻めるのか【編集長コラム】",
-        "url": "https://news.yahoo.co.jp/articles/554fde3397ddf44ae9038099f45a6aeb9f63bfe6",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "ステーブルコインの「1件100万円」上限、JPYCが見直し要望。全銀協は緩和に慎重",
         "url": "https://news.yahoo.co.jp/articles/9a9bab3bb142b1d7480fbcbe6f14de66eeb5c00e",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "ステーブルコインの「100万円上限」、JPYCと全国銀行協会で見解分かれる",
+        "url": "https://news.yahoo.co.jp/articles/73940c395759be609c623c800c620ef660717711",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "【独自】JPYC岡部社長「率直に、伸びていない」──発行1年、誤算を語る",
+        "url": "https://news.yahoo.co.jp/articles/4efff3921bb110e120cfc29941a306ae3a030fae",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "JPYC社、公取委に決済市場の情報提供、「JPYC決済割引」への見解も公表",
+        "url": "https://news.yahoo.co.jp/articles/226aba3d35861e9eb170de4cbcf468e1338e1847",
         "source": "Yahoo",
         "date": ""
       }
@@ -23097,120 +23079,66 @@
         "date": ""
       },
       {
-        "title": "PayPayクレジット障害でレジ決済できず現金もない",
-        "url": "https://news.yahoo.co.jp/articles/79acc9a826c493d602e7d5b6fe654d92277de501",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "メタマスク、ステーブルコイン決済カードを日本で提供開始。マスターカード加盟店でmUSD利用可能に",
         "url": "https://news.yahoo.co.jp/articles/b186ca1b6bf4abd2e8e6a628cfab9e44790f7ddd",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "焦点：バイナンス63億ドル被害、ハッカー対策で問われる交換所の内部統制",
-        "url": "https://news.yahoo.co.jp/articles/71258444dff4f8147d76426e8cb0bfa12b992b68",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "三井住友もブラックロックも──暗号資産事業は減収、それでもなぜSBIは“オンチェーン金融”を攻めるのか【編集長コラム】",
-        "url": "https://news.yahoo.co.jp/articles/554fde3397ddf44ae9038099f45a6aeb9f63bfe6",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "ステーブルコインの「1件100万円」上限、JPYCが見直し要望。全銀協は緩和に慎重",
         "url": "https://news.yahoo.co.jp/articles/9a9bab3bb142b1d7480fbcbe6f14de66eeb5c00e",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "ステーブルコインの「100万円上限」、JPYCと全国銀行協会で見解分かれる",
+        "url": "https://news.yahoo.co.jp/articles/73940c395759be609c623c800c620ef660717711",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "【独自】JPYC岡部社長「率直に、伸びていない」──発行1年、誤算を語る",
+        "url": "https://news.yahoo.co.jp/articles/4efff3921bb110e120cfc29941a306ae3a030fae",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "JPYC社、公取委に決済市場の情報提供、「JPYC決済割引」への見解も公表",
+        "url": "https://news.yahoo.co.jp/articles/226aba3d35861e9eb170de4cbcf468e1338e1847",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "422M60000002003": [
       {
-        "title": "「PayPayマネーライト」現金化サービス出現も、「企画・運営に一切関与していない」とPayPay 利用規約で禁止している",
-        "url": "https://news.yahoo.co.jp/articles/4011ed14277bf76fa325cb969a63b39656a77533",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "【情報漏えい】ブックオフ等で相次ぐ公表。貯めたポイントは補償される？確認すべき3つの注意点",
-        "url": "https://news.yahoo.co.jp/articles/441a78eb095ffa6a7e84f9d518d039c6bc0edf97",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "KDDIら、au PAYで暗号資産ウォレット提供開始。PontaポイントでJPYCなど取得可能に",
-        "url": "https://news.yahoo.co.jp/articles/8343554d4c4d6177b36a57883db6aa4b7fc16021",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "KDDIなど3社、au PAYアプリで暗号資産ウォレット「αU wallet」の提供開始へ PAY加盟店で使える。 チャージ後の残高は、資金決済法上の第三者型前払式支払手段である「au PAY マネーライト」になる。公式サイトは、暗号資産の",
         "url": "https://news.yahoo.co.jp/articles/6d92ff5685a900f95d351e732314032819f0de46",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "実家を片付けていたら、昔もらった未使用の「商品券」が何枚も出てきました。何十年も前のものでも、額面どおり使えるのでしょうか？",
-        "url": "https://news.yahoo.co.jp/articles/ca24de298060f0a5df3340a94c93ed334d1ee3a8",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "久しぶりに電子マネーを使おうとしたら、残高「2万円」が有効期限切れで使えなくなっていました",
-        "url": "https://news.yahoo.co.jp/articles/57accbf2b46b5ac2972dab532b5b94037499da61",
+        "title": "LINE 「供託金」問題に見る「お金的なもの」法律の温度差",
+        "url": "https://news.yahoo.co.jp/expert/articles/b778c6eea69513f8265c9c527dc21952972e5ba7",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-05": [
       {
-        "title": "「PayPayマネーライト」現金化サービス出現も、「企画・運営に一切関与していない」とPayPay 利用規約で禁止している",
-        "url": "https://news.yahoo.co.jp/articles/4011ed14277bf76fa325cb969a63b39656a77533",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "【情報漏えい】ブックオフ等で相次ぐ公表。貯めたポイントは補償される？確認すべき3つの注意点",
-        "url": "https://news.yahoo.co.jp/articles/441a78eb095ffa6a7e84f9d518d039c6bc0edf97",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "KDDIら、au PAYで暗号資産ウォレット提供開始。PontaポイントでJPYCなど取得可能に",
-        "url": "https://news.yahoo.co.jp/articles/8343554d4c4d6177b36a57883db6aa4b7fc16021",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "KDDIなど3社、au PAYアプリで暗号資産ウォレット「αU wallet」の提供開始へ PAY加盟店で使える。 チャージ後の残高は、資金決済法上の第三者型前払式支払手段である「au PAY マネーライト」になる。公式サイトは、暗号資産の",
         "url": "https://news.yahoo.co.jp/articles/6d92ff5685a900f95d351e732314032819f0de46",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "実家を片付けていたら、昔もらった未使用の「商品券」が何枚も出てきました。何十年も前のものでも、額面どおり使えるのでしょうか？",
-        "url": "https://news.yahoo.co.jp/articles/ca24de298060f0a5df3340a94c93ed334d1ee3a8",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "久しぶりに電子マネーを使おうとしたら、残高「2万円」が有効期限切れで使えなくなっていました",
-        "url": "https://news.yahoo.co.jp/articles/57accbf2b46b5ac2972dab532b5b94037499da61",
+        "title": "LINE 「供託金」問題に見る「お金的なもの」法律の温度差",
+        "url": "https://news.yahoo.co.jp/expert/articles/b778c6eea69513f8265c9c527dc21952972e5ba7",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "505M60000002048": [
       {
-        "title": "ギャラクシーデジタル主導の投資家グループ、約165億円相当のSKY取得へ。stUSDSの流動性回復に向け",
-        "url": "https://news.yahoo.co.jp/articles/b1260cd9e973abfe344385696fefefb4da0806f8",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "テザー「USDT」、レイヤーゼロ開発の新チェーン「Zero」に公開初日より対応",
         "url": "https://news.yahoo.co.jp/articles/116a661e6ea92e217dbfdd7b713b72cfcc960903",
         "source": "Yahoo",
@@ -23223,32 +23151,32 @@
         "date": ""
       },
       {
-        "title": "Secured FinanceがICMA加盟、オンチェーン国債レポの知見共有へ",
-        "url": "https://news.yahoo.co.jp/articles/d107496df223d74cb56bd391b15228ca61a57fd7",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "SBI VCトレード、新アプリ「SBI VCトレード Plus」提供開始。まずiOS版から",
-        "url": "https://news.yahoo.co.jp/articles/a35b22af826269070b397b3f0764ac9dbbd7ca38",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "クリプタクト、有料プランにUSDC・JPYC決済を導入。ガス代負担なし",
         "url": "https://news.yahoo.co.jp/articles/75116f3fa9ed900da9a685a0b79a5791f2bac1e2",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "【独自】デジタル庁、ステーブルコインで給付金を検討──シンガポールなど海外事例を調査",
+        "url": "https://news.yahoo.co.jp/articles/96ea467269ba0854263b7b8d1bdbd4dd8f879d4c",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "ステーブルコインとトークン化預金──3メガ銀は「両にらみ」、2大証券は実需を見極め【NIKKEI・NADAデジタルアセットカンファレンス2026】",
+        "url": "https://news.yahoo.co.jp/articles/b3033edb587c61891a2b23795abcb9a5887c68f9",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "流通量25億割れのJPYC、横浜銀行系から3億円を調達",
+        "url": "https://news.yahoo.co.jp/articles/c17b081e27ee740a319b16675056afe4172f6d15",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-17": [
       {
-        "title": "ギャラクシーデジタル主導の投資家グループ、約165億円相当のSKY取得へ。stUSDSの流動性回復に向け",
-        "url": "https://news.yahoo.co.jp/articles/b1260cd9e973abfe344385696fefefb4da0806f8",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "テザー「USDT」、レイヤーゼロ開発の新チェーン「Zero」に公開初日より対応",
         "url": "https://news.yahoo.co.jp/articles/116a661e6ea92e217dbfdd7b713b72cfcc960903",
         "source": "Yahoo",
@@ -23261,146 +23189,92 @@
         "date": ""
       },
       {
-        "title": "Secured FinanceがICMA加盟、オンチェーン国債レポの知見共有へ",
-        "url": "https://news.yahoo.co.jp/articles/d107496df223d74cb56bd391b15228ca61a57fd7",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "SBI VCトレード、新アプリ「SBI VCトレード Plus」提供開始。まずiOS版から",
-        "url": "https://news.yahoo.co.jp/articles/a35b22af826269070b397b3f0764ac9dbbd7ca38",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "クリプタクト、有料プランにUSDC・JPYC決済を導入。ガス代負担なし",
         "url": "https://news.yahoo.co.jp/articles/75116f3fa9ed900da9a685a0b79a5791f2bac1e2",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "【独自】デジタル庁、ステーブルコインで給付金を検討──シンガポールなど海外事例を調査",
+        "url": "https://news.yahoo.co.jp/articles/96ea467269ba0854263b7b8d1bdbd4dd8f879d4c",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "ステーブルコインとトークン化預金──3メガ銀は「両にらみ」、2大証券は実需を見極め【NIKKEI・NADAデジタルアセットカンファレンス2026】",
+        "url": "https://news.yahoo.co.jp/articles/b3033edb587c61891a2b23795abcb9a5887c68f9",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "流通量25億割れのJPYC、横浜銀行系から3億円を調達",
+        "url": "https://news.yahoo.co.jp/articles/c17b081e27ee740a319b16675056afe4172f6d15",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "419AC0000000022": [
       {
-        "title": "「池袋警察署のフジサキヒロシ」らに60代女性が3900万円、「捜査2課のオオヤマ」らに50代女性が800万円 北海道内で特殊詐欺被害相次ぐ",
-        "url": "https://news.yahoo.co.jp/articles/373df2b9c4082b82b2b61d35b6b944f553f0cb0e",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "5:31【山形】被害相次ぐ「ニセ警察詐欺」その手口は？ ニセの警察官かどうか見極めるには",
-        "url": "https://news.yahoo.co.jp/articles/950cd706c74ef6de875c03983db1d37ae4a97b73",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "1:25【山形】ニセ警察詐欺 金地金と暗号資産計4850万円相当 だまし取られる被害",
-        "url": "https://news.yahoo.co.jp/articles/00d95b7da1641356d65ae3b240897e2ce208f108",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ステーブルコインの「1件100万円」上限、JPYCが見直し要望。全銀協は緩和に慎重",
-        "url": "https://news.yahoo.co.jp/articles/9a9bab3bb142b1d7480fbcbe6f14de66eeb5c00e",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "規制対応型DeFiは日本で実現できるか──ＳＭＢＣ日興に聞く「DeFi Gateway」の現在地",
-        "url": "https://news.yahoo.co.jp/articles/beb64ff2f2b185806c770b78464ba5cc6318c27b",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "免許証をスマホでパシャッ！の本人確認、銀行やPayPayがやめるワケ",
         "url": "https://news.yahoo.co.jp/articles/11d14839926d7743bb72269c3b6c6d2c1ecb9281",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "海外口座の決済実態を把握へ 金融庁、脱税やマネロンの恐れ",
+        "url": "https://news.yahoo.co.jp/articles/83d0dfdd57220b521acd26ae7d5fbbb857915a98",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "突然の逮捕 暗号資産での特殊詐欺 犯罪収益75万で有罪判決 罰金・追徴金700万円 男性の後悔",
+        "url": "https://news.yahoo.co.jp/expert/articles/99740e56b40e304bc7daddb20cd9fc7cc134d263",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "420CO0000000020": [
       {
-        "title": "「池袋警察署のフジサキヒロシ」らに60代女性が3900万円、「捜査2課のオオヤマ」らに50代女性が800万円 北海道内で特殊詐欺被害相次ぐ",
-        "url": "https://news.yahoo.co.jp/articles/373df2b9c4082b82b2b61d35b6b944f553f0cb0e",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "5:31【山形】被害相次ぐ「ニセ警察詐欺」その手口は？ ニセの警察官かどうか見極めるには",
-        "url": "https://news.yahoo.co.jp/articles/950cd706c74ef6de875c03983db1d37ae4a97b73",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "1:25【山形】ニセ警察詐欺 金地金と暗号資産計4850万円相当 だまし取られる被害",
-        "url": "https://news.yahoo.co.jp/articles/00d95b7da1641356d65ae3b240897e2ce208f108",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ステーブルコインの「1件100万円」上限、JPYCが見直し要望。全銀協は緩和に慎重",
-        "url": "https://news.yahoo.co.jp/articles/9a9bab3bb142b1d7480fbcbe6f14de66eeb5c00e",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "規制対応型DeFiは日本で実現できるか──ＳＭＢＣ日興に聞く「DeFi Gateway」の現在地",
-        "url": "https://news.yahoo.co.jp/articles/beb64ff2f2b185806c770b78464ba5cc6318c27b",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "免許証をスマホでパシャッ！の本人確認、銀行やPayPayがやめるワケ",
         "url": "https://news.yahoo.co.jp/articles/11d14839926d7743bb72269c3b6c6d2c1ecb9281",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "海外口座の決済実態を把握へ 金融庁、脱税やマネロンの恐れ",
+        "url": "https://news.yahoo.co.jp/articles/83d0dfdd57220b521acd26ae7d5fbbb857915a98",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "突然の逮捕 暗号資産での特殊詐欺 犯罪収益75万で有罪判決 罰金・追徴金700万円 男性の後悔",
+        "url": "https://news.yahoo.co.jp/expert/articles/99740e56b40e304bc7daddb20cd9fc7cc134d263",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "420M60000F5A001": [
       {
-        "title": "「池袋警察署のフジサキヒロシ」らに60代女性が3900万円、「捜査2課のオオヤマ」らに50代女性が800万円 北海道内で特殊詐欺被害相次ぐ",
-        "url": "https://news.yahoo.co.jp/articles/373df2b9c4082b82b2b61d35b6b944f553f0cb0e",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "5:31【山形】被害相次ぐ「ニセ警察詐欺」その手口は？ ニセの警察官かどうか見極めるには",
-        "url": "https://news.yahoo.co.jp/articles/950cd706c74ef6de875c03983db1d37ae4a97b73",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "1:25【山形】ニセ警察詐欺 金地金と暗号資産計4850万円相当 だまし取られる被害",
-        "url": "https://news.yahoo.co.jp/articles/00d95b7da1641356d65ae3b240897e2ce208f108",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ステーブルコインの「1件100万円」上限、JPYCが見直し要望。全銀協は緩和に慎重",
-        "url": "https://news.yahoo.co.jp/articles/9a9bab3bb142b1d7480fbcbe6f14de66eeb5c00e",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "規制対応型DeFiは日本で実現できるか──ＳＭＢＣ日興に聞く「DeFi Gateway」の現在地",
-        "url": "https://news.yahoo.co.jp/articles/beb64ff2f2b185806c770b78464ba5cc6318c27b",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "免許証をスマホでパシャッ！の本人確認、銀行やPayPayがやめるワケ",
         "url": "https://news.yahoo.co.jp/articles/11d14839926d7743bb72269c3b6c6d2c1ecb9281",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "海外口座の決済実態を把握へ 金融庁、脱税やマネロンの恐れ",
+        "url": "https://news.yahoo.co.jp/articles/83d0dfdd57220b521acd26ae7d5fbbb857915a98",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "突然の逮捕 暗号資産での特殊詐欺 犯罪収益75万で有罪判決 罰金・追徴金700万円 男性の後悔",
+        "url": "https://news.yahoo.co.jp/expert/articles/99740e56b40e304bc7daddb20cd9fc7cc134d263",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "324AC0000000228": [
       {
-        "title": "中古車をロシアに不正に輸出",
-        "url": "https://news.yahoo.co.jp/articles/ab370e2f0baa94b2ea77518ff427e16325f5ada5",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "ロシアへの自動車不正輸出事件で韓国籍の男を追送致 さらに79台（約2.1億円分）輸出した疑い（島根）",
         "url": "https://news.yahoo.co.jp/articles/82dfa16b48c39b28ab2566c6b0675a769ef3bd72",
         "source": "Yahoo",
@@ -23413,12 +23287,6 @@
         "date": ""
       },
       {
-        "title": "日本、ロシアに自動車を違法輸出した韓国籍の男性を逮捕",
-        "url": "https://news.yahoo.co.jp/articles/ea2f712125624174b9d6ef4070958badc558a96f",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "ハイブリッド中古車など73台をロシアに不正輸出",
         "url": "https://news.yahoo.co.jp/articles/9983c97a36a1e8cd16aebff74eafc9f6d3668115",
         "source": "Yahoo",
@@ -23427,18 +23295,24 @@
       {
         "title": "1:36ウクライナ侵攻で制裁措置のロシアへ中古車を不正輸出 韓国籍の男を起訴「韓国に運ぶ」と申告（島根）",
         "url": "https://news.yahoo.co.jp/articles/d0f0ee3d4133d42fea47f0b854b8e6f31552e2c1",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "日本政府がロシア系暗号資産取引所ガランテックスを資産凍結対象に",
+        "url": "https://news.yahoo.co.jp/articles/c90895c083df85b18b3be744a3d7669cf8ab655c",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "ついに堪忍袋の緒が切れた安倍首相 韓国への先端素材に輸出規制 泥沼化する日韓関係",
+        "url": "https://news.yahoo.co.jp/expert/articles/756fbb4c8555978c2fc62a212eb122c558c9868a",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "355CO0000000260": [
       {
-        "title": "中古車をロシアに不正に輸出",
-        "url": "https://news.yahoo.co.jp/articles/ab370e2f0baa94b2ea77518ff427e16325f5ada5",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "ロシアへの自動車不正輸出事件で韓国籍の男を追送致 さらに79台（約2.1億円分）輸出した疑い（島根）",
         "url": "https://news.yahoo.co.jp/articles/82dfa16b48c39b28ab2566c6b0675a769ef3bd72",
         "source": "Yahoo",
@@ -23447,12 +23321,6 @@
       {
         "title": "北陸の小さな「無料の鉄道連絡船」先行き不透明!? “電車～船～巨大橋”乗り継ぎ 楽しむなら今のうちか ウクライナに侵攻したロシアへの経済制裁の一環として日本政府は2023年8月、外国為替及び外国貿易法（外為法）に基づいて中古車を含む乗用車の輸出規制",
         "url": "https://news.yahoo.co.jp/articles/7e48212d212a7e0d8217977c8622f3b2e9dd6f9f",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "日本、ロシアに自動車を違法輸出した韓国籍の男性を逮捕",
-        "url": "https://news.yahoo.co.jp/articles/ea2f712125624174b9d6ef4070958badc558a96f",
         "source": "Yahoo",
         "date": ""
       },
@@ -23467,21 +23335,21 @@
         "url": "https://news.yahoo.co.jp/articles/d0f0ee3d4133d42fea47f0b854b8e6f31552e2c1",
         "source": "Yahoo",
         "date": ""
+      },
+      {
+        "title": "日本政府がロシア系暗号資産取引所ガランテックスを資産凍結対象に",
+        "url": "https://news.yahoo.co.jp/articles/c90895c083df85b18b3be744a3d7669cf8ab655c",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "ついに堪忍袋の緒が切れた安倍首相 韓国への先端素材に輸出規制 泥沼化する日韓関係",
+        "url": "https://news.yahoo.co.jp/expert/articles/756fbb4c8555978c2fc62a212eb122c558c9868a",
+        "source": "Yahoo",
+        "date": ""
       }
     ],
     "358AC1000000032": [
-      {
-        "title": "「なんで鍋食べとんですか！ビールまで飲んで！」真冬の夜9時、1,700円を回収するために震えていたノンバンク社員が〈大家〉になって気づいたこと【現役大家CFPが語る実話】",
-        "url": "https://news.yahoo.co.jp/articles/578285c3ba19d0a5d3427f07d7f0fc84181d7d49",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "義父母に500万円の借金があり、夫は援助したいと言っています。自分たちの生活や老後資金も心配ですが、義実家の借金はどこまで援助すべきでしょうか？",
-        "url": "https://news.yahoo.co.jp/articles/9098308fbfdedbc0beea52db6c26f25e99b0118e",
-        "source": "Yahoo",
-        "date": ""
-      },
       {
         "title": "1,000万件超の漏洩が相次ぐ今、CICの開示手数料500円を企業負担にすべき理由",
         "url": "https://news.yahoo.co.jp/expert/articles/381725a52a39e3b03ee116041f1ae4e6c11f5a94",
@@ -23489,149 +23357,81 @@
         "date": ""
       },
       {
-        "title": "『ドラえもん』ひみつ道具「フエール銀行」に1万円を預けたら1日でいくら？ 高校数学から学ぶ「お金が増える・減る仕組み」",
-        "url": "https://news.yahoo.co.jp/articles/e075646910941cbd28318f17cd9e98ab6db21464",
+        "title": "iPhone 実質負担額1〜2円で信用情報が悪化 #クレジットガイダンス の算出理由は？",
+        "url": "https://news.yahoo.co.jp/expert/articles/8cbfbca0ee25bdd335930a48be0c6219b3d2d97e",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "「元アイドルという職業への偏見」“共産党の論客”が今井絵理子議員へのバッシングに苦言",
-        "url": "https://news.yahoo.co.jp/articles/e86ffd6eaf20523eb2d76813172c7fbfb091c8a9",
+        "title": "“消費者金融が恐れる司法書士”が断言 「マイナス金利が多重債務を生む」",
+        "url": "https://news.yahoo.co.jp/expert/articles/cf5e15a8e49adfd5ead53ac7df5f42f014460990",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "丸井グループ人事部長が語る、「赤字2回」からの文化変革（前編）",
-        "url": "https://news.yahoo.co.jp/expert/articles/a2fecc7855c73a4bc2595c81ea01c505bc9469fe",
+        "title": "性行為を条件に高金利で金を貸すヤミ金業が横行 カラダが担保の「ひととき融資」とは",
+        "url": "https://news.yahoo.co.jp/expert/articles/6bc78ae437a957142b7137dd18860892022574fb",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "358CO0000000181": [
       {
-        "title": "「なんで鍋食べとんですか！ビールまで飲んで！」真冬の夜9時、1,700円を回収するために震えていたノンバンク社員が〈大家〉になって気づいたこと【現役大家CFPが語る実話】",
-        "url": "https://news.yahoo.co.jp/articles/578285c3ba19d0a5d3427f07d7f0fc84181d7d49",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "義父母に500万円の借金があり、夫は援助したいと言っています。自分たちの生活や老後資金も心配ですが、義実家の借金はどこまで援助すべきでしょうか？",
-        "url": "https://news.yahoo.co.jp/articles/9098308fbfdedbc0beea52db6c26f25e99b0118e",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "1,000万件超の漏洩が相次ぐ今、CICの開示手数料500円を企業負担にすべき理由",
         "url": "https://news.yahoo.co.jp/expert/articles/381725a52a39e3b03ee116041f1ae4e6c11f5a94",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "『ドラえもん』ひみつ道具「フエール銀行」に1万円を預けたら1日でいくら？ 高校数学から学ぶ「お金が増える・減る仕組み」",
-        "url": "https://news.yahoo.co.jp/articles/e075646910941cbd28318f17cd9e98ab6db21464",
+        "title": "iPhone 実質負担額1〜2円で信用情報が悪化 #クレジットガイダンス の算出理由は？",
+        "url": "https://news.yahoo.co.jp/expert/articles/8cbfbca0ee25bdd335930a48be0c6219b3d2d97e",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "「元アイドルという職業への偏見」“共産党の論客”が今井絵理子議員へのバッシングに苦言",
-        "url": "https://news.yahoo.co.jp/articles/e86ffd6eaf20523eb2d76813172c7fbfb091c8a9",
+        "title": "“消費者金融が恐れる司法書士”が断言 「マイナス金利が多重債務を生む」",
+        "url": "https://news.yahoo.co.jp/expert/articles/cf5e15a8e49adfd5ead53ac7df5f42f014460990",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "丸井グループ人事部長が語る、「赤字2回」からの文化変革（前編）",
-        "url": "https://news.yahoo.co.jp/expert/articles/a2fecc7855c73a4bc2595c81ea01c505bc9469fe",
+        "title": "性行為を条件に高金利で金を貸すヤミ金業が横行 カラダが担保の「ひととき融資」とは",
+        "url": "https://news.yahoo.co.jp/expert/articles/6bc78ae437a957142b7137dd18860892022574fb",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "358M50000040040": [
       {
-        "title": "「なんで鍋食べとんですか！ビールまで飲んで！」真冬の夜9時、1,700円を回収するために震えていたノンバンク社員が〈大家〉になって気づいたこと【現役大家CFPが語る実話】",
-        "url": "https://news.yahoo.co.jp/articles/578285c3ba19d0a5d3427f07d7f0fc84181d7d49",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "義父母に500万円の借金があり、夫は援助したいと言っています。自分たちの生活や老後資金も心配ですが、義実家の借金はどこまで援助すべきでしょうか？",
-        "url": "https://news.yahoo.co.jp/articles/9098308fbfdedbc0beea52db6c26f25e99b0118e",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "1,000万件超の漏洩が相次ぐ今、CICの開示手数料500円を企業負担にすべき理由",
         "url": "https://news.yahoo.co.jp/expert/articles/381725a52a39e3b03ee116041f1ae4e6c11f5a94",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "『ドラえもん』ひみつ道具「フエール銀行」に1万円を預けたら1日でいくら？ 高校数学から学ぶ「お金が増える・減る仕組み」",
-        "url": "https://news.yahoo.co.jp/articles/e075646910941cbd28318f17cd9e98ab6db21464",
+        "title": "iPhone 実質負担額1〜2円で信用情報が悪化 #クレジットガイダンス の算出理由は？",
+        "url": "https://news.yahoo.co.jp/expert/articles/8cbfbca0ee25bdd335930a48be0c6219b3d2d97e",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "「元アイドルという職業への偏見」“共産党の論客”が今井絵理子議員へのバッシングに苦言",
-        "url": "https://news.yahoo.co.jp/articles/e86ffd6eaf20523eb2d76813172c7fbfb091c8a9",
+        "title": "“消費者金融が恐れる司法書士”が断言 「マイナス金利が多重債務を生む」",
+        "url": "https://news.yahoo.co.jp/expert/articles/cf5e15a8e49adfd5ead53ac7df5f42f014460990",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "丸井グループ人事部長が語る、「赤字2回」からの文化変革（前編）",
-        "url": "https://news.yahoo.co.jp/expert/articles/a2fecc7855c73a4bc2595c81ea01c505bc9469fe",
+        "title": "性行為を条件に高金利で金を貸すヤミ金業が横行 カラダが担保の「ひととき融資」とは",
+        "url": "https://news.yahoo.co.jp/expert/articles/6bc78ae437a957142b7137dd18860892022574fb",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "416AC0000000154": [],
     "416CO0000000427": [],
-    "412AC0000000101": [
-      {
-        "title": "金融庁、暗号資産「販売所」への誘導を問題提起。JVCEAに利用者保護強化求める",
-        "url": "https://news.yahoo.co.jp/articles/0e169e43209e261e4bd545f959961e253d9540a7",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "金融庁、暗号資産交換業者の「販売所」誘導を懸念",
-        "url": "https://news.yahoo.co.jp/articles/69da5bfd4853ff494eb27bcdf6ea885a86c555ea",
-        "source": "Yahoo",
-        "date": ""
-      }
-    ],
-    "412CO0000000484": [
-      {
-        "title": "金融庁、暗号資産「販売所」への誘導を問題提起。JVCEAに利用者保護強化求める",
-        "url": "https://news.yahoo.co.jp/articles/0e169e43209e261e4bd545f959961e253d9540a7",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "金融庁、暗号資産交換業者の「販売所」誘導を懸念",
-        "url": "https://news.yahoo.co.jp/articles/69da5bfd4853ff494eb27bcdf6ea885a86c555ea",
-        "source": "Yahoo",
-        "date": ""
-      }
-    ],
+    "412AC0000000101": [],
+    "412CO0000000484": [],
     "356AC0000000059": [
-      {
-        "title": "四国放送がEC事業に参入、阿波銀行100%子会社でECモール運営の阿波銀コネクトに出資",
-        "url": "https://news.yahoo.co.jp/articles/b1b5e62835b9da2f9fb4af8802fa30f272c596e6",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "金融ビジネスモデル「金利ある世界」で新たな展開へ、AIの利活用が最大の焦点に",
-        "url": "https://news.yahoo.co.jp/articles/3e62c4ead5b08ad2dcfe52d0491b59cb06cf8bec",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "今週のWeb3ニュースをおさらい！【毎週土曜日はNADAクイズ_Vol.3】",
-        "url": "https://news.yahoo.co.jp/articles/a21cc789383f039cc484ba46ae08268599ed5928",
-        "source": "Yahoo",
-        "date": ""
-      },
       {
         "title": "【独自】地銀出資先に減税優遇措置を検討 中小企業の再生後押し、金融庁",
         "url": "https://news.yahoo.co.jp/articles/99274ce011c5519c870771a174a522e7f20da279",
@@ -23647,30 +23447,24 @@
       {
         "title": "金融庁の行政処分が公正な社会の実現に役立つわけ",
         "url": "https://news.yahoo.co.jp/expert/articles/5fdcd64756a2c2a30fcf21cd918d923d5a5c29c8",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "金融庁は存亡の危機にある地方銀行をどうするのか",
+        "url": "https://news.yahoo.co.jp/expert/articles/b2371a970b46f39116bb5dfb624d1be46297b9cf",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "日銀法改正から20年、新日銀法の目的を再確認すべき 1998年4月1日に日本銀行法の全文改正を内容とする日本銀行法（日銀法）が施行され、それから20年が経過した。日銀法の第一条と第二条には下記のよう",
+        "url": "https://news.yahoo.co.jp/expert/articles/ce5f476c97cb67c9d8b7ccb2c60cd1692cee2921",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "357CO0000000040": [
       {
-        "title": "四国放送がEC事業に参入、阿波銀行100%子会社でECモール運営の阿波銀コネクトに出資",
-        "url": "https://news.yahoo.co.jp/articles/b1b5e62835b9da2f9fb4af8802fa30f272c596e6",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "金融ビジネスモデル「金利ある世界」で新たな展開へ、AIの利活用が最大の焦点に",
-        "url": "https://news.yahoo.co.jp/articles/3e62c4ead5b08ad2dcfe52d0491b59cb06cf8bec",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "今週のWeb3ニュースをおさらい！【毎週土曜日はNADAクイズ_Vol.3】",
-        "url": "https://news.yahoo.co.jp/articles/a21cc789383f039cc484ba46ae08268599ed5928",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "【独自】地銀出資先に減税優遇措置を検討 中小企業の再生後押し、金融庁",
         "url": "https://news.yahoo.co.jp/articles/99274ce011c5519c870771a174a522e7f20da279",
         "source": "Yahoo",
@@ -23685,30 +23479,24 @@
       {
         "title": "金融庁の行政処分が公正な社会の実現に役立つわけ",
         "url": "https://news.yahoo.co.jp/expert/articles/5fdcd64756a2c2a30fcf21cd918d923d5a5c29c8",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "金融庁は存亡の危機にある地方銀行をどうするのか",
+        "url": "https://news.yahoo.co.jp/expert/articles/b2371a970b46f39116bb5dfb624d1be46297b9cf",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "日銀法改正から20年、新日銀法の目的を再確認すべき 1998年4月1日に日本銀行法の全文改正を内容とする日本銀行法（日銀法）が施行され、それから20年が経過した。日銀法の第一条と第二条には下記のよう",
+        "url": "https://news.yahoo.co.jp/expert/articles/ce5f476c97cb67c9d8b7ccb2c60cd1692cee2921",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "357M50000040010": [
       {
-        "title": "四国放送がEC事業に参入、阿波銀行100%子会社でECモール運営の阿波銀コネクトに出資",
-        "url": "https://news.yahoo.co.jp/articles/b1b5e62835b9da2f9fb4af8802fa30f272c596e6",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "金融ビジネスモデル「金利ある世界」で新たな展開へ、AIの利活用が最大の焦点に",
-        "url": "https://news.yahoo.co.jp/articles/3e62c4ead5b08ad2dcfe52d0491b59cb06cf8bec",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "今週のWeb3ニュースをおさらい！【毎週土曜日はNADAクイズ_Vol.3】",
-        "url": "https://news.yahoo.co.jp/articles/a21cc789383f039cc484ba46ae08268599ed5928",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "【独自】地銀出資先に減税優遇措置を検討 中小企業の再生後押し、金融庁",
         "url": "https://news.yahoo.co.jp/articles/99274ce011c5519c870771a174a522e7f20da279",
         "source": "Yahoo",
@@ -23723,30 +23511,24 @@
       {
         "title": "金融庁の行政処分が公正な社会の実現に役立つわけ",
         "url": "https://news.yahoo.co.jp/expert/articles/5fdcd64756a2c2a30fcf21cd918d923d5a5c29c8",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "金融庁は存亡の危機にある地方銀行をどうするのか",
+        "url": "https://news.yahoo.co.jp/expert/articles/b2371a970b46f39116bb5dfb624d1be46297b9cf",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "日銀法改正から20年、新日銀法の目的を再確認すべき 1998年4月1日に日本銀行法の全文改正を内容とする日本銀行法（日銀法）が施行され、それから20年が経過した。日銀法の第一条と第二条には下記のよう",
+        "url": "https://news.yahoo.co.jp/expert/articles/ce5f476c97cb67c9d8b7ccb2c60cd1692cee2921",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-kantoku-city": [
       {
-        "title": "四国放送がEC事業に参入、阿波銀行100%子会社でECモール運営の阿波銀コネクトに出資",
-        "url": "https://news.yahoo.co.jp/articles/b1b5e62835b9da2f9fb4af8802fa30f272c596e6",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "金融ビジネスモデル「金利ある世界」で新たな展開へ、AIの利活用が最大の焦点に",
-        "url": "https://news.yahoo.co.jp/articles/3e62c4ead5b08ad2dcfe52d0491b59cb06cf8bec",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "今週のWeb3ニュースをおさらい！【毎週土曜日はNADAクイズ_Vol.3】",
-        "url": "https://news.yahoo.co.jp/articles/a21cc789383f039cc484ba46ae08268599ed5928",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "【独自】地銀出資先に減税優遇措置を検討 中小企業の再生後押し、金融庁",
         "url": "https://news.yahoo.co.jp/articles/99274ce011c5519c870771a174a522e7f20da279",
         "source": "Yahoo",
@@ -23761,30 +23543,24 @@
       {
         "title": "金融庁の行政処分が公正な社会の実現に役立つわけ",
         "url": "https://news.yahoo.co.jp/expert/articles/5fdcd64756a2c2a30fcf21cd918d923d5a5c29c8",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "金融庁は存亡の危機にある地方銀行をどうするのか",
+        "url": "https://news.yahoo.co.jp/expert/articles/b2371a970b46f39116bb5dfb624d1be46297b9cf",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "日銀法改正から20年、新日銀法の目的を再確認すべき 1998年4月1日に日本銀行法の全文改正を内容とする日本銀行法（日銀法）が施行され、それから20年が経過した。日銀法の第一条と第二条には下記のよう",
+        "url": "https://news.yahoo.co.jp/expert/articles/ce5f476c97cb67c9d8b7ccb2c60cd1692cee2921",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-kantoku-chusho": [
       {
-        "title": "四国放送がEC事業に参入、阿波銀行100%子会社でECモール運営の阿波銀コネクトに出資",
-        "url": "https://news.yahoo.co.jp/articles/b1b5e62835b9da2f9fb4af8802fa30f272c596e6",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "金融ビジネスモデル「金利ある世界」で新たな展開へ、AIの利活用が最大の焦点に",
-        "url": "https://news.yahoo.co.jp/articles/3e62c4ead5b08ad2dcfe52d0491b59cb06cf8bec",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "今週のWeb3ニュースをおさらい！【毎週土曜日はNADAクイズ_Vol.3】",
-        "url": "https://news.yahoo.co.jp/articles/a21cc789383f039cc484ba46ae08268599ed5928",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "【独自】地銀出資先に減税優遇措置を検討 中小企業の再生後押し、金融庁",
         "url": "https://news.yahoo.co.jp/articles/99274ce011c5519c870771a174a522e7f20da279",
         "source": "Yahoo",
@@ -23801,33 +23577,21 @@
         "url": "https://news.yahoo.co.jp/expert/articles/5fdcd64756a2c2a30fcf21cd918d923d5a5c29c8",
         "source": "Yahoo",
         "date": ""
+      },
+      {
+        "title": "金融庁は存亡の危機にある地方銀行をどうするのか",
+        "url": "https://news.yahoo.co.jp/expert/articles/b2371a970b46f39116bb5dfb624d1be46297b9cf",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "日銀法改正から20年、新日銀法の目的を再確認すべき 1998年4月1日に日本銀行法の全文改正を内容とする日本銀行法（日銀法）が施行され、それから20年が経過した。日銀法の第一条と第二条には下記のよう",
+        "url": "https://news.yahoo.co.jp/expert/articles/ce5f476c97cb67c9d8b7ccb2c60cd1692cee2921",
+        "source": "Yahoo",
+        "date": ""
       }
     ],
     "417AC0000000086": [
-      {
-        "title": "《情報漏洩の楽天証券への集団訴訟を準備》牧野裕貴弁護士が提言、企業に求められる“多く集めて持つ”から“不必要なデータは捨てる”への転換 「個人情報保護の仕組みを確立させるのは今しかない」",
-        "url": "https://news.yahoo.co.jp/articles/ea363a7fc63d23887a9e0b9ff8d5b8b0505f7c47",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "パワハラ、不倫",
-        "url": "https://news.yahoo.co.jp/articles/02315fc26058ca191b7a5021380435500c2cdc46",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "もし日本政府が「JT株」をすべて売却したら？──「約4兆円」が持つ意味を考える",
-        "url": "https://news.yahoo.co.jp/expert/articles/dfc2a6f88bf4aba92c1966fa55d2b36abfb8ad01",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "「胸を触られ、ホテルに誘われた」就活生につけ込む悪質セクハラ",
-        "url": "https://news.yahoo.co.jp/articles/3467b8acd90daa08d134b0c7282d11ce5dc8faf6",
-        "source": "Yahoo",
-        "date": ""
-      },
       {
         "title": "「よかれと思った贈与」が紛争を招く？ 企業の「自社株承継」を揺るがす特別受益の誤算とは",
         "url": "https://news.yahoo.co.jp/articles/b750435f5c4351a01316cee8d0e4cf64e8bfcbbf",
@@ -23837,36 +23601,36 @@
       {
         "title": "アクティビストの排除？ 法務省が進める株主提案権の要件見直しが「改悪」となる理由",
         "url": "https://news.yahoo.co.jp/articles/07714fa870578c7a703c7eb365ea5a54944a5572",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "オーナー経営者は要注意――非上場株の相続税評価見直しで事業承継はどう変わるのか",
+        "url": "https://news.yahoo.co.jp/articles/18d63490447c383373006fdf3ad49cfb01184b48",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "オンライン株主総会を緩和 法制審、会社法の中間試案",
+        "url": "https://news.yahoo.co.jp/articles/7c5c2f8ee856469d6b0c5822e403d172c15e98de",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "市民団体によるテレビ朝日HDへの株主提案。｢ワイドショーで幻冬舎の本の宣伝・広告があった｣と疑義呈す",
+        "url": "https://news.yahoo.co.jp/expert/articles/083a01f3eb804bb65ae0e40e66ad4855c05f4cd8",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "日産「指名委員会」が社長人事で大失態 社外取締役の限界",
+        "url": "https://news.yahoo.co.jp/expert/articles/8366901965e5a8f1b898de053a63d6045940e5df",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "417CO0000000364": [
       {
-        "title": "《情報漏洩の楽天証券への集団訴訟を準備》牧野裕貴弁護士が提言、企業に求められる“多く集めて持つ”から“不必要なデータは捨てる”への転換 「個人情報保護の仕組みを確立させるのは今しかない」",
-        "url": "https://news.yahoo.co.jp/articles/ea363a7fc63d23887a9e0b9ff8d5b8b0505f7c47",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "パワハラ、不倫",
-        "url": "https://news.yahoo.co.jp/articles/02315fc26058ca191b7a5021380435500c2cdc46",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "もし日本政府が「JT株」をすべて売却したら？──「約4兆円」が持つ意味を考える",
-        "url": "https://news.yahoo.co.jp/expert/articles/dfc2a6f88bf4aba92c1966fa55d2b36abfb8ad01",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "「胸を触られ、ホテルに誘われた」就活生につけ込む悪質セクハラ",
-        "url": "https://news.yahoo.co.jp/articles/3467b8acd90daa08d134b0c7282d11ce5dc8faf6",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "「よかれと思った贈与」が紛争を招く？ 企業の「自社株承継」を揺るがす特別受益の誤算とは",
         "url": "https://news.yahoo.co.jp/articles/b750435f5c4351a01316cee8d0e4cf64e8bfcbbf",
         "source": "Yahoo",
@@ -23875,36 +23639,36 @@
       {
         "title": "アクティビストの排除？ 法務省が進める株主提案権の要件見直しが「改悪」となる理由",
         "url": "https://news.yahoo.co.jp/articles/07714fa870578c7a703c7eb365ea5a54944a5572",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "オーナー経営者は要注意――非上場株の相続税評価見直しで事業承継はどう変わるのか",
+        "url": "https://news.yahoo.co.jp/articles/18d63490447c383373006fdf3ad49cfb01184b48",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "オンライン株主総会を緩和 法制審、会社法の中間試案",
+        "url": "https://news.yahoo.co.jp/articles/7c5c2f8ee856469d6b0c5822e403d172c15e98de",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "市民団体によるテレビ朝日HDへの株主提案。｢ワイドショーで幻冬舎の本の宣伝・広告があった｣と疑義呈す",
+        "url": "https://news.yahoo.co.jp/expert/articles/083a01f3eb804bb65ae0e40e66ad4855c05f4cd8",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "日産「指名委員会」が社長人事で大失態 社外取締役の限界",
+        "url": "https://news.yahoo.co.jp/expert/articles/8366901965e5a8f1b898de053a63d6045940e5df",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "418M60000010012": [
       {
-        "title": "《情報漏洩の楽天証券への集団訴訟を準備》牧野裕貴弁護士が提言、企業に求められる“多く集めて持つ”から“不必要なデータは捨てる”への転換 「個人情報保護の仕組みを確立させるのは今しかない」",
-        "url": "https://news.yahoo.co.jp/articles/ea363a7fc63d23887a9e0b9ff8d5b8b0505f7c47",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "パワハラ、不倫",
-        "url": "https://news.yahoo.co.jp/articles/02315fc26058ca191b7a5021380435500c2cdc46",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "もし日本政府が「JT株」をすべて売却したら？──「約4兆円」が持つ意味を考える",
-        "url": "https://news.yahoo.co.jp/expert/articles/dfc2a6f88bf4aba92c1966fa55d2b36abfb8ad01",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "「胸を触られ、ホテルに誘われた」就活生につけ込む悪質セクハラ",
-        "url": "https://news.yahoo.co.jp/articles/3467b8acd90daa08d134b0c7282d11ce5dc8faf6",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "「よかれと思った贈与」が紛争を招く？ 企業の「自社株承継」を揺るがす特別受益の誤算とは",
         "url": "https://news.yahoo.co.jp/articles/b750435f5c4351a01316cee8d0e4cf64e8bfcbbf",
         "source": "Yahoo",
@@ -23913,36 +23677,36 @@
       {
         "title": "アクティビストの排除？ 法務省が進める株主提案権の要件見直しが「改悪」となる理由",
         "url": "https://news.yahoo.co.jp/articles/07714fa870578c7a703c7eb365ea5a54944a5572",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "オーナー経営者は要注意――非上場株の相続税評価見直しで事業承継はどう変わるのか",
+        "url": "https://news.yahoo.co.jp/articles/18d63490447c383373006fdf3ad49cfb01184b48",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "オンライン株主総会を緩和 法制審、会社法の中間試案",
+        "url": "https://news.yahoo.co.jp/articles/7c5c2f8ee856469d6b0c5822e403d172c15e98de",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "市民団体によるテレビ朝日HDへの株主提案。｢ワイドショーで幻冬舎の本の宣伝・広告があった｣と疑義呈す",
+        "url": "https://news.yahoo.co.jp/expert/articles/083a01f3eb804bb65ae0e40e66ad4855c05f4cd8",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "日産「指名委員会」が社長人事で大失態 社外取締役の限界",
+        "url": "https://news.yahoo.co.jp/expert/articles/8366901965e5a8f1b898de053a63d6045940e5df",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "418M60000010013": [
       {
-        "title": "《情報漏洩の楽天証券への集団訴訟を準備》牧野裕貴弁護士が提言、企業に求められる“多く集めて持つ”から“不必要なデータは捨てる”への転換 「個人情報保護の仕組みを確立させるのは今しかない」",
-        "url": "https://news.yahoo.co.jp/articles/ea363a7fc63d23887a9e0b9ff8d5b8b0505f7c47",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "パワハラ、不倫",
-        "url": "https://news.yahoo.co.jp/articles/02315fc26058ca191b7a5021380435500c2cdc46",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "もし日本政府が「JT株」をすべて売却したら？──「約4兆円」が持つ意味を考える",
-        "url": "https://news.yahoo.co.jp/expert/articles/dfc2a6f88bf4aba92c1966fa55d2b36abfb8ad01",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "「胸を触られ、ホテルに誘われた」就活生につけ込む悪質セクハラ",
-        "url": "https://news.yahoo.co.jp/articles/3467b8acd90daa08d134b0c7282d11ce5dc8faf6",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "「よかれと思った贈与」が紛争を招く？ 企業の「自社株承継」を揺るがす特別受益の誤算とは",
         "url": "https://news.yahoo.co.jp/articles/b750435f5c4351a01316cee8d0e4cf64e8bfcbbf",
         "source": "Yahoo",
@@ -23951,36 +23715,36 @@
       {
         "title": "アクティビストの排除？ 法務省が進める株主提案権の要件見直しが「改悪」となる理由",
         "url": "https://news.yahoo.co.jp/articles/07714fa870578c7a703c7eb365ea5a54944a5572",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "オーナー経営者は要注意――非上場株の相続税評価見直しで事業承継はどう変わるのか",
+        "url": "https://news.yahoo.co.jp/articles/18d63490447c383373006fdf3ad49cfb01184b48",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "オンライン株主総会を緩和 法制審、会社法の中間試案",
+        "url": "https://news.yahoo.co.jp/articles/7c5c2f8ee856469d6b0c5822e403d172c15e98de",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "市民団体によるテレビ朝日HDへの株主提案。｢ワイドショーで幻冬舎の本の宣伝・広告があった｣と疑義呈す",
+        "url": "https://news.yahoo.co.jp/expert/articles/083a01f3eb804bb65ae0e40e66ad4855c05f4cd8",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "日産「指名委員会」が社長人事で大失態 社外取締役の限界",
+        "url": "https://news.yahoo.co.jp/expert/articles/8366901965e5a8f1b898de053a63d6045940e5df",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "418M60000010014": [
       {
-        "title": "《情報漏洩の楽天証券への集団訴訟を準備》牧野裕貴弁護士が提言、企業に求められる“多く集めて持つ”から“不必要なデータは捨てる”への転換 「個人情報保護の仕組みを確立させるのは今しかない」",
-        "url": "https://news.yahoo.co.jp/articles/ea363a7fc63d23887a9e0b9ff8d5b8b0505f7c47",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "パワハラ、不倫",
-        "url": "https://news.yahoo.co.jp/articles/02315fc26058ca191b7a5021380435500c2cdc46",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "もし日本政府が「JT株」をすべて売却したら？──「約4兆円」が持つ意味を考える",
-        "url": "https://news.yahoo.co.jp/expert/articles/dfc2a6f88bf4aba92c1966fa55d2b36abfb8ad01",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "「胸を触られ、ホテルに誘われた」就活生につけ込む悪質セクハラ",
-        "url": "https://news.yahoo.co.jp/articles/3467b8acd90daa08d134b0c7282d11ce5dc8faf6",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "「よかれと思った贈与」が紛争を招く？ 企業の「自社株承継」を揺るがす特別受益の誤算とは",
         "url": "https://news.yahoo.co.jp/articles/b750435f5c4351a01316cee8d0e4cf64e8bfcbbf",
         "source": "Yahoo",
@@ -23989,6 +23753,30 @@
       {
         "title": "アクティビストの排除？ 法務省が進める株主提案権の要件見直しが「改悪」となる理由",
         "url": "https://news.yahoo.co.jp/articles/07714fa870578c7a703c7eb365ea5a54944a5572",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "オーナー経営者は要注意――非上場株の相続税評価見直しで事業承継はどう変わるのか",
+        "url": "https://news.yahoo.co.jp/articles/18d63490447c383373006fdf3ad49cfb01184b48",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "オンライン株主総会を緩和 法制審、会社法の中間試案",
+        "url": "https://news.yahoo.co.jp/articles/7c5c2f8ee856469d6b0c5822e403d172c15e98de",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "市民団体によるテレビ朝日HDへの株主提案。｢ワイドショーで幻冬舎の本の宣伝・広告があった｣と疑義呈す",
+        "url": "https://news.yahoo.co.jp/expert/articles/083a01f3eb804bb65ae0e40e66ad4855c05f4cd8",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "日産「指名委員会」が社長人事で大失態 社外取締役の限界",
+        "url": "https://news.yahoo.co.jp/expert/articles/8366901965e5a8f1b898de053a63d6045940e5df",
         "source": "Yahoo",
         "date": ""
       }
