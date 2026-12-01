@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-01T02:55:22.124Z",
+  "generatedAt": "2026-12-01T03:42:45.497Z",
   "items": [
+    {
+      "agency": "香港金融管理局（HKMA）",
+      "title": "AoF Financial Leaders Programme Completes 2026 Field Trip to Beijing",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261201-3/",
+      "date": "2026-12-01",
+      "region": "overseas",
+      "detectedAt": "2026-12-01T03:42:45.497Z",
+      "enriched": "2026-12-01T03:43:27.982Z",
+      "enrichV": 2
+    },
     {
       "agency": "日本証券業協会",
       "title": "協会員の異動状況等を更新しました。",
@@ -23943,6 +23953,12 @@
     ],
     "429M60000002007": [
       {
+        "title": "【時論】市場経済の原則から外れる韓国金融委員会の政策",
+        "url": "https://news.yahoo.co.jp/articles/705ef31460b132d6ead024d89128583f780392c2",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "中国が越境賭博の取り締まり強化、資本流出抑制-最長3年の出国制限も",
         "url": "https://news.yahoo.co.jp/articles/3bb98f63feabbb20d1dc1a851a968c51a734f2e6",
         "source": "Yahoo",
@@ -23969,18 +23985,18 @@
       {
         "title": "ようやく動き出した米国SEC・CFTCの委員人事",
         "url": "https://news.yahoo.co.jp/articles/655de385887cb2e6b859f30e01034b19bb9eb5d6",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "バイナンス、ブラジル中銀から為替業務の認可取得。現地法人で3つ目",
-        "url": "https://news.yahoo.co.jp/articles/9e2ab5d841557e35c5137e779ce9f7f25c3cdd16",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-16": [
       {
+        "title": "【時論】市場経済の原則から外れる韓国金融委員会の政策",
+        "url": "https://news.yahoo.co.jp/articles/705ef31460b132d6ead024d89128583f780392c2",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "中国が越境賭博の取り締まり強化、資本流出抑制-最長3年の出国制限も",
         "url": "https://news.yahoo.co.jp/articles/3bb98f63feabbb20d1dc1a851a968c51a734f2e6",
         "source": "Yahoo",
@@ -24007,12 +24023,6 @@
       {
         "title": "ようやく動き出した米国SEC・CFTCの委員人事",
         "url": "https://news.yahoo.co.jp/articles/655de385887cb2e6b859f30e01034b19bb9eb5d6",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "バイナンス、ブラジル中銀から為替業務の認可取得。現地法人で3つ目",
-        "url": "https://news.yahoo.co.jp/articles/9e2ab5d841557e35c5137e779ce9f7f25c3cdd16",
         "source": "Yahoo",
         "date": ""
       }
@@ -24171,6 +24181,12 @@
     ],
     "505M60000002048": [
       {
+        "title": "【独自】デジタル庁、ステーブルコインで給付金を検討──シンガポールなど海外事例を調査",
+        "url": "https://news.yahoo.co.jp/articles/96ea467269ba0854263b7b8d1bdbd4dd8f879d4c",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "ステーブルコインとトークン化預金──3メガ銀は「両にらみ」、2大証券は実需を見極め【NIKKEI・NADAデジタルアセットカンファレンス2026】",
         "url": "https://news.yahoo.co.jp/articles/b3033edb587c61891a2b23795abcb9a5887c68f9",
         "source": "Yahoo",
@@ -24197,18 +24213,18 @@
       {
         "title": "JPYC、横浜キャピタルから新株予約権付融資で3億円調達",
         "url": "https://news.yahoo.co.jp/articles/34ac347482bb3b82f5f7cac6f948ffd749acd7ae",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "日銀・神山理事、トークン化金融で中央銀行マネーの役割を強調",
-        "url": "https://news.yahoo.co.jp/articles/0be04c17aa8ae80d6d893d0df62639b21e67aabc",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-17": [
       {
+        "title": "【独自】デジタル庁、ステーブルコインで給付金を検討──シンガポールなど海外事例を調査",
+        "url": "https://news.yahoo.co.jp/articles/96ea467269ba0854263b7b8d1bdbd4dd8f879d4c",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "ステーブルコインとトークン化預金──3メガ銀は「両にらみ」、2大証券は実需を見極め【NIKKEI・NADAデジタルアセットカンファレンス2026】",
         "url": "https://news.yahoo.co.jp/articles/b3033edb587c61891a2b23795abcb9a5887c68f9",
         "source": "Yahoo",
@@ -24235,12 +24251,6 @@
       {
         "title": "JPYC、横浜キャピタルから新株予約権付融資で3億円調達",
         "url": "https://news.yahoo.co.jp/articles/34ac347482bb3b82f5f7cac6f948ffd749acd7ae",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "日銀・神山理事、トークン化金融で中央銀行マネーの役割を強調",
-        "url": "https://news.yahoo.co.jp/articles/0be04c17aa8ae80d6d893d0df62639b21e67aabc",
         "source": "Yahoo",
         "date": ""
       }
