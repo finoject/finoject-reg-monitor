@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T23:42:09.342Z",
+  "generatedAt": "2026-12-01T01:23:54.963Z",
   "items": [
     {
       "agency": "金融庁",
@@ -13,6 +13,46 @@
         "金融審議会の成長企業への資金供給在り方等WG第4回を令和8年12月4日9時00分～11時00分、中央合同庁舎第7号館13階で開催（オンライン併用）。",
         "一般傍聴席は設置せず、YouTubeでの配信により傍聴可能。会議後に議事録を金融庁ウェブサイトで公表。",
         "問合せは企画市場局信用課（電話0570-016811または03-5251-6811）で受け付け、平日10時～17時対応。"
+      ],
+      "aiSumV": 3
+    },
+    {
+      "agency": "日本証券業協会",
+      "title": "協会員の異動状況等を更新しました。",
+      "url": "https://www.jsda.or.jp/kyoukaiin/kyoukaiin/kanyuu/index.html",
+      "date": "2026-12-01",
+      "detectedAt": "2026-12-01T01:23:54.963Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "山形證券株式会社及び三津井証券株式会社が2026年6月1日付けで金融商品仲介業の登録を受けることにより金融商品取引業の登録が失効し、同日付けで日本証券業協会から脱退。",
+        "該当会員は定款第25条第1項に基づき脱退を申請し、協会がこれを承認したことで、定款第11条第2項及び第12条第2項により会員資格を喪失し会員権が消滅。",
+        "脱退日は2026年6月1日で、脱退に伴う手続きは日本証券業協会定款の規定に基づき処理される。"
+      ],
+      "aiSumV": 3,
+      "updated": true,
+      "enriched": "2026-12-01T01:24:01.927Z"
+    },
+    {
+      "agency": "日本証券業協会",
+      "title": "登録金融機関の本協会加入について",
+      "url": "https://www.jsda.or.jp/houdou/2026/20261201.html",
+      "date": "2026-12-01",
+      "detectedAt": "2026-12-01T01:23:54.963Z",
+      "enriched": "2026-12-01T01:24:01.927Z",
+      "enrichV": 2
+    },
+    {
+      "agency": "JVCEA",
+      "title": "移転制限が付された暗号資産の情報提供及び公表に関する規則第5条第3項に基づく公表について更新しました。",
+      "url": "https://jvcea.or.jp/information/statistics-reports/20261201-001/",
+      "date": "2026-12-01",
+      "detectedAt": "2026-12-01T01:23:54.963Z",
+      "enriched": "2026-12-01T01:24:04.377Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "JVCEA規則第5条第3項に基づき、移転制限が付された暗号資産に関する情報提供及び公表内容を2026年12月1日付で更新した。",
+        "暗号資産交換業者は同規則に基づき、移転制限付き資産の情報をJVCEAが指定する方法で提供・公表すること。",
+        "移転制限付き暗号資産の情報公表はJVCEA規則第5条第3項に基づき実施され、詳細は同協会公表ページで確認する必要がある。"
       ],
       "aiSumV": 3
     },
@@ -1296,22 +1336,6 @@
       "aiSumV": 3,
       "updated": true,
       "enriched": "2026-11-24T02:28:02.330Z"
-    },
-    {
-      "agency": "日本証券業協会",
-      "title": "協会員の異動状況等を更新しました。",
-      "url": "https://www.jsda.or.jp/kyoukaiin/kyoukaiin/kanyuu/index.html",
-      "date": "2026-11-24",
-      "detectedAt": "2026-11-24T00:26:22.276Z",
-      "enrichV": 2,
-      "aiSummary": [
-        "山形證券株式会社及び三津井証券株式会社が2026年6月1日付けで金融商品仲介業の登録を受けることにより金融商品取引業の登録が失効し、同日付けで日本証券業協会から脱退。",
-        "該当会員は定款第25条第1項に基づき脱退を申請し、協会がこれを承認したことで、定款第11条第2項及び第12条第2項により会員資格を喪失し会員権が消滅。",
-        "脱退日は2026年6月1日で、脱退に伴う手続きは日本証券業協会定款の規定に基づき処理される。"
-      ],
-      "aiSumV": 3,
-      "updated": true,
-      "enriched": "2026-11-24T00:26:28.241Z"
     },
     {
       "agency": "日本銀行",
@@ -22490,6 +22514,12 @@
     ],
     "429M60000002007": [
       {
+        "title": "中国が越境賭博の取り締まり強化、資本流出抑制-最長3年の出国制限も",
+        "url": "https://news.yahoo.co.jp/articles/3bb98f63feabbb20d1dc1a851a968c51a734f2e6",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "ICEとOKXの合弁、トークン化株式の取引の場を開設──許可制のAMMで売買する仕組みと、発行体67社の異議【MCB FinTechカタログ通信】",
         "url": "https://news.yahoo.co.jp/articles/eef141f3a0724d737e3074bccef40eb2e6925673",
         "source": "Yahoo",
@@ -22516,18 +22546,18 @@
       {
         "title": "バイナンス、ブラジル中銀から為替業務の認可取得。現地法人で3つ目",
         "url": "https://news.yahoo.co.jp/articles/9e2ab5d841557e35c5137e779ce9f7f25c3cdd16",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "暗号資産は「暗号を破らずに盗める」──AIを悪用する攻撃者は資金を動かす権限を狙う",
-        "url": "https://news.yahoo.co.jp/articles/2b4d92e4636cb272cf876b9e757582dfc32a3cc3",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-16": [
       {
+        "title": "中国が越境賭博の取り締まり強化、資本流出抑制-最長3年の出国制限も",
+        "url": "https://news.yahoo.co.jp/articles/3bb98f63feabbb20d1dc1a851a968c51a734f2e6",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "ICEとOKXの合弁、トークン化株式の取引の場を開設──許可制のAMMで売買する仕組みと、発行体67社の異議【MCB FinTechカタログ通信】",
         "url": "https://news.yahoo.co.jp/articles/eef141f3a0724d737e3074bccef40eb2e6925673",
         "source": "Yahoo",
@@ -22554,12 +22584,6 @@
       {
         "title": "バイナンス、ブラジル中銀から為替業務の認可取得。現地法人で3つ目",
         "url": "https://news.yahoo.co.jp/articles/9e2ab5d841557e35c5137e779ce9f7f25c3cdd16",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "暗号資産は「暗号を破らずに盗める」──AIを悪用する攻撃者は資金を動かす権限を狙う",
-        "url": "https://news.yahoo.co.jp/articles/2b4d92e4636cb272cf876b9e757582dfc32a3cc3",
         "source": "Yahoo",
         "date": ""
       }
