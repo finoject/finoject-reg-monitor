@@ -4,56 +4,81 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>finoject Financial Regulation Watch</title>
+<!-- 書体はfinojectデザイン基準（第5版）＝和文 Noto Sans JP／英字の小見出し・数字 Jost -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap">
 <style>
-  :root{ --bg:#0b1220; --card:#121b2e; --line:#26334d; --fg:#e8eefb; --muted:#8da3c6; --accent:#2e6cf0; }
+  /* 色はfinojectブランドキットの値。主色=YInMnブルー #2E5090／本文 #32414B／補足 #6E7A85／
+     罫 #D7DCE3／地 #F7F7F5／アクセント #A13B34（小さく効かせる箇所だけ）。
+     Webは白地にコーポレートカラーを載せる＝基準どおり白基調にした（従来は紺地だった）。 */
+  :root{ --bg:#ffffff; --card:#ffffff; --line:#D7DCE3; --fg:#32414B; --muted:#6E7A85;
+         --accent:#2E5090; --accent2:#A13B34; --tint:#F7F7F5; --navy:#0D1B3E; --green:#0E7C7B; --orange:#D9822B; }
   *{ box-sizing:border-box; }
-  body{ margin:0; background:var(--bg); color:var(--fg);
-    font-family:"Segoe UI","Hiragino Sans","Meiryo",sans-serif; -webkit-text-size-adjust:100%; }
-  #portal{ background:#0e1626; border-bottom:1px solid var(--line); padding:8px 18px; font-size:13px; }
-  #portal .wrap{ display:flex; gap:16px; align-items:center; }
-  #portal .pcur{ color:#fff; font-weight:700; }
-  #portal a{ color:#9fb4d6; text-decoration:none; }
-  #portal a:hover{ color:#7fb0ff; text-decoration:underline; }
-  .ref{ flex:none; display:inline-block; font-size:11px; margin-top:2px; padding:2px 8px; border-radius:6px;
-    background:#13243f; color:#8fd0ff; border:1px solid #2b66c0; text-decoration:none; white-space:nowrap; }
-  .ref:hover{ background:#1c3a63; color:#cfe7ff; }
+  html,body{ margin:0; background:var(--bg); color:var(--fg);
+    font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic UI","Meiryo",system-ui,sans-serif;
+    letter-spacing:.04em; line-height:1.6; -webkit-text-size-adjust:100%; }
+  /* ボタン・入力欄は既定で書体を継承しない */
+  button,input,select,textarea{ font-family:inherit; letter-spacing:inherit; }
+
+  #portal{ background:var(--tint); border-bottom:1px solid var(--line); padding:9px 18px; font-size:13px; }
+  #portal .wrap{ display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  /* 英字だけの箱は Jost（基準の混植ルール） */
+  #portal .pcur{ font-family:"Jost","Noto Sans JP",system-ui,sans-serif; letter-spacing:.06em;
+    color:var(--accent); font-weight:700; }
+  #portal a{ font-family:"Jost","Noto Sans JP",system-ui,sans-serif; letter-spacing:.06em;
+    color:var(--muted); text-decoration:none; }
+  #portal a:hover{ color:var(--accent); text-decoration:underline; }
+
+  .ref{ flex:none; display:inline-block; font-size:11.5px; margin-top:2px; padding:2px 8px; border-radius:6px;
+    background:var(--tint); color:var(--accent); border:1px solid var(--line); text-decoration:none; white-space:nowrap; }
+  .ref:hover{ background:#E8EDF5; color:var(--accent); }
   .itembody{ flex:1; min-width:0; }
   .refs{ display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }
-  .ref .acount{ margin-left:5px; font-size:10px; font-weight:700; color:#a9d4ff; }
-  .ref .kind{ margin-left:6px; font-size:10px; font-weight:700; padding:0 5px; border-radius:4px; background:#2b66c0; color:#eaf3ff; }
-  .ref .k-パブコメ{ background:#b45309; color:#fff; }
-  .ref .k-改正{ background:#1d4ed8; color:#fff; }
-  .ref .k-公布{ background:#15803d; color:#fff; }
-  .ref .k-ガイドライン{ background:#7c3aed; color:#fff; }
-  .ref .k-告示, .ref .k-通達等{ background:#475569; color:#fff; }
+  .ref .acount{ margin-left:5px; font-size:11px; font-weight:700; color:var(--muted); }
+  .ref .kind{ margin-left:6px; font-size:11px; font-weight:700; padding:0 5px; border-radius:4px;
+    background:var(--accent); color:#fff; }
+  /* 種別の色も基準のパレット内で割り当てる＝「色は意味で使う」 */
+  .ref .k-パブコメ{ background:var(--orange); color:#fff; }
+  .ref .k-改正{ background:var(--accent); color:#fff; }
+  .ref .k-公布{ background:var(--green); color:#fff; }
+  .ref .k-ガイドライン{ background:var(--navy); color:#fff; }
+  .ref .k-告示, .ref .k-通達等{ background:var(--muted); color:#fff; }
+
   /* portal＋header をまとめて画面上部に固定（スクロールしても法令ビューアリンク・フィルタが消えない）*/
   .topbar{ position:sticky; top:0; z-index:10; }
-  header{ background:rgba(11,18,32,0.95); backdrop-filter:blur(8px);
+  header{ background:rgba(255,255,255,0.96); backdrop-filter:blur(8px);
     border-bottom:1px solid var(--line); padding:14px 18px; }
   .wrap{ max-width:880px; margin:0 auto; }
-  h1{ font-size:18px; margin:0 0 2px; }
+  h1{ font-family:"Jost","Noto Sans JP",system-ui,sans-serif; letter-spacing:.04em;
+      font-size:20px; font-weight:700; color:var(--accent); margin:0 0 2px; line-height:1.4; }
   .meta{ font-size:12px; color:var(--muted); }
-  .controls{ display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; align-items:center; }
-  .chip{ font-size:12px; padding:6px 11px; border-radius:16px; cursor:pointer; user-select:none;
-    background:#16223a; color:#cfe0ff; border:1px solid var(--line); }
+  .controls{ display:flex; flex-wrap:wrap; gap:8px; margin-top:11px; align-items:center; }
+  .chip{ font-size:13px; padding:6px 12px; border-radius:16px; cursor:pointer; user-select:none;
+    background:#fff; color:var(--fg); border:1px solid var(--line); }
+  .chip:hover{ background:var(--tint); }
   .chip.on{ background:var(--accent); border-color:var(--accent); color:#fff; }
-  .chip-law{ border-color:#2b66c0; color:#8fd0ff; }
-  .chip-law.on{ background:#1d4ed8; border-color:#1d4ed8; color:#fff; }
-  #q{ flex:1; min-width:140px; padding:8px 11px; border-radius:8px; border:1px solid var(--line);
-    background:#0e1626; color:var(--fg); font-size:13px; }
+  .chip-law{ border-color:var(--line); color:var(--accent); }
+  .chip-law.on{ background:var(--accent); border-color:var(--accent); color:#fff; }
+  #q{ flex:1; min-width:150px; padding:8px 12px; border-radius:8px; border:1px solid var(--line);
+    background:#fff; color:var(--fg); font-size:13.5px; }
+  #q:focus{ outline:none; border-color:var(--accent); box-shadow:0 0 0 2px rgba(46,80,144,.25); }
 
   main{ padding:8px 18px 60px; }
-  .day{ margin:18px 0 6px; font-size:13px; font-weight:700; color:#bcd0f0;
+  .day{ margin:20px 0 6px; font-size:13.5px; font-weight:700; color:var(--accent);
     border-left:3px solid var(--accent); padding-left:9px; }
-  .item{ display:flex; gap:10px; align-items:flex-start; padding:11px 8px; border-bottom:1px solid var(--line); }
-  .badge{ flex:none; font-size:11px; font-weight:600; color:#fff; padding:3px 8px; border-radius:6px; white-space:nowrap; margin-top:1px; }
-  .item a{ color:var(--fg); text-decoration:none; font-size:14px; line-height:1.5; }
-  .item a:hover{ color:#7fb0ff; text-decoration:underline; }
-  .new{ flex:none; font-size:10px; font-weight:700; color:#0b1220; background:#fbbf24; border-radius:4px; padding:1px 5px; margin-top:3px; }
+  .item{ display:flex; gap:10px; align-items:flex-start; padding:12px 8px; border-bottom:1px solid var(--line); }
+  .item:hover{ background:var(--tint); }
+  .badge{ flex:none; font-size:11.5px; font-weight:600; color:#fff; padding:3px 9px; border-radius:6px;
+    white-space:nowrap; margin-top:2px; }
+  .item a{ color:var(--fg); text-decoration:none; font-size:15px; line-height:1.6; }
+  .item a:hover{ color:var(--accent); text-decoration:underline; }
+  .new{ flex:none; font-size:11px; font-weight:700; color:#fff; background:var(--accent2);
+    border-radius:4px; padding:1px 6px; margin-top:4px; }
   .empty{ color:var(--muted); text-align:center; padding:40px 0; }
-  footer{ border-top:1px solid var(--line); padding:14px 18px; color:var(--muted); font-size:11px; }
-  footer a{ color:#7fb0ff; }
-  @media(max-width:600px){ .item a{ font-size:13.5px; } h1{ font-size:16px; } }
+  footer{ border-top:1px solid var(--line); padding:16px 18px; color:var(--muted); font-size:12px; }
+  footer a{ color:var(--accent); }
+  @media(max-width:600px){ .item a{ font-size:14px; } h1{ font-size:18px; } }
 </style>
 </head>
 <body>
@@ -84,9 +109,12 @@
 <footer class="wrap" id="footer"></footer>
 
 <script>
+// 機関の色はfinojectデザイン基準のパレットから割り当てる（Deck側 REG_COLORS と同じ値にそろえる）。
+// 主色#2E5090／濃紺#0D1B3E／緑#0E7C7B／橙#D9822B／赤#A13B34。JVCEAは白文字が乗る濃さが要るので
+// 主色と淡青#9FB4D6の中間 #5B7BB4 を使う。
 const COLORS = {
-  '金融庁':'#2e6cf0', '日本銀行':'#16a34a', '日本取引所グループ':'#0d9488',
-  '日本証券業協会':'#d97706', 'JVCEA':'#9333ea', '日本公認会計士協会':'#dc2626'
+  '金融庁':'#2E5090', '日本銀行':'#0D1B3E', '日本取引所グループ':'#0E7C7B',
+  '日本証券業協会':'#D9822B', 'JVCEA':'#5B7BB4', '日本公認会計士協会':'#A13B34'
 };
 const AGENCY_ORDER = { '金融庁':1, '日本銀行':2, '日本取引所グループ':3, '日本証券業協会':4, 'JVCEA':5, '日本公認会計士協会':6 };
 const SHORT = { '日本取引所グループ':'JPX' };  // バッジの表示短縮（データ上の名称は維持）
@@ -146,7 +174,7 @@ function render(){
   let html='', curDate=null;
   for(const it of items){
     if(it.date!==curDate){ curDate=it.date; html += `<div class="day">${jpDate(it.date)}</div>`; }
-    const c = COLORS[it.agency] || '#64748b';
+    const c = COLORS[it.agency] || '#6E7A85';
     const isNew = it.detectedAt && it.detectedAt===latest;
     html += `<div class="item">
       <span class="badge" style="background:${c}">${escapeHtml(SHORT[it.agency]||it.agency)}</span>
