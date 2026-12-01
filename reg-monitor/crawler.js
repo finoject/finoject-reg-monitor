@@ -1,5 +1,12 @@
-// 国内6機関と米国連邦官報を巡回し、新着項目(日付・タイトル・リンク)を抽出して
+// 国内の機関を巡回し、新着項目(日付・タイトル・リンク)を抽出して
 // reg-monitor-site/data.json に蓄積する。前回までに見たURLと比較し、新規のみ追加。
+//
+// ★★Watch（この data.json と feed.xml）には日本以外の国の情報を入れない。
+//   2026-12-01 三根さん指示：「香港は入れちゃダメだよ。米国官報だけじゃなく、
+//   要するに日本以外の国の情報は入れちゃダメ」。
+//   海外の機関は SITES に残してあるが、それは週次レポート（finoject Financial
+//   Regulatory Report）の候補出し weekly-candidates.js が直接巡回して使うためで、
+//   Watch には一切出さない。巡回対象は WATCH_SITES（＝国内だけ）。
 const cheerio = require('cheerio');
 const fs = require('fs');
 const path = require('path');
@@ -366,17 +373,19 @@ async function fetchFedReg(s){
 // 【恒久ルール】全組織を1日複数回巡回する。将来追加する組織もこの配列に足すだけで同頻度監視。頻度は減らさない。
 const SITES = [
   // url は報道発表のハブ。実際の一覧は discoverFsaMenus が見つける年度別メニュー(rN_news_menu.html)から取る
-  { key:'fsa',   name:'金融庁',            type:'fsa',  url:'https://www.fsa.go.jp/news/index.html' },
-  { key:'boj',   name:'日本銀行',          type:'rss',  url:'https://www.boj.or.jp/rss/whatsnew.xml' },
+  { key:'fsa',   name:'金融庁',            region:'japan', type:'fsa',  url:'https://www.fsa.go.jp/news/index.html' },
+  { key:'boj',   name:'日本銀行',          region:'japan', type:'rss',  url:'https://www.boj.or.jp/rss/whatsnew.xml' },
   // JPXは「RSS一覧」ページ(ハブ)を指定。マーケットニュース/JPXニュース/売買停止(株式)/売買停止(先物・オプション)/注意喚起/サイト更新情報 の全子RSSを毎回自動発見して巡回する。
-  { key:'jpx',   name:'日本取引所グループ', type:'rss-index', url:'https://www.jpx.co.jp/rss/index.html', excludeFeeds:['site-updates'] },  // サイト更新情報(ページ更新の保守通知=ノイズ)は除外
-  { key:'jsda',  name:'日本証券業協会',    type:'html', url:'https://www.jsda.or.jp/shinchaku/index.html', fallbackFile:'jsda.html' },
-  { key:'jvcea', name:'JVCEA',             type:'rss',  url:'https://jvcea.or.jp/feed/' },
-  { key:'jicpa', name:'日本公認会計士協会', type:'html', url:'https://jicpa.or.jp/news/information/' },
+  { key:'jpx',   name:'日本取引所グループ', region:'japan', type:'rss-index', url:'https://www.jpx.co.jp/rss/index.html', excludeFeeds:['site-updates'] },  // サイト更新情報(ページ更新の保守通知=ノイズ)は除外
+  { key:'jsda',  name:'日本証券業協会',    region:'japan', type:'html', url:'https://www.jsda.or.jp/shinchaku/index.html', fallbackFile:'jsda.html' },
+  { key:'jvcea', name:'JVCEA',             region:'japan', type:'rss',  url:'https://jvcea.or.jp/feed/' },
+  { key:'jicpa', name:'日本公認会計士協会', region:'japan', type:'html', url:'https://jicpa.or.jp/news/information/' },
   // 警察庁 犯罪収益対策室（JAFIC）。犯収法・同施行規則の改正、犯罪収益移転危険度調査書（毎年11月）、FATF声明。
   // 作成主体が国家公安委員会でも掲載はここ。RSSは無いので新着情報のHTMLを解析する。
-  { key:'npa',   name:'警察庁（JAFIC）',    type:'html', url:'https://www.npa.go.jp/sosikihanzai/jafic/index.htm' },
-  // ---- 海外。2026-11-27に、米国以外へ広げた（三根さん指示）。
+  { key:'npa',   name:'警察庁（JAFIC）',    region:'japan', type:'html', url:'https://www.npa.go.jp/sosikihanzai/jafic/index.htm' },
+  // ---- 海外。★Watch には出さない（2026-12-01 三根さん指示「日本以外の国の情報は入れちゃダメ」）。
+  // ここに残してあるのは、週次レポートの候補出し weekly-candidates.js が
+  // この配列を読んで直接巡回するため。data.json・feed.xml には一切入らない。
   // 各ページの日付の書き方は実測済み。findDate が英語の月名と dmy に対応している。
   // 載せる・載せないの判断はしない。候補として集め、三根さんが選ぶ。
   { key:'kr-fsc',  name:'韓国 金融委員会（FSC）', type:'html', region:'overseas',
@@ -405,6 +414,26 @@ const SITES = [
               'comptroller-of-the-currency','federal-deposit-insurance-corporation','federal-reserve-system'],
     docTypes:['RULE','PRORULE'], days:30 },
 ];
+
+// ★Watch（data.json・feed.xml・公開ページ）が巡回するのは日本だけ。
+// 「海外を除く」ではなく「japan と書いてあるものだけ採る」形にしてある。
+// 除外する形だと、巡回先を足した人が region を書き落としただけで海外が Watch に出てしまう。
+// 採る形なら、書き落としは「Watchに出ない」側に倒れるうえ、下の検査で即座に落ちる。
+const UNTAGGED_SITES = SITES.filter(s => s.region !== 'japan' && s.region !== 'overseas');
+if (UNTAGGED_SITES.length) {
+  throw new Error('巡回先に region が書かれていません（japan か overseas を必ず書く）: '
+    + UNTAGGED_SITES.map(s => s.key || s.name).join('、'));
+}
+const WATCH_SITES = SITES.filter(s => s.region === 'japan');
+
+// 既に data.json に溜まっている海外の項目も、毎回の巡回で取り除く（恒久クリーンアップ）。
+// region が入っていない古い記録に備えて、機関名でも照合する。
+// ★SITES から海外の行を消すと、その機関名の古い記録を落とせなくなる。
+//   消すときは、先に data.json から該当分を取り除くこと。
+const OVERSEAS_AGENCIES = new Set(SITES.filter(s => s.region === 'overseas').map(s => s.name));
+function isOverseasItem(it){
+  return !!it && (it.region === 'overseas' || OVERSEAS_AGENCIES.has(it.agency));
+}
 
 async function crawlSite(s){
   let subNote = '';
@@ -535,7 +564,7 @@ function buildFeed(store){
     <title>finoject Financial Regulation Watch</title>
     <link>https://finoject.github.io/finoject-law-viewer/</link>
     <atom:link href="${SELF}" rel="self" type="application/rss+xml"/>
-    <description>金融庁・日本銀行・JPX・日本証券業協会・日本暗号資産等取引業協会・日本公認会計士協会・警察庁（JAFIC）の新着公表物（関連法令付き）と、米国連邦官報に載った金融規制の制定・改正。finoject提供・非公式。</description>
+    <description>金融庁・日本銀行・JPX・日本証券業協会・日本暗号資産等取引業協会・日本公認会計士協会・警察庁（JAFIC）の新着公表物（関連法令付き）。日本国内の公表物のみ。finoject提供・非公式。</description>
     <language>ja</language>
     <lastBuildDate>${rfc822(store.generatedAt || new Date().toISOString())}</lastBuildDate>
 ${entries}
@@ -551,7 +580,7 @@ async function postSlack(addedItems){
   if (!hook || !addedItems.length) return;
   const esc = s => (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
   const SHORT = { '日本取引所グループ':'JPX' };
-  const order = SITES.map(s=>s.name);
+  const order = WATCH_SITES.map(s=>s.name);
   const jst = new Date(Date.now()+9*3600000);
   const dateStr = `${jst.getUTCFullYear()}-${pad(jst.getUTCMonth()+1)}-${pad(jst.getUTCDate())}`;
   const CAP = 60;                       // 安全のため1通あたり最大件数
@@ -755,15 +784,24 @@ async function main(){
       throw new Error(`${OUT} の items が配列ではありません（蓄積を失わないため中止・ファイルは変更しません）`);
     }
   }
-  const firstRun = !store.items.length;            // 初回はbaseline取得のみ（大量投稿を防ぐ）
   store.items = store.items.filter(it => !isNoise(it.title));  // 既に蓄積済みのノイズ項目も毎回除去（恒久クリーンアップ）
+  // ★日本以外の国の項目は Watch に置かない（2026-12-01 三根さん指示）。
+  // 2026-11-27〜12-01 に溜まった海外7機関＋米国連邦官報の分も、ここで毎回取り除く。
+  const droppedOverseas = store.items.length;
+  store.items = store.items.filter(it => !isOverseasItem(it));
+  if (droppedOverseas !== store.items.length) {
+    console.log(`  海外の項目を ${droppedOverseas - store.items.length}件 取り除きました（Watchは国内のみ）`);
+  }
+  // 初回はbaseline取得のみ（大量投稿を防ぐ）。★ノイズと海外を落とした「後」で数える。
+  // 先に数えると、中身が海外だけだった回を「初回ではない」と誤判定する。
+  const firstRun = !store.items.length;
   const byUrl = new Map(store.items.map(it=>[it.url, it]));   // URL→既存レコード
   const nowIso = new Date().toISOString();
   const report=[]; const addedItems=[]; let okSites=0;
   const prevBySite = {};                              // 機関ごとの前回蓄積件数（0件成功の判定材料）
   for (const it of store.items) prevBySite[it.agency] = (prevBySite[it.agency]||0) + 1;
   const zeroSites = [];
-  for (const s of SITES){
+  for (const s of WATCH_SITES){
     const res = await crawlSite(s);
     if (res.ok) okSites++;
     // 「HTTP 200 だがパース0件」は例外にならないので、ここで異常として拾う。
@@ -802,7 +840,7 @@ async function main(){
   // 同じ障害で空を返すため）。利用側からは「最新の巡回で何も無かった」と誤読される。
   if (okSites === 0) {
     console.log('=== 巡回結果 ==='); report.forEach(r=>console.log(' - '+r));
-    console.error(`巡回失敗: ${SITES.length}機関すべての取得に失敗しました。${OUT} は一切変更していません`);
+    console.error(`巡回失敗: ${WATCH_SITES.length}機関すべての取得に失敗しました。${OUT} は一切変更していません`);
     process.exitCode = 1;
     return;
   }
@@ -828,7 +866,7 @@ async function main(){
   store.items.sort((a,b)=> (b.date||'').localeCompare(a.date||'') || (b.detectedAt||'').localeCompare(a.detectedAt||''));
   await aiSummarize(store.items);                     // AI要点を事前生成（新しい更新から。lawrefs有のみ・上限あり・既生成はスキップ）
   store.generatedAt = nowIso;
-  store.sources = SITES.map(s=>({name:s.name, url:s.url}));
+  store.sources = WATCH_SITES.map(s=>({name:s.name, url:s.url}));
   // 一時ファイルへ書いてから差し替える。writeFileSync は原子的でないため、
   // 20分のタイムアウト等で書き込み中に打ち切られると data.json が壊れて残る。
   // 一時名にPIDを入れる：同名だと、手動起動が定期実行と重なったとき片方が他方の
@@ -867,4 +905,4 @@ if (require.main === module) main();
 
 // RETRY_WAITS_MS はテストが待ち時間を詰めるために公開する（配列の中身を差し替えて使う）。
 // 本番で書き換えないこと。
-module.exports = { ymdJst, ymdUtc, isoFromRSSDate, isNoise, isRegulatoryContext, titleClean, findDate, abs, parseRSS, parseHTML, parseFSA, discoverFsaMenus, fetchFedReg, SITES, crawlSite, RETRY_WAITS_MS };
+module.exports = { ymdJst, ymdUtc, isoFromRSSDate, isNoise, isRegulatoryContext, titleClean, findDate, abs, parseRSS, parseHTML, parseFSA, discoverFsaMenus, fetchFedReg, SITES, WATCH_SITES, isOverseasItem, crawlSite, RETRY_WAITS_MS };

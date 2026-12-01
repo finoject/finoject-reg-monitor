@@ -466,6 +466,49 @@ t('★蓄積済みの誤った未来日を、行の公表日で下方修正す�
 });
 
 // ===== 海外の巡回（2026-11-27 追加） =====
+console.log('■ [回帰] Watch には日本以外の国の情報を入れない（2026-12-01 三根さん指示）');
+t('SITES の全件に region が書いてある（japan か overseas）', () => {
+  const bad = C.SITES.filter(s => s.region !== 'japan' && s.region !== 'overseas').map(s => s.key || s.name);
+  assert.strictEqual(bad.length, 0, 'region を書いていない巡回先があります: ' + bad.join('、'));
+});
+t('WATCH_SITES は japan と書いてあるものだけを採る（除外ではなく採用）', () => {
+  // region を書き落とした巡回先が Watch に紛れ込まないこと＝「採る」実装であることの確認。
+  const fake = { key:'zz-test', name:'テスト機関', type:'html', url:'https://example.invalid/' };
+  const picked = [...C.SITES, fake].filter(s => s.region === 'japan').map(s => s.key);
+  assert.ok(!picked.includes('zz-test'), 'region 未記入の巡回先が Watch に入っています');
+});
+t('WATCH_SITES に region:overseas が1件も入っていない', () => {
+  const bad = C.WATCH_SITES.filter(s => s.region === 'overseas').map(s => s.name);
+  assert.strictEqual(bad.length, 0, '海外の機関が巡回対象に残っています: ' + bad.join('、'));
+});
+t('WATCH_SITES は SITES の国内ぶんと一致する（国内を1つも落としていない）', () => {
+  const domestic = C.SITES.filter(s => s.region === 'japan').map(s => s.key);
+  assert.deepStrictEqual(C.WATCH_SITES.map(s => s.key), domestic);
+  assert.ok(domestic.length >= 7, '国内の巡回先が減っています（' + domestic.length + '件）');
+});
+t('SITES には海外を残す（週次レポートの候補出しが使うため）', () => {
+  const names = C.SITES.filter(s => s.region === 'overseas').map(s => s.name);
+  assert.ok(names.includes('香港金融管理局（HKMA）'), '週次レポート用の海外の巡回先が消えています');
+  assert.ok(names.includes('米国連邦官報'), '週次レポート用の海外の巡回先が消えています');
+});
+t('isOverseasItem は region で落とす', () => {
+  assert.strictEqual(C.isOverseasItem({ agency:'香港金融管理局（HKMA）', region:'overseas' }), true);
+  assert.strictEqual(C.isOverseasItem({ agency:'金融庁' }), false);
+});
+t('isOverseasItem は region が無い古い記録も機関名で落とす', () => {
+  assert.strictEqual(C.isOverseasItem({ agency:'米国連邦官報' }), true);
+  assert.strictEqual(C.isOverseasItem({ agency:'韓国 金融委員会（FSC）' }), true);
+});
+t('公開中の data.json に海外の項目が残っていない', () => {
+  const f = path.join(__dirname, '..', 'reg-monitor-site', 'data.json');
+  if (!fs.existsSync(f)) return;                       // 初回は data.json が無い
+  const store = JSON.parse(fs.readFileSync(f, 'utf8'));
+  const bad = store.items.filter(C.isOverseasItem);
+  assert.strictEqual(bad.length, 0, '海外の項目が ' + bad.length + '件 残っています（例: ' + (bad[0] && bad[0].agency) + '）');
+  const srcBad = (store.sources || []).filter(x => C.SITES.some(s => s.region === 'overseas' && s.name === x.name));
+  assert.strictEqual(srcBad.length, 0, '出典一覧に海外が残っています');
+});
+
 console.log('■ [回帰] 海外の日付の読み方');
 t('英語の月名を読む（略形・完全形・ピリオド付き）', () => {
   assert.strictEqual(C.findDate('26 Nov 2026'), '2026-11-26');

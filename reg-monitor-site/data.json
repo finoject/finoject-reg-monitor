@@ -1,15 +1,21 @@
 {
-  "generatedAt": "2026-12-01T03:42:45.497Z",
+  "generatedAt": "2026-12-01T04:32:25.148Z",
   "items": [
     {
-      "agency": "香港金融管理局（HKMA）",
-      "title": "AoF Financial Leaders Programme Completes 2026 Field Trip to Beijing",
-      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261201-3/",
+      "agency": "日本銀行",
+      "title": "日銀当座預金増減要因と金融調節（11月実績）",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/juqf/juqf11.xlsx",
       "date": "2026-12-01",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T03:42:45.497Z",
-      "enriched": "2026-12-01T03:43:27.982Z",
-      "enrichV": 2
+      "region": "japan",
+      "detectedAt": "2026-12-01T04:32:25.148Z",
+      "enriched": "2026-12-01T04:32:26.685Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "本文がバイナリデータ（Excelファイル）であり、テキスト形式の具体的な記載内容が抽出不可能。金融調節の増減要因と実績データを含むと考えられるが、本文の可読内容がないため詳細な対応を特定できない。",
+        "日本銀行が11月の日銀当座預金増減要因と金融調節実績を公表。金融機関および市場参加者は同資料で月次の金融調節動向を確認し、今後の資金繰り計画に反映させる必要があると考えられる。",
+        "2026年11月の実績報告に基づく公表（日付：2026年12月1日）。具体的な適用法令は明示されていないが、日本銀行の金融政策運営に関わる公表物である。"
+      ],
+      "aiSumV": 3
     },
     {
       "agency": "日本証券業協会",
@@ -50,76 +56,6 @@
         "移転制限付き暗号資産の情報公表はJVCEA規則第5条第3項に基づき実施され、詳細は同協会公表ページで確認する必要がある。"
       ],
       "aiSumV": 3
-    },
-    {
-      "agency": "韓国 金融委員会（FSC）",
-      "title": "FSC Holds Emergency Meeting on Market Stabilization with Financial Holding Companies and Industry Groups",
-      "url": "https://www.fsc.go.kr/eng/pr010101/88276?srchCtgry=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
-      "date": "2026-11-30",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "香港金融管理局（HKMA）",
-      "title": "Monetary Statistics for October 2026",
-      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261130-6/",
-      "date": "2026-11-30",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "香港金融管理局（HKMA）",
-      "title": "Residential Mortgage Survey Results for October 2026",
-      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261130-5/",
-      "date": "2026-11-30",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "香港金融管理局（HKMA）",
-      "title": "International Reserves and Foreign Currency Liquidity",
-      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261130-4/",
-      "date": "2026-11-30",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "香港金融管理局（HKMA）",
-      "title": "Exchange Fund Abridged Balance Sheet and Currency Board Account",
-      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261130-3/",
-      "date": "2026-11-30",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "欧州銀行監督機構（EBA）",
-      "title": "EBA E-mail alert 30 November, 2026",
-      "url": "https://www.eba.europa.eu/node/20311",
-      "date": "2026-11-30",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "欧州証券市場監督機構（ESMA）",
-      "title": "Joint Board of Appeal dismisses DallBogg: Life and Health AD’s appeal against EIOPA on access to documents 30/11/2026 The Joint Board of Appeal of the European Supervisory Authorities (EBA, EIOPA and ESMA – t",
-      "url": "https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-dallbogg-life-and-health-ads-appeal-against-eiopa",
-      "date": "2026-11-30",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
     },
     {
       "agency": "日本公認会計士協会",
@@ -397,136 +333,6 @@
         "日本銀行は基調的物価上昇率が2％の物価安定目標と概ね整合的と判断（先月の金融政策決定会合）し、賃金と物価の相互参照メカニズムの定着を重視。"
       ],
       "aiSumV": 3
-    },
-    {
-      "agency": "米国連邦官報",
-      "issuer": "FRB・Consumer Financial Protection Bureau",
-      "title": "Truth in Lending (Regulation Z)",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24346/truth-in-lending-regulation-z",
-      "date": "2026-11-30",
-      "region": "overseas",
-      "docType": "Rule",
-      "docNumber": "2026-24346",
-      "commentsCloseOn": "",
-      "detectedAt": "2026-11-28T08:30:35.474Z",
-      "enriched": "2026-11-28T08:30:40.448Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "米国連邦官報",
-      "issuer": "FRB・Consumer Financial Protection Bureau",
-      "title": "Consumer Leasing (Regulation M)",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24345/consumer-leasing-regulation-m",
-      "date": "2026-11-30",
-      "region": "overseas",
-      "docType": "Rule",
-      "docNumber": "2026-24345",
-      "commentsCloseOn": "",
-      "detectedAt": "2026-11-28T08:30:35.474Z",
-      "enriched": "2026-11-28T08:30:40.448Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "米国連邦官報",
-      "issuer": "OCC・FRB・Consumer Financial Protection Bureau",
-      "title": "Appraisals for Higher-Priced Mortgage Loans Exemption Threshold",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24344/appraisals-for-higher-priced-mortgage-loans-exemption-threshold",
-      "date": "2026-11-30",
-      "region": "overseas",
-      "docType": "Rule",
-      "docNumber": "2026-24344",
-      "commentsCloseOn": "",
-      "detectedAt": "2026-11-28T08:30:35.474Z",
-      "enriched": "2026-11-28T08:30:40.448Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "米国連邦官報",
-      "issuer": "FDIC",
-      "title": "Large-Bank Deposit Insurance Determination Modernization; Extension of Comment Period",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24242/large-bank-deposit-insurance-determination-modernization-extension-of-comment-period",
-      "date": "2026-11-30",
-      "region": "overseas",
-      "docType": "Proposed Rule",
-      "docNumber": "2026-24242",
-      "commentsCloseOn": "2027-02-03",
-      "detectedAt": "2026-11-28T08:30:35.474Z",
-      "enriched": "2026-11-28T08:30:40.448Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "米国連邦官報",
-      "issuer": "CFTC",
-      "title": "Data Reporting Requirements for Certain Event Contracts",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24209/data-reporting-requirements-for-certain-event-contracts",
-      "date": "2026-11-30",
-      "region": "overseas",
-      "docType": "Rule",
-      "docNumber": "2026-24209",
-      "commentsCloseOn": "",
-      "detectedAt": "2026-11-28T08:30:35.474Z",
-      "enriched": "2026-11-28T08:30:40.448Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "香港金融管理局（HKMA）",
-      "title": "Tender of 5-year RMB HKSAR Institutional Government Bonds through re-opening to be held on Thursday, 3 December 2026",
-      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261127-4/",
-      "date": "2026-11-27",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "香港金融管理局（HKMA）",
-      "title": "Tender of 2-year RMB HKSAR Institutional Government Bonds through re-opening to be held on Thursday, 3 December 2026",
-      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261127-3/",
-      "date": "2026-11-27",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "欧州銀行監督機構（EBA）",
-      "title": "EBA E-mail alert 27 November, 2026",
-      "url": "https://www.eba.europa.eu/node/20308",
-      "date": "2026-11-27",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "中国人民銀行",
-      "title": "中国人民银行发布《中国金融稳定报告（2026）》",
-      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026112718161199485/index.html",
-      "date": "2026-11-27",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "中国人民銀行",
-      "title": "中国人民银行有关部门负责人就 《大额存单管理办法》答记者问",
-      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026112715482536082/index.html",
-      "date": "2026-11-27",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "中国人民銀行",
-      "title": "中国人民银行有关部门负责人就 《人民币存贷款利率管理规定》答记者问",
-      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026112715472222516/index.html",
-      "date": "2026-11-27",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
     },
     {
       "agency": "金融庁",
@@ -821,86 +627,6 @@
       "aiSumV": 3
     },
     {
-      "agency": "韓国 金融委員会（FSC）",
-      "title": "FSC Seeks to Improve Rules on Prepaid Electronic Payment Instruments to Boost Convenience and Protection for Users",
-      "url": "https://www.fsc.go.kr/eng/pr010101/88252?srchCtgry=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
-      "date": "2026-11-26",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "韓国 金融委員会（FSC）",
-      "title": "FSC Plans to Make Inclusive Finance More Sustainable through Improvements in Prudential Regulations",
-      "url": "https://www.fsc.go.kr/eng/pr010101/88241?srchCtgry=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
-      "date": "2026-11-26",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "香港金融管理局（HKMA）",
-      "title": "Tender of 5-year HKD HKSAR Institutional Government Bonds through re-opening to be held on Wednesday, 2 December 2026",
-      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261126-5/",
-      "date": "2026-11-26",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "香港金融管理局（HKMA）",
-      "title": "Results of 7-year RMB HKSAR Institutional Government Bonds tender through re-opening",
-      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261126-4/",
-      "date": "2026-11-26",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "香港金融管理局（HKMA）",
-      "title": "Results of 1-year RMB HKSAR Institutional Government Bonds tender through re-opening",
-      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261126-3/",
-      "date": "2026-11-26",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "欧州銀行監督機構（EBA）",
-      "title": "EBA E-mail alert 26 November, 2026",
-      "url": "https://www.eba.europa.eu/node/20304",
-      "date": "2026-11-26",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "台湾 金融監督管理委員会",
-      "title": "Sales statistics of foreign-currency denominated produ......",
-      "url": "https://www.fsc.gov.tw/en/home.jsp?id=54&parentpath=0,2&mcustomize=multimessage_view.jsp&dataserno=202611260004&dtable=News",
-      "date": "2026-11-26",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "中国人民銀行",
-      "title": "中国人民银行行长潘功胜会见汇丰集团行政总裁艾桥智",
-      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026112618001821015/index.html",
-      "date": "2026-11-26",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
       "agency": "日本銀行",
       "title": "金融安定理事会による「グローバルなシステム上重要な銀行（G-SIB）の2026年リスト」の公表について",
       "url": "https://www.boj.or.jp/finsys/intlact_fs/kisei/kis261126a.htm",
@@ -1051,36 +777,6 @@
         "消費者物価（除く生鮢食品）は2026年度＋2.5％、2027年度＋2.6％と２％を上回ると見通し、その後原油高影響減衰で２％程度に収束。賃金と物価の相互参照で中長期予想物価上昇率は２％程度で推移。"
       ],
       "aiSumV": 3
-    },
-    {
-      "agency": "韓国 金融委員会（FSC）",
-      "title": "2026 Korea Fintech Week Kicks Off with Focus on Future of Finance Driven by Technologies",
-      "url": "https://www.fsc.go.kr/eng/pr010101/88219?srchCtgry=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
-      "date": "2026-11-25",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "香港金融管理局（HKMA）",
-      "title": "Launch of CMU Digital Asset Platform",
-      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/",
-      "date": "2026-11-25",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "欧州銀行監督機構（EBA）",
-      "title": "EBA E-mail alert 25 November, 2026",
-      "url": "https://www.eba.europa.eu/node/20237",
-      "date": "2026-11-25",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
     },
     {
       "agency": "金融庁",
@@ -1357,54 +1053,6 @@
       "aiSumV": 3
     },
     {
-      "agency": "韓国 金融委員会（FSC）",
-      "title": "FSC Holds Virtual Asset Committee Meeting and Introduces New Legislative Proposal on Digital Assets",
-      "url": "https://www.fsc.go.kr/eng/pr010101/88214?srchCtgry=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
-      "date": "2026-11-24",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "韓国 金融委員会（FSC）",
-      "title": "FSC Eases Rule on Daily Buying Order Limit on Treasury Stock Buyback of Listed Companies for Three Months",
-      "url": "https://www.fsc.go.kr/eng/pr010101/88191?srchCtgry=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
-      "date": "2026-11-24",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "米国連邦官報",
-      "issuer": "SEC",
-      "title": "Restructuring the Governance and Funding Model of the Consolidated Audit Trail",
-      "url": "https://www.federalregister.gov/documents/2026/11/24/2026-23951/restructuring-the-governance-and-funding-model-of-the-consolidated-audit-trail",
-      "date": "2026-11-24",
-      "region": "overseas",
-      "docType": "Proposed Rule",
-      "docNumber": "2026-23951",
-      "commentsCloseOn": "2027-01-25",
-      "detectedAt": "2026-11-26T04:20:17.642Z",
-      "enriched": "2026-11-26T04:20:24.170Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "米国連邦官報",
-      "issuer": "OCC",
-      "title": "Notification of Inflation Adjustments for Civil Money Penalties",
-      "url": "https://www.federalregister.gov/documents/2026/11/24/2026-23851/notification-of-inflation-adjustments-for-civil-money-penalties",
-      "date": "2026-11-24",
-      "region": "overseas",
-      "docType": "Rule",
-      "docNumber": "2026-23851",
-      "commentsCloseOn": "",
-      "detectedAt": "2026-11-26T04:20:17.642Z",
-      "enriched": "2026-11-26T04:20:24.170Z",
-      "enrichV": 2
-    },
-    {
       "agency": "金融庁",
       "title": "令和８年11月20日からの大雪に係る災害等に対する金融上の措置の公表",
       "url": "https://www.fsa.go.jp/news/r8/ginkou/20261124.html",
@@ -1624,46 +1272,6 @@
       "enriched": "2026-11-24T00:26:28.242Z"
     },
     {
-      "agency": "韓国 金融委員会（FSC）",
-      "title": "FSC Chairman Attends FSB Plenary and Meets Key European Counterparts to Strengthen Financial Cooperation",
-      "url": "https://www.fsc.go.kr/eng/pr010101/88215?srchCtgry=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
-      "date": "2026-11-23",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "中国人民銀行",
-      "title": "中国人民银行行长潘功胜会见欧洲中央银行、欧盟委员会和欧元集团相关负责人",
-      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026112319381491628/index.html",
-      "date": "2026-11-23",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "中国証券監督管理委員会（CSRC）",
-      "title": "Chairman Wu Qing Met with Vikram Kumar Doraiswami, Ambassador of India to China 2026-11-23",
-      "url": "https://www.csrc.gov.cn/csrc_en/c102030/c7672449/content.shtml",
-      "date": "2026-11-23",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "中国人民銀行",
-      "title": "中国人民银行召开党的二十届五中全会精神宣讲报告会",
-      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026112109473354413/index.html",
-      "date": "2026-11-21",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
       "agency": "金融庁",
       "title": "金融経済教育イベント「ワニーサと学ぶ 未来のためのお金の教室 in広島」の開催の更新",
       "url": "https://www.fsa.go.jp/news/r8/sonota/20261020/20261020.html",
@@ -1678,70 +1286,6 @@
       "aiSumV": 3,
       "updated": true,
       "enriched": "2026-12-01T02:40:30.961Z"
-    },
-    {
-      "agency": "欧州銀行監督機構（EBA）",
-      "title": "EBA E-mail alert 20 November, 2026",
-      "url": "https://www.eba.europa.eu/node/20221",
-      "date": "2026-11-20",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "台湾 金融監督管理委員会",
-      "title": "FSC and Toronto Centre Co-Host Third Regional Financia......",
-      "url": "https://www.fsc.gov.tw/en/home.jsp?id=54&parentpath=0,2&mcustomize=multimessage_view.jsp&dataserno=202611260001&dtable=News",
-      "date": "2026-11-20",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "中国人民銀行",
-      "title": "中国人民银行行长潘功胜会见万事达卡首席执行官孟轲",
-      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026112018344539698/index.html",
-      "date": "2026-11-20",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "中国人民銀行",
-      "title": "2026年10月金融市场运行情况",
-      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026112015225760018/index.html",
-      "date": "2026-11-20",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "中国人民銀行",
-      "title": "中国人民银行公告﹝2026﹞第29号",
-      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026112014315654038/index.html",
-      "date": "2026-11-20",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "米国連邦官報",
-      "issuer": "FDIC",
-      "title": "Custodial Deposits: Implementing the 21st Century ROAD to Housing Act",
-      "url": "https://www.federalregister.gov/documents/2026/11/20/2026-23669/custodial-deposits-implementing-the-21st-century-road-to-housing-act",
-      "date": "2026-11-20",
-      "region": "overseas",
-      "docType": "Proposed Rule",
-      "docNumber": "2026-23669",
-      "commentsCloseOn": "2027-01-19",
-      "detectedAt": "2026-11-26T04:20:17.642Z",
-      "enriched": "2026-11-26T04:20:24.170Z",
-      "enrichV": 2
     },
     {
       "agency": "日本取引所グループ",
@@ -2035,44 +1579,6 @@
       "aiSumV": 3
     },
     {
-      "agency": "韓国 金融委員会（FSC）",
-      "title": "AI-Driven Integrated Fintech Assistance Platform FinTalk24 to be Launched on November 20",
-      "url": "https://www.fsc.go.kr/eng/pr010101/88172?srchCtgry=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
-      "date": "2026-11-19",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "米国連邦官報",
-      "issuer": "FinCEN",
-      "title": "Customer Due Diligence Requirements for Covered Financial Institutions",
-      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23614/customer-due-diligence-requirements-for-covered-financial-institutions",
-      "date": "2026-11-19",
-      "region": "overseas",
-      "docType": "Proposed Rule",
-      "docNumber": "2026-23614",
-      "commentsCloseOn": "2027-01-19",
-      "detectedAt": "2026-11-26T04:20:17.642Z",
-      "enriched": "2026-11-26T04:20:24.170Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "米国連邦官報",
-      "issuer": "SEC",
-      "title": "Executive Compensation Disclosure Reform",
-      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23555/executive-compensation-disclosure-reform",
-      "date": "2026-11-19",
-      "region": "overseas",
-      "docType": "Proposed Rule",
-      "docNumber": "2026-23555",
-      "commentsCloseOn": "2027-01-19",
-      "detectedAt": "2026-11-26T04:20:17.642Z",
-      "enriched": "2026-11-26T04:20:24.170Z",
-      "enrichV": 2
-    },
-    {
       "agency": "金融庁",
       "title": "事業者支援の促進及び金融の円滑化の公表",
       "url": "https://www.fsa.go.jp/news/r8/ginkou/20261119-2/20261119-2.html",
@@ -2178,60 +1684,6 @@
         "わが国景気は緩やかに回復しており、物価面では生鮮食品を除いた消費者物価が足元で2％程度となり、先行きは原油価格上昇やAI関連需要に伴う半導体価格上昇により2％をはっきり上回る水準まで伸び率を高めていくと予想している。"
       ],
       "aiSumV": 3
-    },
-    {
-      "agency": "韓国 金融委員会（FSC）",
-      "title": "FSC Proposes Updating Rules to Ensure Rigorous Management of Cyber and IT Security in Financial Industry",
-      "url": "https://www.fsc.go.kr/eng/pr010101/88166?srchCtgry=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
-      "date": "2026-11-18",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "欧州銀行監督機構（EBA）",
-      "title": "EBA E-mail alert 18 November, 2026",
-      "url": "https://www.eba.europa.eu/node/20207",
-      "date": "2026-11-18",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "欧州証券市場監督機構（ESMA）",
-      "title": "DRSP supervisory responsibilities remain unchanged following ESMA assessment 18/11/2026 The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator",
-      "url": "https://www.esma.europa.eu/press-news/esma-news/drsp-supervisory-responsibilities-remain-unchanged-following-esma-assessment",
-      "date": "2026-11-18",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "中国人民銀行",
-      "title": "中国人民银行与加拿大财政部、加拿大央行共同签署《中加金融工作组工作规范...",
-      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026111809190698994/index.html",
-      "date": "2026-11-18",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "米国連邦官報",
-      "issuer": "FRB",
-      "title": "Reserve Requirements of Depository Institutions",
-      "url": "https://www.federalregister.gov/documents/2026/11/18/2026-23453/reserve-requirements-of-depository-institutions",
-      "date": "2026-11-18",
-      "region": "overseas",
-      "docType": "Rule",
-      "docNumber": "2026-23453",
-      "commentsCloseOn": "",
-      "detectedAt": "2026-11-26T04:20:17.642Z",
-      "enriched": "2026-11-26T04:20:24.170Z",
-      "enrichV": 2
     },
     {
       "agency": "金融庁",
@@ -2397,46 +1849,6 @@
       "aiSumV": 3
     },
     {
-      "agency": "台湾 金融監督管理委員会",
-      "title": "Sales of spillover-effect insurance products and provi......",
-      "url": "https://www.fsc.gov.tw/en/home.jsp?id=54&parentpath=0,2&mcustomize=multimessage_view.jsp&dataserno=202611170005&dtable=News",
-      "date": "2026-11-17",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "台湾 金融監督管理委員会",
-      "title": "Outstanding SME Loans by Domestic Banks as of Septembe......",
-      "url": "https://www.fsc.gov.tw/en/home.jsp?id=54&parentpath=0,2&mcustomize=multimessage_view.jsp&dataserno=202611170004&dtable=News",
-      "date": "2026-11-17",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "中国証券監督管理委員会（CSRC）",
-      "title": "CSRC Vice Chair Chen Huaping met with IOSCO Secretary General 2026-11-17",
-      "url": "https://www.csrc.gov.cn/csrc_en/c102030/c7671357/content.shtml",
-      "date": "2026-11-17",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "中国証券監督管理委員会（CSRC）",
-      "title": "The CSRC Held the 23rd International Advisory Council Meeting in Shanghai 2026-11-17",
-      "url": "https://www.csrc.gov.cn/csrc_en/c102030/c7671306/content.shtml",
-      "date": "2026-11-17",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
       "agency": "日本銀行",
       "title": "金融安定理事会による「クロスボーダー送金の改善に向けたG20ロードマップ：2026年統合進捗報告書」の公表について",
       "url": "https://www.boj.or.jp/intl_finance/meeting/group/gro261117a.htm",
@@ -2557,26 +1969,6 @@
         "外為法に基づく資産凍結等措置の対象は外務省告示により随時改正され（2026年11月5日外務省告示第331号等）、金融機関は最新リストを確認して対応する必要がある。"
       ],
       "aiSumV": 3
-    },
-    {
-      "agency": "韓国 金融委員会（FSC）",
-      "title": "FSC Chairman Travels to Europe to Attend FSB Plenary and Strengthen Cooperation with Overseas Regulators",
-      "url": "https://www.fsc.go.kr/eng/pr010101/88153?srchCtgry=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
-      "date": "2026-11-16",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "欧州銀行監督機構（EBA）",
-      "title": "EBA E-mail alert 16 November, 2026",
-      "url": "https://www.eba.europa.eu/node/20197",
-      "date": "2026-11-16",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
     },
     {
       "agency": "日本銀行",
@@ -2791,36 +2183,6 @@
       "aiSumV": 3,
       "updated": true,
       "enriched": "2026-11-16T00:44:54.992Z"
-    },
-    {
-      "agency": "韓国 金融委員会（FSC）",
-      "title": "Capital Market Rules Change Introducing Preliminary Book Building and Cornerstone Investor Adopted by Government",
-      "url": "https://www.fsc.go.kr/eng/pr010101/88073?srchCtgry=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
-      "date": "2026-11-13",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "欧州銀行監督機構（EBA）",
-      "title": "EBA E-mail alert 13 November, 2026",
-      "url": "https://www.eba.europa.eu/node/20193",
-      "date": "2026-11-13",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "中国人民銀行",
-      "title": "2026年10月金融统计数据报告",
-      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026111315073060062/index.html",
-      "date": "2026-11-13",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
     },
     {
       "agency": "日本取引所グループ",
@@ -3321,50 +2683,6 @@
       "enriched": "2026-11-13T00:09:37.954Z"
     },
     {
-      "agency": "台湾 金融監督管理委員会",
-      "title": "NPL Ratio for Domestic Banks as of the End of Septembe......",
-      "url": "https://www.fsc.gov.tw/en/home.jsp?id=54&parentpath=0,2&mcustomize=multimessage_view.jsp&dataserno=202611120003&dtable=News",
-      "date": "2026-11-12",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "台湾 金融監督管理委員会",
-      "title": "Advance Notice of Eight Draft Regulations Authorized u......",
-      "url": "https://www.fsc.gov.tw/en/home.jsp?id=54&parentpath=0,2&mcustomize=multimessage_view.jsp&dataserno=202611120004&dtable=News",
-      "date": "2026-11-12",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "中国人民銀行",
-      "title": "金融科技发展奖评审领导小组会议召开",
-      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026111210072039722/index.html",
-      "date": "2026-11-12",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "米国連邦官報",
-      "issuer": "FRB",
-      "title": "Federal Reserve Bank Capital Stock",
-      "url": "https://www.federalregister.gov/documents/2026/11/12/2026-23060/federal-reserve-bank-capital-stock",
-      "date": "2026-11-12",
-      "region": "overseas",
-      "docType": "Rule",
-      "docNumber": "2026-23060",
-      "commentsCloseOn": "",
-      "detectedAt": "2026-11-26T04:20:17.642Z",
-      "enriched": "2026-11-26T04:20:24.170Z",
-      "enrichV": 2
-    },
-    {
       "agency": "日本取引所グループ",
       "title": "[東証]監理銘柄（確認中）の指定：（株）森組",
       "url": "https://www.jpx.co.jp/news/1023/20261112-11.html",
@@ -3575,46 +2893,6 @@
       "aiSumV": 3
     },
     {
-      "agency": "韓国 金融委員会（FSC）",
-      "title": "Household Loans, October 2026",
-      "url": "https://www.fsc.go.kr/eng/pr010101/88117?srchCtgry=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
-      "date": "2026-11-11",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "中国人民銀行",
-      "title": "2026年第三季度中国货币政策执行报告",
-      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026111116292271519/index.html",
-      "date": "2026-11-11",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "中国人民銀行",
-      "title": "2026年前三季度中国货币政策大事记",
-      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026111116304170164/index.html",
-      "date": "2026-11-11",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "中国人民銀行",
-      "title": "中国人民银行副行长宣昌能出席国际清算银行行长例会",
-      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026111115493736794/index.html",
-      "date": "2026-11-11",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
       "agency": "日本取引所グループ",
       "title": "[東証]監理銘柄（確認中）の指定：アイビーシー（株）",
       "url": "https://www.jpx.co.jp/news/1023/20261111-11.html",
@@ -3718,44 +2996,6 @@
         "マネーストック統計は日本銀行調査統計局が発表する公式統計で、通貨供給量の動向把握に用いられ、金融政策判断の基礎資料となる。"
       ],
       "aiSumV": 3
-    },
-    {
-      "agency": "台湾 金融監督管理委員会",
-      "title": "Statistics of Credit Card, Cash Card & Electronic Paym......",
-      "url": "https://www.fsc.gov.tw/en/home.jsp?id=54&parentpath=0,2&mcustomize=multimessage_view.jsp&dataserno=202611100004&dtable=News",
-      "date": "2026-11-10",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "米国連邦官報",
-      "issuer": "FinCEN",
-      "title": "Imposition of Special Measure Prohibiting the Transmittal of Funds Involving MEXC Global",
-      "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22962/imposition-of-special-measure-prohibiting-the-transmittal-of-funds-involving-mexc-global",
-      "date": "2026-11-10",
-      "region": "overseas",
-      "docType": "Rule",
-      "docNumber": "2026-22962",
-      "commentsCloseOn": "",
-      "detectedAt": "2026-11-26T04:20:17.642Z",
-      "enriched": "2026-11-26T04:20:24.170Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "米国連邦官報",
-      "issuer": "CFTC",
-      "title": "DCM Impartial Access Requirements",
-      "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22863/dcm-impartial-access-requirements",
-      "date": "2026-11-10",
-      "region": "overseas",
-      "docType": "Rule",
-      "docNumber": "2026-22863",
-      "commentsCloseOn": "",
-      "detectedAt": "2026-11-26T04:20:17.642Z",
-      "enriched": "2026-11-26T04:20:24.170Z",
-      "enrichV": 2
     },
     {
       "agency": "日本証券業協会",
@@ -3879,50 +3119,6 @@
         "日本銀行は2026年1月に開始したETF売却について、約1年間で市場に大きな影響を与えることなく進められているとして、売却ペースの見直しを検討する時期が到来したとの意見が示された。"
       ],
       "aiSumV": 3
-    },
-    {
-      "agency": "韓国 金融委員会（FSC）",
-      "title": "2026 Korea Fintech Week Scheduled for Nov 25-27 with Focus on AI Agents and Digital Assets",
-      "url": "https://www.fsc.go.kr/eng/pr010101/88105?srchCtgry=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
-      "date": "2026-11-09",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "欧州銀行監督機構（EBA）",
-      "title": "EBA E-mail alert 9 November, 2026",
-      "url": "https://www.eba.europa.eu/node/20174",
-      "date": "2026-11-09",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "欧州証券市場監督機構（ESMA）",
-      "title": "EU seeks nominations for stakeholder group on tokenisation standards in finance 09/11/2026 The European Central Bank (ECB), together with the European Commission and the European Se",
-      "url": "https://www.esma.europa.eu/press-news/esma-news/eu-seeks-nominations-stakeholder-group-tokenisation-standards-finance",
-      "date": "2026-11-09",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "米国連邦官報",
-      "issuer": "FinCEN",
-      "title": "Threshold for the Requirement To Collect, Retain, and Transmit Information on Funds Transfers and Transmittals of Funds That Begin or End Outside the United States, and Clarification of the Requirement To Collect, Retain, and Transmit Information on Transactions Involving Convertible Virtual Currencies and Digital Assets With Legal Tender Status; Withdrawal",
-      "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22809/threshold-for-the-requirement-to-collect-retain-and-transmit-information-on-funds-transfers-and",
-      "date": "2026-11-09",
-      "region": "overseas",
-      "docType": "Proposed Rule",
-      "docNumber": "2026-22809",
-      "commentsCloseOn": "",
-      "detectedAt": "2026-11-26T04:20:17.642Z",
-      "enriched": "2026-11-26T04:20:24.170Z",
-      "enrichV": 2
     },
     {
       "agency": "日本取引所グループ",
@@ -4165,30 +3361,6 @@
         "2012年以降、日本企業は純貯蓄の大部分を対外直接投資に振り向け、対外直接投資の収益率が8％超を維持する中で、これが第一次所得収支黒字の主要構成要素へと転換した。"
       ],
       "aiSumV": 3
-    },
-    {
-      "agency": "韓国 金融委員会（FSC）",
-      "title": "Corporate Governance Disclosure Guidelines Updated to Strengthen Protection of Minority Shareholders",
-      "url": "https://www.fsc.go.kr/eng/pr010101/88097?srchCtgry=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
-      "date": "2026-11-06",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "米国連邦官報",
-      "issuer": "SEC",
-      "title": "Amendments to the “Small Business” and “Small Organization” Definitions for Investment Companies and Investment Advisers for Purposes of the Regulatory Flexibility Act",
-      "url": "https://www.federalregister.gov/documents/2026/11/06/2026-22741/amendments-to-the-small-business-and-small-organization-definitions-for-investment-companies-and",
-      "date": "2026-11-06",
-      "region": "overseas",
-      "docType": "Rule",
-      "docNumber": "2026-22741",
-      "commentsCloseOn": "",
-      "detectedAt": "2026-11-26T04:20:17.642Z",
-      "enriched": "2026-11-26T04:20:24.170Z",
-      "enrichV": 2
     },
     {
       "agency": "金融庁",
@@ -4464,36 +3636,6 @@
       "aiSumV": 3
     },
     {
-      "agency": "韓国 金融委員会（FSC）",
-      "title": "FSC Holds Meeting on Strengthening Cyber Defense Framework amid Growing AI Hacking Threats",
-      "url": "https://www.fsc.go.kr/eng/pr010101/88092?srchCtgry=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
-      "date": "2026-11-05",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "台湾 金融監督管理委員会",
-      "title": "Status of Foreign Portfolio Investment 2026-11-5",
-      "url": "https://www.fsc.gov.tw/uploaddowndoc?file=news/202611051625010.pdf&filedisplay=Status%20of%20Foreign%20Portfolio%20Investment%202026-11-5.pdf&flag=doc",
-      "date": "2026-11-05",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "中国証券監督管理委員会（CSRC）",
-      "title": "CSRC Signed Memorandum of Understanding Regarding Securities and Futures Regulatory Cooperation with Oman Financial Services Authority 2026-11-05",
-      "url": "https://www.csrc.gov.cn/csrc_en/c102030/c7668985/content.shtml",
-      "date": "2026-11-05",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
       "agency": "日本取引所グループ",
       "title": "[OSE]有価証券オプションの取扱い（2026年11月19日調整分）",
       "url": "https://www.jpx.co.jp/news/2020/20261105-01.html",
@@ -4659,20 +3801,6 @@
       "aiSumV": 3
     },
     {
-      "agency": "米国連邦官報",
-      "issuer": "FDIC",
-      "title": "Large-Bank Deposit Insurance Determination Modernization",
-      "url": "https://www.federalregister.gov/documents/2026/11/04/2026-22495/large-bank-deposit-insurance-determination-modernization",
-      "date": "2026-11-04",
-      "region": "overseas",
-      "docType": "Proposed Rule",
-      "docNumber": "2026-22495",
-      "commentsCloseOn": "2027-01-04",
-      "detectedAt": "2026-11-26T04:20:17.642Z",
-      "enriched": "2026-11-26T04:20:24.170Z",
-      "enrichV": 2
-    },
-    {
       "agency": "金融庁",
       "title": "令和８年秋の叙勲・褒章受章者の公表",
       "url": "https://www.fsa.go.jp/news/r8/sonota/20261104/20261104.html",
@@ -4808,26 +3936,6 @@
       "aiSumV": 3,
       "updated": true,
       "enriched": "2026-11-04T00:31:09.439Z"
-    },
-    {
-      "agency": "台湾 金融監督管理委員会",
-      "title": "FSC Announces the Draft of the \"Regulations Governing ......",
-      "url": "https://www.fsc.gov.tw/en/home.jsp?id=54&parentpath=0,2&mcustomize=multimessage_view.jsp&dataserno=202611180001&dtable=News",
-      "date": "2026-11-03",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "韓国 金融委員会（FSC）",
-      "title": "FSC Plans to Boost Supply of Productive Finance Support Intended for Local Economies and SMEs",
-      "url": "https://www.fsc.go.kr/eng/pr010101/88051?srchCtgry=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
-      "date": "2026-11-02",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
     },
     {
       "agency": "金融庁",
@@ -5470,36 +4578,6 @@
       "aiSumV": 3
     },
     {
-      "agency": "韓国 金融委員会（FSC）",
-      "title": "FSC Proposes Rules Change to Facilitate Prompt Resolution of Distressed Financial Companies",
-      "url": "https://www.fsc.go.kr/eng/pr010101/88018?srchCtgry=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
-      "date": "2026-10-29",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "欧州証券市場監督機構（ESMA）",
-      "title": "ESMA publishes latest edition of its newsletter 29/10/2026 The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator",
-      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-publishes-latest-edition-its-newsletter-45",
-      "date": "2026-10-29",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "欧州証券市場監督機構（ESMA）",
-      "title": "ESMA proposes simpler EU Taxonomy reporting 29/10/2026 The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator",
-      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-proposes-simpler-eu-taxonomy-reporting",
-      "date": "2026-10-29",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
       "agency": "日本証券業協会",
       "title": "「職場つみたてNISAの導入状況」を公表しました",
       "url": "https://www.jsda.or.jp/shijyo/seido/tax/shokubatsumitate_nisa.html",
@@ -5560,16 +4638,6 @@
       "aiSumV": 3,
       "updated": true,
       "enriched": "2026-12-01T02:40:30.961Z"
-    },
-    {
-      "agency": "韓国 金融委員会（FSC）",
-      "title": "FSC Plans to Introduce Inclusive Finance Evaluation System and Bolster Management of Non-Performing Loans",
-      "url": "https://www.fsc.go.kr/eng/pr010101/88007?srchCtgry=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
-      "date": "2026-10-28",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
     },
     {
       "agency": "日本取引所グループ",
@@ -5645,16 +4713,6 @@
         "本ニューズレターは国際決済銀行ウェブサイトで公開されており、各金融機関における監督対応やコンプライアンス強化の参考資料として活用される。"
       ],
       "aiSumV": 3
-    },
-    {
-      "agency": "台湾 金融監督管理委員会",
-      "title": "Sales statistics of foreign-currency denominated produ......",
-      "url": "https://www.fsc.gov.tw/en/home.jsp?id=54&parentpath=0,2&mcustomize=multimessage_view.jsp&dataserno=202610270003&dtable=News",
-      "date": "2026-10-27",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
     },
     {
       "agency": "金融庁",
@@ -5805,16 +4863,6 @@
         "日本銀行調査統計局が2026年10月27日8時50分に速報値を公表し、時系列データは「時系列統計データ検索サイト」から入手可能。"
       ],
       "aiSumV": 3
-    },
-    {
-      "agency": "韓国 金融委員会（FSC）",
-      "title": "FSC Announces Key Progress on Benchmark Rate Reform",
-      "url": "https://www.fsc.go.kr/eng/pr010101/87990?srchCtgry=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
-      "date": "2026-10-26",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
     },
     {
       "agency": "日本取引所グループ",
@@ -6040,16 +5088,6 @@
         "本公開講座は毎年継続開催されており、2026年10月23日の公告をもって令和8年度の実施が周知された。"
       ],
       "aiSumV": 3
-    },
-    {
-      "agency": "欧州証券市場監督機構（ESMA）",
-      "title": "ESMA streamlines several Q&As as part of simplification efforts 22/10/2026 The European Securities and Markets Authority (ESMA), the EU regulator and superviso",
-      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-streamlines-several-qas-part-simplification-efforts",
-      "date": "2026-10-22",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
     },
     {
       "agency": "日本証券業協会",
@@ -6290,26 +5328,6 @@
         "2027年12月限は2026年10月28日に開始予定で、ポケット商品への移行は任意選択であり、大阪取引所は貴金属デリバティブ市場の利便性向上を図る。"
       ],
       "aiSumV": 3
-    },
-    {
-      "agency": "欧州証券市場監督機構（ESMA）",
-      "title": "ESMA specifies requirements to facilitate safe use of post-trade risk reduction services 20/10/2026 The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator",
-      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-specifies-requirements-facilitate-safe-use-post-trade-risk-reduction",
-      "date": "2026-10-20",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "台湾 金融監督管理委員会",
-      "title": "The FSC Amends and Issues the “Regulations Governing A......",
-      "url": "https://www.fsc.gov.tw/en/home.jsp?id=54&parentpath=0,2&mcustomize=multimessage_view.jsp&dataserno=202610280001&dtable=News",
-      "date": "2026-10-20",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
     },
     {
       "agency": "日本銀行",
@@ -6553,36 +5571,6 @@
       "aiSumV": 3
     },
     {
-      "agency": "欧州証券市場監督機構（ESMA）",
-      "title": "New Q&As available 16/10/2026",
-      "url": "https://www.esma.europa.eu/press-news/esma-news/new-qas-available-27",
-      "date": "2026-10-16",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "欧州証券市場監督機構（ESMA）",
-      "title": "ESMA finalises the review of guidelines on the delay in disclosure of inside information 16/10/2026 The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator",
-      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-finalises-review-guidelines-delay-disclosure-inside-information",
-      "date": "2026-10-16",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "欧州証券市場監督機構（ESMA）",
-      "title": "One year to go for T+1 settlement: the regulatory framework is complete, now let’s make it happen 16/10/2026 The European Union (EU) will switch to T+1 settlement on 11 October 2027.",
-      "url": "https://www.esma.europa.eu/press-news/esma-news/one-year-go-t1-settlement-regulatory-framework-complete-now-lets-make-it",
-      "date": "2026-10-16",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
       "agency": "金融庁",
       "title": "預貯金の不正送金問題等に対する対応状況（令和８年３月末）の公表",
       "url": "https://www.fsa.go.jp/news/r8/ginkou/20261016.html",
@@ -6794,16 +5782,6 @@
       "aiSumV": 3
     },
     {
-      "agency": "台湾 金融監督管理委員会",
-      "title": "Outstanding SME Loans by Domestic Banks as of August 2......",
-      "url": "https://www.fsc.gov.tw/en/home.jsp?id=54&parentpath=0,2&mcustomize=multimessage_view.jsp&dataserno=202610150003&dtable=News",
-      "date": "2026-10-15",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
       "agency": "日本銀行",
       "title": "金融安定理事会による市中協議文書「規制・監督の現代化に係る原則」の公表について",
       "url": "https://www.boj.or.jp/intl_finance/meeting/group/gro261015b.htm",
@@ -6922,16 +5900,6 @@
         "本説明会は2026年10月14日17時30分から日本銀行本店で開催され、資料１～３（市場調節運営・国債市場機能度・東京短期金融市場サーベイ8月結果）が提示された。"
       ],
       "aiSumV": 3
-    },
-    {
-      "agency": "台湾 金融監督管理委員会",
-      "title": "FSC approves the merger of Bank SinoPac and King’s Tow......",
-      "url": "https://www.fsc.gov.tw/en/home.jsp?id=54&parentpath=0,2&mcustomize=multimessage_view.jsp&dataserno=202610140001&dtable=News",
-      "date": "2026-10-14",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
     },
     {
       "agency": "日本銀行",
@@ -7459,26 +6427,6 @@
         "上場廃止日は2026年10月29日（木）だが、速やかに廃止すべき事情発生時は期間・廃止日が変更される可能性がある。"
       ],
       "aiSumV": 3
-    },
-    {
-      "agency": "台湾 金融監督管理委員会",
-      "title": "Statistics of Credit Card, Cash Card & Electronic Paym......",
-      "url": "https://www.fsc.gov.tw/en/home.jsp?id=54&parentpath=0,2&mcustomize=multimessage_view.jsp&dataserno=202610080006&dtable=News",
-      "date": "2026-10-08",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
-      "agency": "台湾 金融監督管理委員会",
-      "title": "NPL Ratio for Domestic Banks as of the End of August 2......",
-      "url": "https://www.fsc.gov.tw/en/home.jsp?id=54&parentpath=0,2&mcustomize=multimessage_view.jsp&dataserno=202610080005&dtable=News",
-      "date": "2026-10-08",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
     },
     {
       "agency": "日本取引所グループ",
@@ -23610,16 +22558,6 @@
       "aiSumV": 3
     },
     {
-      "agency": "韓国 金融委員会（FSC）",
-      "title": "Government to Strengthen Fairness and Transparency in Corporate Governance of Financial Companies",
-      "url": "https://www.fsc.go.kr/eng/pr010101/88134?srchCtgry=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
-      "date": "2025-12-19",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
-    },
-    {
       "agency": "金融庁",
       "title": "政策テーマ等一覧（金融行政方針との関連）",
       "url": "https://www.fsa.go.jp/news/r7/20250829/20250829.html#sp_summary",
@@ -23648,16 +22586,6 @@
         "タイトルのみでは法令改正の有無、適用開始日、必要な手続が不明です。本文の詳細提供により、コンプライアンス実務として必要な具体的指示を抽出可能です。"
       ],
       "aiSumV": 3
-    },
-    {
-      "agency": "欧州銀行監督機構（EBA）",
-      "title": "Call for papers - 13th Annual Research Workshop - Boundaries of Banking Regulation",
-      "url": "https://www.eba.europa.eu/publications-and-media/events/call-papers-13th-annual-research-workshop-boundaries-banking-regulation",
-      "date": "2024-06-28",
-      "region": "overseas",
-      "detectedAt": "2026-12-01T02:40:08.673Z",
-      "enriched": "2026-12-01T02:40:34.462Z",
-      "enrichV": 2
     }
   ],
   "sources": [
@@ -23688,42 +22616,16 @@
     {
       "name": "警察庁（JAFIC）",
       "url": "https://www.npa.go.jp/sosikihanzai/jafic/index.htm"
-    },
-    {
-      "name": "韓国 金融委員会（FSC）",
-      "url": "https://www.fsc.go.kr/eng/pr010101"
-    },
-    {
-      "name": "香港金融管理局（HKMA）",
-      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/"
-    },
-    {
-      "name": "欧州銀行監督機構（EBA）",
-      "url": "https://www.eba.europa.eu/rss.xml"
-    },
-    {
-      "name": "欧州証券市場監督機構（ESMA）",
-      "url": "https://www.esma.europa.eu/press-news/esma-news"
-    },
-    {
-      "name": "台湾 金融監督管理委員会",
-      "url": "https://www.fsc.gov.tw/en/home.jsp?id=54&parentpath=0,2"
-    },
-    {
-      "name": "中国人民銀行",
-      "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/index.html"
-    },
-    {
-      "name": "中国証券監督管理委員会（CSRC）",
-      "url": "http://www.csrc.gov.cn/csrc_en/"
-    },
-    {
-      "name": "米国連邦官報",
-      "url": "https://www.federalregister.gov/api/v1/documents.json"
     }
   ],
   "lawnews": {
     "323AC0000000025": [
+      {
+        "title": "バイナンス幹部、日本は世界的なデジタル資産拠点になり得ると評価",
+        "url": "https://news.yahoo.co.jp/articles/00f912100a6c579aa0fbc127138c0ee47d54cb1c",
+        "source": "Yahoo",
+        "date": ""
+      },
       {
         "title": "パスキーでも防げない情報漏えいとは？ 楽天証券に学ぶ「テスト環境」と顧客保護",
         "url": "https://news.yahoo.co.jp/articles/07e4e9c73c5cdede11942be72c9f431f0dfaf983",
@@ -23751,18 +22653,18 @@
       {
         "title": "＜12月に買える債券カレンダー＞個人向け国債は12月4日に利率発表、名鉄などリテール社債も3銘柄が予定",
         "url": "https://news.yahoo.co.jp/articles/49bcd33bd9499d40a5af986912cb50c4a029fab7",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "金融庁、暗号資産など無登録業者リストを更新──eTakaraなど追加",
-        "url": "https://news.yahoo.co.jp/articles/3562a4e4e9d860a682d65eaa4cabc4134dc218ac",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "340CO0000000321": [
       {
+        "title": "バイナンス幹部、日本は世界的なデジタル資産拠点になり得ると評価",
+        "url": "https://news.yahoo.co.jp/articles/00f912100a6c579aa0fbc127138c0ee47d54cb1c",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "パスキーでも防げない情報漏えいとは？ 楽天証券に学ぶ「テスト環境」と顧客保護",
         "url": "https://news.yahoo.co.jp/articles/07e4e9c73c5cdede11942be72c9f431f0dfaf983",
         "source": "Yahoo",
@@ -23789,18 +22691,18 @@
       {
         "title": "＜12月に買える債券カレンダー＞個人向け国債は12月4日に利率発表、名鉄などリテール社債も3銘柄が予定",
         "url": "https://news.yahoo.co.jp/articles/49bcd33bd9499d40a5af986912cb50c4a029fab7",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "金融庁、暗号資産など無登録業者リストを更新──eTakaraなど追加",
-        "url": "https://news.yahoo.co.jp/articles/3562a4e4e9d860a682d65eaa4cabc4134dc218ac",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "419M60000002052": [
       {
+        "title": "バイナンス幹部、日本は世界的なデジタル資産拠点になり得ると評価",
+        "url": "https://news.yahoo.co.jp/articles/00f912100a6c579aa0fbc127138c0ee47d54cb1c",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "パスキーでも防げない情報漏えいとは？ 楽天証券に学ぶ「テスト環境」と顧客保護",
         "url": "https://news.yahoo.co.jp/articles/07e4e9c73c5cdede11942be72c9f431f0dfaf983",
         "source": "Yahoo",
@@ -23827,18 +22729,18 @@
       {
         "title": "＜12月に買える債券カレンダー＞個人向け国債は12月4日に利率発表、名鉄などリテール社債も3銘柄が予定",
         "url": "https://news.yahoo.co.jp/articles/49bcd33bd9499d40a5af986912cb50c4a029fab7",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "金融庁、暗号資産など無登録業者リストを更新──eTakaraなど追加",
-        "url": "https://news.yahoo.co.jp/articles/3562a4e4e9d860a682d65eaa4cabc4134dc218ac",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-kantoku-kinsho": [
       {
+        "title": "バイナンス幹部、日本は世界的なデジタル資産拠点になり得ると評価",
+        "url": "https://news.yahoo.co.jp/articles/00f912100a6c579aa0fbc127138c0ee47d54cb1c",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "パスキーでも防げない情報漏えいとは？ 楽天証券に学ぶ「テスト環境」と顧客保護",
         "url": "https://news.yahoo.co.jp/articles/07e4e9c73c5cdede11942be72c9f431f0dfaf983",
         "source": "Yahoo",
@@ -23867,15 +22769,15 @@
         "url": "https://news.yahoo.co.jp/articles/49bcd33bd9499d40a5af986912cb50c4a029fab7",
         "source": "Yahoo",
         "date": ""
-      },
-      {
-        "title": "金融庁、暗号資産など無登録業者リストを更新──eTakaraなど追加",
-        "url": "https://news.yahoo.co.jp/articles/3562a4e4e9d860a682d65eaa4cabc4134dc218ac",
-        "source": "Yahoo",
-        "date": ""
       }
     ],
     "421AC0000000059": [
+      {
+        "title": "バイナンス幹部、日本は世界的なデジタル資産拠点になり得ると評価",
+        "url": "https://news.yahoo.co.jp/articles/00f912100a6c579aa0fbc127138c0ee47d54cb1c",
+        "source": "Yahoo",
+        "date": ""
+      },
       {
         "title": "サイバー犯罪に手を染めた少年に立ち直り支援 千葉県警、対象3人目 支援を受けたのは、専門学校に通う少年（19）。暗号資産の交換を無登録で行ったとして、資金決済法違反の疑いで県警の捜査を受けている。 県警が2月に立ち直り支援を開始",
         "url": "https://news.yahoo.co.jp/articles/1c6b1a3014f923449dfd7f5b2caab306e50fd5a4",
@@ -23903,18 +22805,18 @@
       {
         "title": "都心タワマン下落で中国人投資家が悲鳴「泣く泣く1億円値引き",
         "url": "https://news.yahoo.co.jp/articles/4ce21576c7fe14932efdd2b4775f5b83e68137d5",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "日本免税とUPBOND、JPYCによる免税還付を11/1開始へ。アバランチ活用",
-        "url": "https://news.yahoo.co.jp/articles/d37026bb8fc7fcf0f5566e1aa20bb51fc5710f54",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "422CO0000000019": [
       {
+        "title": "バイナンス幹部、日本は世界的なデジタル資産拠点になり得ると評価",
+        "url": "https://news.yahoo.co.jp/articles/00f912100a6c579aa0fbc127138c0ee47d54cb1c",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "サイバー犯罪に手を染めた少年に立ち直り支援 千葉県警、対象3人目 支援を受けたのは、専門学校に通う少年（19）。暗号資産の交換を無登録で行ったとして、資金決済法違反の疑いで県警の捜査を受けている。 県警が2月に立ち直り支援を開始",
         "url": "https://news.yahoo.co.jp/articles/1c6b1a3014f923449dfd7f5b2caab306e50fd5a4",
         "source": "Yahoo",
@@ -23943,15 +22845,15 @@
         "url": "https://news.yahoo.co.jp/articles/4ce21576c7fe14932efdd2b4775f5b83e68137d5",
         "source": "Yahoo",
         "date": ""
-      },
-      {
-        "title": "日本免税とUPBOND、JPYCによる免税還付を11/1開始へ。アバランチ活用",
-        "url": "https://news.yahoo.co.jp/articles/d37026bb8fc7fcf0f5566e1aa20bb51fc5710f54",
-        "source": "Yahoo",
-        "date": ""
       }
     ],
     "429M60000002007": [
+      {
+        "title": "バイナンス幹部、日本は世界的なデジタル資産拠点になり得ると評価",
+        "url": "https://news.yahoo.co.jp/articles/00f912100a6c579aa0fbc127138c0ee47d54cb1c",
+        "source": "Yahoo",
+        "date": ""
+      },
       {
         "title": "【時論】市場経済の原則から外れる韓国金融委員会の政策",
         "url": "https://news.yahoo.co.jp/articles/705ef31460b132d6ead024d89128583f780392c2",
@@ -23979,18 +22881,18 @@
       {
         "title": "バイナンスペイ・DKバンク・テザー、ブータンでUSDT決済拡大へ覚書締結",
         "url": "https://news.yahoo.co.jp/articles/460572a402ef7a90aa9612bd2810265162c69098",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ようやく動き出した米国SEC・CFTCの委員人事",
-        "url": "https://news.yahoo.co.jp/articles/655de385887cb2e6b859f30e01034b19bb9eb5d6",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-16": [
       {
+        "title": "バイナンス幹部、日本は世界的なデジタル資産拠点になり得ると評価",
+        "url": "https://news.yahoo.co.jp/articles/00f912100a6c579aa0fbc127138c0ee47d54cb1c",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "【時論】市場経済の原則から外れる韓国金融委員会の政策",
         "url": "https://news.yahoo.co.jp/articles/705ef31460b132d6ead024d89128583f780392c2",
         "source": "Yahoo",
@@ -24017,12 +22919,6 @@
       {
         "title": "バイナンスペイ・DKバンク・テザー、ブータンでUSDT決済拡大へ覚書締結",
         "url": "https://news.yahoo.co.jp/articles/460572a402ef7a90aa9612bd2810265162c69098",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ようやく動き出した米国SEC・CFTCの委員人事",
-        "url": "https://news.yahoo.co.jp/articles/655de385887cb2e6b859f30e01034b19bb9eb5d6",
         "source": "Yahoo",
         "date": ""
       }
@@ -24181,6 +23077,18 @@
     ],
     "505M60000002048": [
       {
+        "title": "仏上院、2027年予算案の第1部を可決。暗号資産事業者らへの罰金案を5倍に",
+        "url": "https://news.yahoo.co.jp/articles/b73da5eb5973c22a31ff31b707ab5e9197e49314",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "バイナンス幹部、日本は世界的なデジタル資産拠点になり得ると評価",
+        "url": "https://news.yahoo.co.jp/articles/00f912100a6c579aa0fbc127138c0ee47d54cb1c",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "【独自】デジタル庁、ステーブルコインで給付金を検討──シンガポールなど海外事例を調査",
         "url": "https://news.yahoo.co.jp/articles/96ea467269ba0854263b7b8d1bdbd4dd8f879d4c",
         "source": "Yahoo",
@@ -24201,24 +23109,24 @@
       {
         "title": "流通量25億割れのJPYC、横浜銀行系から3億円を調達",
         "url": "https://news.yahoo.co.jp/articles/c17b081e27ee740a319b16675056afe4172f6d15",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ICEとOKXの合弁、トークン化株式の取引の場を開設──許可制のAMMで売買する仕組みと、発行体67社の異議【MCB FinTechカタログ通信】",
-        "url": "https://news.yahoo.co.jp/articles/eef141f3a0724d737e3074bccef40eb2e6925673",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "JPYC、横浜キャピタルから新株予約権付融資で3億円調達",
-        "url": "https://news.yahoo.co.jp/articles/34ac347482bb3b82f5f7cac6f948ffd749acd7ae",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-17": [
       {
+        "title": "仏上院、2027年予算案の第1部を可決。暗号資産事業者らへの罰金案を5倍に",
+        "url": "https://news.yahoo.co.jp/articles/b73da5eb5973c22a31ff31b707ab5e9197e49314",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "バイナンス幹部、日本は世界的なデジタル資産拠点になり得ると評価",
+        "url": "https://news.yahoo.co.jp/articles/00f912100a6c579aa0fbc127138c0ee47d54cb1c",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "【独自】デジタル庁、ステーブルコインで給付金を検討──シンガポールなど海外事例を調査",
         "url": "https://news.yahoo.co.jp/articles/96ea467269ba0854263b7b8d1bdbd4dd8f879d4c",
         "source": "Yahoo",
@@ -24239,18 +23147,6 @@
       {
         "title": "流通量25億割れのJPYC、横浜銀行系から3億円を調達",
         "url": "https://news.yahoo.co.jp/articles/c17b081e27ee740a319b16675056afe4172f6d15",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ICEとOKXの合弁、トークン化株式の取引の場を開設──許可制のAMMで売買する仕組みと、発行体67社の異議【MCB FinTechカタログ通信】",
-        "url": "https://news.yahoo.co.jp/articles/eef141f3a0724d737e3074bccef40eb2e6925673",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "JPYC、横浜キャピタルから新株予約権付融資で3億円調達",
-        "url": "https://news.yahoo.co.jp/articles/34ac347482bb3b82f5f7cac6f948ffd749acd7ae",
         "source": "Yahoo",
         "date": ""
       }

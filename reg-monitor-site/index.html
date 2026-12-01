@@ -98,6 +98,7 @@
     <span class="chip" data-ag="日本証券業協会">日証協</span>
     <span class="chip" data-ag="JVCEA">JVCEA</span>
     <span class="chip" data-ag="日本公認会計士協会">日本公認会計士協会</span>
+    <span class="chip" data-ag="警察庁（JAFIC）">警察庁（JAFIC）</span>
     <span class="chip chip-law" data-ag="__lawlinked__">📖 法令リンクあり</span>
     <input id="q" placeholder="キーワード検索…">
   </div>
@@ -116,7 +117,7 @@ const COLORS = {
   '金融庁':'#2E5090', '日本銀行':'#0D1B3E', '日本取引所グループ':'#0E7C7B',
   '日本証券業協会':'#D9822B', 'JVCEA':'#5B7BB4', '日本公認会計士協会':'#A13B34'
 };
-const AGENCY_ORDER = { '金融庁':1, '日本銀行':2, '日本取引所グループ':3, '日本証券業協会':4, 'JVCEA':5, '日本公認会計士協会':6 };
+const AGENCY_ORDER = { '金融庁':1, '日本銀行':2, '日本取引所グループ':3, '日本証券業協会':4, 'JVCEA':5, '日本公認会計士協会':6, '警察庁（JAFIC）':7 };
 const SHORT = { '日本取引所グループ':'JPX' };  // バッジの表示短縮（データ上の名称は維持）
 let DATA = { items:[], generatedAt:null, sources:[] };
 let filterAg = 'all', keyword = '';
@@ -223,8 +224,11 @@ function refsHtml(it){
 }
 
 function setMeta(){
+  // 機関の数は data.json の出典一覧から数える。固定値を書くと、機関を足したときに嘘になる。
+  // 出典が取れていないときは、数を言わない（当てずっぽうの数字を出さない）。
+  const n = (DATA.sources||[]).length;
   document.getElementById('meta').textContent =
-    `監視対象6機関 ／ 最終更新: ${jstStr(DATA.generatedAt)}（JST） ／ 全${DATA.items.length}件`;
+    `${n ? `監視対象${n}機関` : '監視対象'}（日本国内のみ） ／ 最終更新: ${jstStr(DATA.generatedAt)}（JST） ／ 全${DATA.items.length}件`;
   document.getElementById('footer').innerHTML =
     '出典（各機関の公開情報）: ' + (DATA.sources||[]).map(s=>`<a href="${escA(s.url)}" target="_blank" rel="noopener">${escapeHtml(s.name)}</a>`).join(' ・ ') +
     '<br>毎朝の自動巡回で新着を追記します。NEWは最新巡回で検知した項目。';
