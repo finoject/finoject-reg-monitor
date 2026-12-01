@@ -471,6 +471,14 @@ t('SITES の全件に region が書いてある（japan か overseas）', () => 
   const bad = C.SITES.filter(s => s.region !== 'japan' && s.region !== 'overseas').map(s => s.key || s.name);
   assert.strictEqual(bad.length, 0, 'region を書いていない巡回先があります: ' + bad.join('、'));
 });
+t('[形の確認] 巡回対象は「japan と書いてあるものを採る」形のままである', () => {
+  // 実行では「除外する形」との差が出ない（今は全件に region があるため）。
+  // 差が出るのは region を書き落とした巡回先が足されたときだけなので、ここは形で守る。
+  const src = fs.readFileSync(path.join(__dirname, 'crawler.js'), 'utf8');
+  assert.ok(/const WATCH_SITES = SITES\.filter\(s => s\.region === 'japan'\);/.test(src),
+    'WATCH_SITES が「japan を採る」形ではありません');
+  assert.ok(/region が書かれていません/.test(src), 'region 未記入を止める検査が消えています');
+});
 t('WATCH_SITES は japan と書いてあるものだけを採る（除外ではなく採用）', () => {
   // region を書き落とした巡回先が Watch に紛れ込まないこと＝「採る」実装であることの確認。
   const fake = { key:'zz-test', name:'テスト機関', type:'html', url:'https://example.invalid/' };
@@ -507,6 +515,44 @@ t('公開中の data.json に海外の項目が残っていない', () => {
   assert.strictEqual(bad.length, 0, '海外の項目が ' + bad.length + '件 残っています（例: ' + (bad[0] && bad[0].agency) + '）');
   const srcBad = (store.sources || []).filter(x => C.SITES.some(s => s.region === 'overseas' && s.name === x.name));
   assert.strictEqual(srcBad.length, 0, '出典一覧に海外が残っています');
+});
+
+console.log('■ [回帰] 巡回を実際に走らせて、日本以外の国が data.json に残らないことを確かめる');
+t('海外入りの data.json を入力にして巡回すると、items・sources・lawnews から海外が消える（実挙動）', () => {
+  // 配列の中身を見るだけのテストでは、main() が WATCH_SITES を使わずに SITES へ戻されても気づけない。
+  // 本物の main() を走らせて、出来上がった data.json を見る。
+  const before = JSON.stringify({
+    generatedAt: '2026-01-01T00:00:00.000Z',
+    items: [
+      { agency:'金融庁', title:'既存の公表物です', url:'https://www.fsa.go.jp/news/old.html', date:'2026-01-01', detectedAt:'2026-01-01T00:00:00.000Z' },
+      { agency:'香港金融管理局（HKMA）', region:'overseas', title:'HKMA press release', url:'https://www.hkma.gov.hk/eng/x/', date:'2026-01-01', detectedAt:'2026-01-01T00:00:00.000Z' },
+      { agency:'米国連邦官報', region:'overseas', title:'SEC proposed rule', url:'https://www.federalregister.gov/d/x', date:'2026-01-01', detectedAt:'2026-01-01T00:00:00.000Z' },
+      { agency:'韓国 金融委員会（FSC）', title:'region を書いていない古い海外の記録', url:'https://www.fsc.go.kr/eng/x', date:'2026-01-01', detectedAt:'2026-01-01T00:00:00.000Z' },
+    ],
+    sources: [{ name:'金融庁', url:'https://www.fsa.go.jp/news/index.html' }, { name:'香港金融管理局（HKMA）', url:'https://www.hkma.gov.hk/' }],
+    lawnews: { '421AC0000000059': [
+      { title:'金融庁、暗号資産「販売所」への誘導を問題提起', url:'https://example.com/jp' },
+      { title:'米SEC、投資顧問・ファンド向け暗号資産保管の規則案公表', url:'https://example.com/us' },
+      { title:'【時論】市場経済の原則から外れる韓国金融委員会の政策', url:'https://example.com/kr' },
+    ] },
+    dietbills: { '421AC0000000059': [{ title:'既存議案' }] },
+  }, null, 2);
+  const r = runCrawlerWith(before, { noNetwork: true, netstub: 'aux-fail' });
+  assert.strictEqual(r.code, 0, `正常終了すること: ${r.stderr.slice(0, 300)}`);
+  const after = JSON.parse(r.after);
+
+  const ovItems = after.items.filter(C.isOverseasItem);
+  assert.strictEqual(ovItems.length, 0, '海外の項目が残っています: ' + ovItems.map(x=>x.agency).join('、'));
+  assert.ok(after.items.some(x => x.url === 'https://www.fsa.go.jp/news/old.html'), '国内の既存項目まで落としています');
+
+  const ovSrc = after.sources.filter(x => C.SITES.some(s => s.region === 'overseas' && s.name === x.name));
+  assert.strictEqual(ovSrc.length, 0, '出典一覧に海外が残っています');
+  assert.strictEqual(after.sources.length, C.WATCH_SITES.length, '出典の数が巡回先の数と合いません');
+
+  const news = after.lawnews['421AC0000000059'] || [];
+  const ovNews = news.filter(n => E.isForeignNews(n.title));
+  assert.strictEqual(ovNews.length, 0, '他国の関連ニュースが残っています: ' + ovNews.map(n=>n.title).join(' / '));
+  assert.ok(news.some(n => /販売所/.test(n.title)), '国内の関連ニュースまで落としています');
 });
 
 console.log('■ [回帰] 関連ニュースにも日本以外の国の話を入れない（2026-12-01）');

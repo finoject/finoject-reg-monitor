@@ -21,6 +21,10 @@ function fixture(url){
   if (url.includes('jsda.or.jp')) return `<html><body><li><div>2026年1月15日</div><a href="/x.html">日本証券業協会のテスト公表物です</a></li></body></html>`;
   if (url.includes('jvcea.or.jp'))return RSS('JVCEAのテスト公表物です', 'https://jvcea.or.jp/x/', 'Thu, 15 Jan 2026 10:00:00 +0900');
   if (url.includes('jicpa.or.jp'))return `<html><body><li><div>2026年1月15日</div><a href="/news/x.html">日本公認会計士協会のテスト公表物です</a></li></body></html>`;
+  // ★海外も1件だけ返す。Watch が国内だけを巡回していることを「実際に取れる状態」で確かめるため。
+  // ここを返さないと、海外が巡回対象に戻されてもネットワークが塞がって0件になり、
+  // テストが素通りする（2026-12-01 mutation testing で判明）。
+  if (url.includes('hkma.gov.hk')) return `<html><body><div class="press-release-result"><div>x</div><div>15 Jan 2026</div><a href="/eng/x/">HKMAのテスト公表物です</a></div></body></html>`;
   return null;
 }
 

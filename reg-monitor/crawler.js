@@ -818,6 +818,9 @@ async function main(){
     if (siteIsNew && res.ok && res.items.length) console.log(`  ${s.name}: 初回のため ${res.items.length}件を蓄積のみ（通知しない）`);
     for (const it of res.items){
       if (isNoise(it.title)) continue;             // 無価値なノイズ（ページ更新通知等）は追加しない
+      // ★二重の歯止め。上の恒久クリーンアップは「蓄積済み」を掃除するだけで、
+      // この回に取ってきた分は通さない。巡回対象が誤って SITES に戻されても、ここで止まる。
+      if (isOverseasItem(it)) continue;            // 日本以外の国は Watch に入れない
       const prev = byUrl.get(it.url);
       if (!prev){                                  // 新規URL
         const rec={ ...it, detectedAt: nowIso }; delete rec.dateSrc;   // dateSrcは判定用。data.jsonには残さない
