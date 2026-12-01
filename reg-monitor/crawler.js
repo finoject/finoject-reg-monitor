@@ -23,6 +23,18 @@ async function get(url){
   }
 }
 
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+// 単一ソースが0件だったときに引き直す待ち時間。要素数＝再試行の回数（初回と合わせて3回引く）。
+// 間欠的な応答不良が相手なので、間隔をあけることに意味がある（即時リトライでは同じ結果になりやすい）。
+//
+// 所要時間の裏取り（2026-12-01 実測）：
+//   ・母艦から15機関を巡回して全体15.7秒。最も遅いCSRCで3.6秒。0件の機関は無し
+//   ・本番の Actions run は直近10回で 0.9〜1.8分。`crawl.yml` の timeout-minutes は 20
+//   → 単一ソースは12機関あり、全機関で引き直しが起きても増えるのは待ち時間20秒×12＝4分。
+//     18分以上の余裕があるので、回数や総量の予算は設けない（設けると、本当に引き直したい
+//     機関が後ろに並んでいたときに予算切れで救えなくなる）。
+const RETRY_WAITS_MS = [5000, 15000];
+
 // ---- 本文取得（法令連携の精度向上のため、リンク先ページ・PDFのテキストを読む）----
 // PDFを一時ファイルへ落として pdftotext で抽出（poppler-utils。失敗時は空文字）
 function pdfText(url){
@@ -435,17 +447,48 @@ async function crawlSite(s){
         items = items.filter(it => !seenUrl.has(it.url) && seenUrl.add(it.url));
       }
     } else {
-      let body;
-      try { body = await get(s.url); }
-      catch(err){
-        // host環境(VPN等)で取得できない場合のローカルフォールバック（クラウド実行では不要）
-        if (s.fallbackFile && fs.existsSync(path.join(__dirname, s.fallbackFile)))
-          body = fs.readFileSync(path.join(__dirname, s.fallbackFile), 'utf8');
-        else throw err;
+      // 単一ソース（rss / html）。
+      // ★0件は「新着なし」ではなく「取れていない」の典型。間隔をあけて引き直す（2026-12-01 追加）。
+      //   get() は fetch が失敗しても curl にフォールバックして本文を返す＝例外にならないため、
+      //   遮断ページ・空ページを掴むと parse が0件を返して「正常・新着なし」に化ける。
+      //   実測（2026-11-29〜12-01）：日本公認会計士協会が GitHub Actions のランナーからだけ0件になり、
+      //   同じ時間帯に母艦からは35件取れた。常時の遮断でも構造変更でもなく、
+      //   連続failureの途中で35件返る回が2回あった＝JICPA側の間欠的な応答不良。
+      //   よって機関を限定せず「0件なら引き直す」で扱う（0件は他機関でも異常なので限定する理由がない）。
+      for (let attempt = 1; attempt <= RETRY_WAITS_MS.length + 1; attempt++){
+        let body, fromFallback = false;
+        try { body = await get(s.url); }
+        catch(err){
+          // host環境(VPN等)で取得できない場合のローカルフォールバック（クラウド実行では不要）
+          if (s.fallbackFile && fs.existsSync(path.join(__dirname, s.fallbackFile))){
+            body = fs.readFileSync(path.join(__dirname, s.fallbackFile), 'utf8');
+            fromFallback = true;
+          } else throw err;
+        }
+        // fsa は上の else if で処理済みなので、ここに来るのは rss / html のみ
+        items = s.type==='rss' ? parseRSS(body, s.name, s.url, s)
+              : parseHTML(body, s.name, s.url, s);
+        // ★判定は生の件数ではなく「使える項目があるか」で行う。
+        //   parseRSS は日付が読めなくても title と link があれば配列に積むため、生の件数で見ると
+        //   「取れている」と誤判定し、直後の必須項目フィルタで結局0件になる（引き直す機会を逃す）。
+        const usable = items.filter(it => it.date && it.url && it.title).length;
+        if (usable){
+          // 1回目で取れたときは何も書かない（通常運用のログを汚さない）。
+          // ★件数はここに書かない。返り値は後段で slice(0,40) されるため、41件以上取れた回だと
+          //   「40件（2回目の取得で45件）」のように報告行の中で数字が食い違う。
+          //   件数は報告行が持っているので、ここは「何回目で取れたか」だけを残す。
+          if (attempt > 1) subNote = `（${attempt}回目の取得で取れた）`;
+          else if (fromFallback) subNote = '（ローカルの控えから取得）';
+          break;
+        }
+        // ローカルの控えは引き直しても中身が変わらない。待つだけ無駄なので打ち切る。
+        if (fromFallback){ subNote = '（ローカルの控えを読んだが0件）'; break; }
+        const wait = RETRY_WAITS_MS[attempt - 1];
+        // 打ち切り。0件のまま ok:true で返し、健全性チェック（crawl.yml ステップ11）に拾わせる
+        if (wait === undefined){ subNote = `（${attempt}回引いて0件）`; break; }
+        console.error(`  ${s.name}: 0件のため${wait/1000}秒待って再取得（${attempt}/${RETRY_WAITS_MS.length}回目）`);
+        await sleep(wait);
       }
-      // fsa は上の else if で処理済みなので、ここに来るのは rss / html のみ
-      items = s.type==='rss' ? parseRSS(body, s.name, s.url, s)
-            : parseHTML(body, s.name, s.url, s);
     }
     if (s.region) items = items.map(it => (it.region ? it : { ...it, region: s.region }));
     const before = items.length;
@@ -822,4 +865,6 @@ async function main(){
 // 本番を壊してもテストが通る（実際に RSS日付の3件がその状態だった）。
 if (require.main === module) main();
 
-module.exports = { ymdJst, ymdUtc, isoFromRSSDate, isNoise, isRegulatoryContext, titleClean, findDate, abs, parseRSS, parseHTML, parseFSA, discoverFsaMenus, fetchFedReg, SITES, crawlSite };
+// RETRY_WAITS_MS はテストが待ち時間を詰めるために公開する（配列の中身を差し替えて使う）。
+// 本番で書き換えないこと。
+module.exports = { ymdJst, ymdUtc, isoFromRSSDate, isNoise, isRegulatoryContext, titleClean, findDate, abs, parseRSS, parseHTML, parseFSA, discoverFsaMenus, fetchFedReg, SITES, crawlSite, RETRY_WAITS_MS };

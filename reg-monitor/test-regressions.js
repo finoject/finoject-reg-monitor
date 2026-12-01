@@ -574,5 +574,160 @@ t('未来日で弾かれたら別の書き方を試す', () => {
   assert.strictEqual(C.findDate('T+1 starts 2027-10-11, published 18 November 2026'), '2026-11-18');
 });
 
-console.log(`\n合計 ${pass + fail} 件 / 成功 ${pass} / 失敗 ${fail}`);
-process.exitCode = fail ? 1 : 0;
+// ============================================================================
+// ★[回帰] 単一ソースが0件のとき、間隔をあけて引き直す（2026-12-01 追加）
+//
+// 背景：日本公認会計士協会が GitHub Actions のランナーからだけ0件になり、crawl.yml の
+//       ステップ11が連続failureになった（2026-11-29〜12-01）。母艦からは同じ時間帯に35件
+//       取れ、連続failureの途中でランナーからも35件返る回が2回あった＝間欠的な応答不良。
+//       get() は fetch 失敗時に curl へ落ちて本文を返すため例外にならず、遮断ページを掴むと
+//       「正常・新着なし」に化ける。そこで「0件なら引き直す」をcrawlSiteに入れた。
+//
+// ソース文字列の検査ではなく、実際にHTTPサーバを立てて crawlSite を走らせて確かめる
+// （源文字列へのregexp検査は、分岐が無効化されていても通ってしまう）。
+// ============================================================================
+const http = require('http');
+
+function serverThatFailsFirst(nFail) {
+  // nFail 回目までは項目の無いページ、その次から項目のあるページを返す
+  let hits = 0;
+  const body = '<html><body><div><a href="/news/x1.html">これは十分な長さの見出しです</a>'
+             + '<span>2026年11月28日</span></div></body></html>';
+  const srv = http.createServer((req, res) => {
+    hits++;
+    res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
+    res.end(hits <= nFail ? '<html><body></body></html>' : body);
+  });
+  return { srv, hits: () => hits };
+}
+
+function serverRss(nFail, noDate) {
+  // nFail 回目までは項目の無いRSS、その次から項目のあるRSSを返す。
+  // noDate のときは pubDate を書かない＝日付が読めない項目だけが返る。
+  let hits = 0;
+  const item = '<item><title>これは十分な長さの見出しです</title>'
+             + '<link>https://example.test/news/1</link>'
+             + (noDate ? '' : '<pubDate>Fri, 28 Nov 2026 09:00:00 +0900</pubDate>')
+             + '</item>';
+  const rss = n => `<?xml version="1.0"?><rss><channel>${n}</channel></rss>`;
+  const srv = http.createServer((req, res) => {
+    hits++;
+    res.writeHead(200, { 'Content-Type': 'application/rss+xml; charset=utf-8' });
+    res.end(hits <= nFail ? rss('') : rss(item));
+  });
+  return { srv, hits: () => hits };
+}
+
+async function withServerRss(nFail, fn, noDate) {
+  return withAny(serverRss(nFail, !!noDate), fn);
+}
+
+async function withAny({ srv, hits }, fn) {
+  await new Promise(r => srv.listen(0, '127.0.0.1', r));
+  const port = srv.address().port;
+  try { return await fn(`http://127.0.0.1:${port}/`, hits); }
+  finally { await new Promise(r => srv.close(r)); }
+}
+
+async function withServer(nFail, fn) {
+  const { srv, hits } = serverThatFailsFirst(nFail);
+  await new Promise(r => srv.listen(0, '127.0.0.1', r));
+  const port = srv.address().port;
+  try { return await fn(`http://127.0.0.1:${port}/`, hits); }
+  finally { await new Promise(r => srv.close(r)); }
+}
+
+async function asyncTests() {
+  // テスト中は待ち時間を詰める（配列の中身を差し替える＝exportされた参照をそのまま使う）。
+  // 例外で途中終了しても必ず戻すため try/finally で囲う（戻し漏れると後続テストの計測が狂う）。
+  const saved = C.RETRY_WAITS_MS.slice();
+  const WAIT = 40;                       // 1回あたりの待ち。2回待つので合計80ms以上かかるはず
+  C.RETRY_WAITS_MS.splice(0, C.RETRY_WAITS_MS.length, WAIT, WAIT);
+
+  try {
+    console.log('\n■ [回帰] 0件のときだけ引き直す');
+
+    // ★間隔をあけていることまで測る。これが無いと crawler.js の `await sleep(wait)` を
+    //   丸ごと消しても全部OKになり、「間欠障害だから間隔をあける」という要件を守れない。
+    await withServer(2, async (url, hits) => {
+      const t0 = Date.now();
+      const r = await C.crawlSite({ key: 't', name: 'テスト機関', type: 'html', url });
+      const elapsed = Date.now() - t0;
+      try {
+        assert.ok(r.items.length > 0, '3回目で取れた項目が返っていません');
+        assert.strictEqual(hits(), 3, `引いた回数が3回ではありません（${hits()}回）`);
+        assert.ok(/3回目の取得で/.test(r.note), `何回目で取れたかが note に出ていません（note="${r.note}"）`);
+        // setTimeout は丸めで指定より数ms早く発火することがあるので、2回分ちょうどでは境界が揺れる。
+        // sleep を消すと経過は数msになるため、1.5回分でも mutation は確実に落とせる。
+        assert.ok(elapsed >= WAIT * 1.5, `引き直しの間隔が空いていません（${elapsed}ms < ${WAIT*1.5}ms）`);
+        pass++; console.log('  OK   2回0件→3回目で取れたら、間隔をあけて引き直し note に回数を残す');
+      } catch (e) { fail++; console.log(`  FAIL 2回0件→3回目で取れる\n         ${e.message}`); }
+    });
+
+    // ★2回目で取れる場合。`if (attempt > 1)` を `if (attempt === 3)` に弱めると落ちる
+    await withServer(1, async (url, hits) => {
+      const r = await C.crawlSite({ key: 't', name: 'テスト機関', type: 'html', url });
+      try {
+        assert.strictEqual(hits(), 2, `引いた回数が2回ではありません（${hits()}回）`);
+        assert.ok(/2回目の取得で/.test(r.note), `2回目で取れたことが note に出ていません（note="${r.note}"）`);
+        pass++; console.log('  OK   2回目で取れたら、そこで止めて note に「2回目」と残す');
+      } catch (e) { fail++; console.log(`  FAIL 2回目で取れたら止める\n         ${e.message}`); }
+    });
+
+    await withServer(0, async (url, hits) => {
+      const r = await C.crawlSite({ key: 't', name: 'テスト機関', type: 'html', url });
+      try {
+        assert.ok(r.items.length > 0, '1回目で取れるはずの項目がありません');
+        assert.strictEqual(hits(), 1, `0件でないのに引き直しています（${hits()}回）`);
+        assert.strictEqual(r.note, '', `通常時に note が付いています（note="${r.note}"）`);
+        pass++; console.log('  OK   1回目で取れたら引き直さない・noteを汚さない');
+      } catch (e) { fail++; console.log(`  FAIL 1回目で取れたら引き直さない\n         ${e.message}`); }
+    });
+
+    await withServer(99, async (url, hits) => {
+      const r = await C.crawlSite({ key: 't', name: 'テスト機関', type: 'html', url });
+      try {
+        assert.strictEqual(r.ok, true, '0件は失敗ではなく ok:true で返す（従来どおり）');
+        assert.strictEqual(r.items.length, 0, '0件のはずです');
+        assert.strictEqual(hits(), 3, `打ち切り回数が3回ではありません（${hits()}回）`);
+        assert.ok(/3回引いて0件/.test(r.note), `打ち切りが note に出ていません（note="${r.note}"）`);
+        pass++; console.log('  OK   3回引いて0件なら打ち切り、0件のまま返して健全性チェックに拾わせる');
+      } catch (e) { fail++; console.log(`  FAIL 3回引いて0件なら打ち切り\n         ${e.message}`); }
+    });
+
+    // ★rss 型でも同じ経路が効くこと（html だけで確かめると、片方だけ壊れても気づけない）
+    await withServerRss(2, async (url, hits) => {
+      const r = await C.crawlSite({ key: 't', name: 'テストRSS', type: 'rss', url });
+      try {
+        assert.ok(r.items.length > 0, 'rssで3回目に取れた項目が返っていません');
+        assert.strictEqual(hits(), 3, `rssで引いた回数が3回ではありません（${hits()}回）`);
+        pass++; console.log('  OK   rss型でも0件なら引き直す');
+      } catch (e) { fail++; console.log(`  FAIL rss型でも0件なら引き直す\n         ${e.message}`); }
+    });
+
+    // ★日付が読めない項目しか無いときも「取れていない」として引き直すこと。
+    //   parseRSS は date が null でも title と link があれば配列に積むので、生の件数で
+    //   判定していると「取れた」と誤判定し、直後の必須項目フィルタで0件になる。
+    await withServerRss(0, async (url, hits) => {
+      const r = await C.crawlSite({ key: 't', name: 'テストRSS', type: 'rss', url });
+      try {
+        assert.strictEqual(r.ok, true, '0件は失敗ではなく ok:true で返す');
+        assert.strictEqual(r.items.length, 0, '日付の無い項目は最終的に落ちるはずです');
+        assert.strictEqual(hits(), 3, `日付が読めないのに引き直していません（${hits()}回）`);
+        assert.strictEqual(r.dropped, 1, `日付が無くて落ちた件数が記録されていません（dropped=${r.dropped}）`);
+        assert.ok(/3回引いて0件/.test(r.note), `打ち切りが note に出ていません（note="${r.note}"）`);
+        pass++; console.log('  OK   日付が読めない項目しか無いときも引き直す（生の件数で判定しない）');
+      } catch (e) { fail++; console.log(`  FAIL 日付が読めないときも引き直す\n         ${e.message}`); }
+    }, true);
+  } finally {
+    C.RETRY_WAITS_MS.splice(0, C.RETRY_WAITS_MS.length, ...saved);
+  }
+}
+
+asyncTests().catch(e => {
+  // ハーネス自体が落ちたら、黙って成功扱いにしない
+  fail++; console.log(`  FAIL 非同期テストのハーネスが落ちました\n         ${e && e.stack || e}`);
+}).then(() => {
+  console.log(`\n合計 ${pass + fail} 件 / 成功 ${pass} / 失敗 ${fail}`);
+  process.exitCode = fail ? 1 : 0;
+});
