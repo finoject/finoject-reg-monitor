@@ -419,11 +419,159 @@ t('[互換] 年度メニューが見つからない場合は従来どおり inde
   assert.ok(/if \(!menus\.length\)\{[\s\S]{0,400}parseFSA\(hub, s\.url\)/.test(src),
     'メニュー未検出時の index フォールバックが消えています');
 });
-t('[互換] parseFSA 自体は従来どおりURLの8桁日付から日付を取る', () => {
+t('[互換] 行に公表日が無ければ従来どおりURLの8桁日付から日付を取る', () => {
   const it = C.parseFSA('<a href="/news/r8/sonota/20261001/20261001.html">特定社会基盤事業者の指定について</a>', FSA_BASE);
   assert.strictEqual(it.length, 1);
   assert.strictEqual(it[0].date, '2026-10-01');
   assert.strictEqual(it[0].agency, '金融庁');
+});
+// 2026-12-01: 12月1日の画面に「2026年12月4日」の審議会項目が最新として並んだ（三根さん指摘）。
+// 審議会等のURLは開催日で付番されるため、URLの8桁を公表日として使うと未来日になる。
+t('★審議会は一覧の行の公表日を使う（URLの8桁＝開催日を公表日にしない）', () => {
+  const html = '<li class="news-item"><p class="news-date">令和８年11月27日</p>'
+    + '<p class="news-title"><a href="/news/r8/singi/20261204.html">金融審議会ワーキング・グループ（第４回）の開催の公表</a></p></li>';
+  const it = C.parseFSA(html, FSA_BASE);
+  assert.strictEqual(it.length, 1);
+  assert.strictEqual(it[0].date, '2026-11-27', 'URLの8桁(12/04=開催日)を公表日にしています');
+  assert.strictEqual(it[0].dateSrc, 'row');
+});
+t('★行の公表日が取れず、URLの8桁が未来のときは巡回日に丸める', () => {
+  const y = new Date().getFullYear() + 1;
+  const it = C.parseFSA(`<a href="/news/r8/singi/${y}1204.html">将来の会合の開催の公表</a>`, FSA_BASE);
+  assert.strictEqual(it.length, 1);
+  assert.strictEqual(it[0].date, C.ymdJst(new Date()), '未来日がそのまま公表日になっています');
+  // 丸めた日付は巡回のたびに進む。'url-clamped' で区別し、再浮上（更新扱い）の対象から外す
+  assert.strictEqual(it[0].dateSrc, 'url-clamped');
+});
+t('★行の公表日が無い未来日の項目を、取りこぼさない（丸めて残す）', () => {
+  const y = new Date().getFullYear() + 1;
+  const it = C.parseFSA(`<a href="/news/r8/singi/${y}1204.html">将来の会合の開催の公表</a>`, FSA_BASE);
+  assert.strictEqual(it.length, 1, '未来日の項目が落ちています（開催予告が丸ごと消えます）');
+});
+t('★URLの8桁が非実在日なら採らない（20260231）', () => {
+  assert.strictEqual(C.parseFSA('<a href="/news/r8/x/20260231.html">存在しない日付のページ</a>', FSA_BASE).length, 0);
+});
+t('★巡回日に丸めた項目は「更新」として再浮上させない（コメントを除いた実コードで確認）', () => {
+  const src = fs.readFileSync(path.join(__dirname, 'crawler.js'), 'utf8')
+    .split('\n').filter(l => !/^\s*\/\//.test(l)).join('\n');
+  assert.ok(/it\.dateSrc !== 'url-clamped' && \(!prev\.date \|\| it\.date > prev\.date\)/.test(src),
+    '丸めた日付が毎日前に進み、同じ項目が毎日「更新」として再浮上します');
+});
+t('★蓄積済みの誤った未来日を、行の公表日で下方修正する（コメントを除いた実コードで確認）', () => {
+  const src = fs.readFileSync(path.join(__dirname, 'crawler.js'), 'utf8')
+    .split('\n').filter(l => !/^\s*\/\//.test(l)).join('\n');
+  assert.ok(/it\.dateSrc === 'row'[\s\S]{0,200}it\.date < prev\.date[\s\S]{0,200}prev\.date = it\.date/.test(src),
+    '下方修正の分岐がありません（once誤った日付が入ると直らなくなります）');
+  assert.ok(/delete rec\.dateSrc/.test(src), 'dateSrc が data.json に混入します');
+});
+
+// ===== 海外の巡回（2026-11-27 追加） =====
+console.log('■ [回帰] 海外の日付の読み方');
+t('英語の月名を読む（略形・完全形・ピリオド付き）', () => {
+  assert.strictEqual(C.findDate('26 Nov 2026'), '2026-11-26');
+  assert.strictEqual(C.findDate('26 November 2026'), '2026-11-26');
+  assert.strictEqual(C.findDate('Nov 26, 2026'), '2026-11-26');
+  assert.strictEqual(C.findDate('November 26, 2026'), '2026-11-26');
+  assert.strictEqual(C.findDate('Nov. 3, 2026'), '2026-11-03');
+  assert.strictEqual(C.findDate('Sept 5 2026'), '2026-09-05');
+});
+t('★月名で始まる英単語を日付と読まない（Decision が dec に当たっていた）', () => {
+  for (const x of ['Decision 5 2026', 'Declaration 12 2026', 'Market 10 2026',
+                   '10 market 2026', '12 separate 2026', 'A12 jan 2026'])
+    assert.strictEqual(C.findDate(x), null, `${x} を日付と誤読しています`);
+});
+t('★日/月/年は、指定した機関だけ読む（米国式との取り違えを防ぐ）', () => {
+  assert.strictEqual(C.findDate('18/11/2026'), null);
+  assert.strictEqual(C.findDate('18/11/2026', { dmy: true }), '2026-11-18');
+});
+t('★西暦の末尾に境界がある（IDの先頭を日付と読まない）', () => {
+  assert.strictEqual(C.findDate('2026-11-250'), null);
+  assert.strictEqual(C.findDate('2026-11-25'), '2026-11-25');
+});
+t('元号0年と文字列以外を弾く', () => {
+  assert.strictEqual(C.findDate('令和0年1月1日'), null);
+  assert.strictEqual(C.findDate('平成0年1月1日'), null);
+  assert.strictEqual(C.findDate(20261126), null);
+});
+t('★海外のRSSはJSTに直さない（現地の日付より1日進む）', () => {
+  const s = 'Thu, 26 Nov 2026 16:00:03 +0000';
+  assert.strictEqual(C.isoFromRSSDate(s), '2026-11-27', '国内はJSTのまま');
+  assert.strictEqual(C.isoFromRSSDate(s, true), '2026-11-26', '海外はUTCで読む');
+});
+
+console.log('■ [回帰] 一覧の入れ物・表題・日付の開始階層');
+t('★日付はhrefから読まない（画面に出る文字だけを見る）', () => {
+  const h = '<ul><li>25 Nov 2026</li><li><a href="/press-releases/2026/11/20261125-3/">Launch of CMU Digital Asset Platform</a></li></ul>';
+  const it = C.parseHTML(h, 'X', 'https://example.com/', { dateStart: 2 });
+  assert.strictEqual(it.length, 1);
+  assert.strictEqual(it[0].date, '2026-11-25', 'URLの中の数字を日付と読んでいます');
+});
+t('★listSelector が見つからないときは0件を返す（全体へ落ちない）', () => {
+  const h = '<nav><a href="/a">ナビゲーションの項目です</a></nav><div>2026-11-25</div>';
+  assert.strictEqual(C.parseHTML(h, 'X', 'https://example.com/', { listSelector: '.no-such' }).length, 0,
+    '入れ物が無いのに全体を解析しています（ナビを拾い、0件警告が出なくなります）');
+});
+t('titleSelector でリンクの中の表題だけを取る', () => {
+  const h = '<ul class="board-list"><li><span>Nov 24, 2026</span><a href="/x"><dl><dt>表題はこちらです</dt><dd>' + '本文'.repeat(50) + '</dd></dl></a></li></ul>';
+  const it = C.parseHTML(h, 'X', 'https://example.com/', { listSelector: 'ul.board-list', titleSelector: 'dt' });
+  assert.strictEqual(it.length, 1);
+  assert.strictEqual(it[0].title, '表題はこちらです');
+});
+t('海外の機関が巡回先に入っている', () => {
+  const names = C.SITES.map(x => x.name);
+  for (const n of ['韓国 金融委員会（FSC）', '香港金融管理局（HKMA）', '欧州銀行監督機構（EBA）',
+                   '欧州証券市場監督機構（ESMA）', '台湾 金融監督管理委員会', '中国人民銀行',
+                   '中国証券監督管理委員会（CSRC）'])
+    assert.ok(names.includes(n), `${n} が巡回先にありません`);
+  for (const s of C.SITES.filter(x => /韓国|香港|欧州|台湾|中国|米国/.test(x.name)))
+    assert.strictEqual(s.region, 'overseas', `${s.name} に region:'overseas' がありません`);
+});
+t('★新しい機関の初回は通知しない（コメントを除いた実コードで確認）', () => {
+  const src = fs.readFileSync(path.join(__dirname, 'crawler.js'), 'utf8')
+    .split('\n').filter(l => !/^\s*\/\//.test(l)).join('\n');
+  assert.ok(/const siteIsNew = !\(prevBySite\[s\.name\] > 0\);/.test(src), 'baseline の判定が消えています');
+  assert.ok(/if \(!siteIsNew\) addedItems\.push\(rec\);/.test(src), '初回の通知抑止が消えています');
+});
+
+
+// ★一覧の入れ物より上の日付を拾わない（見出しの日付を全件に付ける事故）
+t('一覧の外の日付を拾わない', () => {
+  const h = '<header>2026-11-26</header><ul class="news"><li><a href="/a/">これは十分に長い表題です</a></li></ul>';
+  assert.strictEqual(C.parseHTML(h, 't', 'https://x.test/', {listSelector:'.news'}).length, 0);
+});
+
+// ★要素の文字を区切り無しでつなぐと日付を落とす
+t('要素の間に区切りが無くても日付を読む', () => {
+  const h = '<ul class="news"><li><span>2026-11-25</span><a href="/b/">2027年規制見直しに関する十分長い表題</a></li></ul>';
+  const r = C.parseHTML(h, 't', 'https://x.test/', {listSelector:'.news'});
+  assert.strictEqual(r.length, 1); assert.strictEqual(r[0].date, '2026-11-25');
+});
+
+// ★script の中の文字列を日付と読まない
+t('scriptの中の日付を読まない', () => {
+  const h = '<ul class="news"><li><script>var d="2026-11-25";</scr' + 'ipt><a href="/c/">十分に長い表題がここにあります</a></li></ul>';
+  assert.strictEqual(C.parseHTML(h, 't', 'https://x.test/', {listSelector:'.news'}).length, 0);
+});
+
+// ★西暦の先頭にも数字の境界がある
+t('西暦の先頭に数字が付いていたら読まない', () => {
+  assert.strictEqual(C.findDate('12026-11-25'), null);
+  assert.strictEqual(C.findDate('2026-11-25'), '2026-11-25');
+});
+
+// ★公表日が未来になることはない。本文の施行日・開始日を公表日と取り違えない
+t('未来の日付は公表日として採らない', () => {
+  assert.strictEqual(C.findDate('One year to go for T+1 settlement 11 October 2027'), null);
+  // 時差で翌日付になる機関があるので、2日だけは通す
+  const soon = new Date(Date.now() + 86400000);
+  const ymd = soon.getUTCFullYear() + '-' + String(soon.getUTCMonth()+1).padStart(2,'0') + '-' + String(soon.getUTCDate()).padStart(2,'0');
+  assert.strictEqual(C.findDate(ymd), ymd);
+});
+
+// ★ある書き方で弾かれたら、次の書き方を試す（最初の一致で打ち切らない）
+t('未来日で弾かれたら別の書き方を試す', () => {
+  // 西暦の書き方（先に試す）が未来日で弾かれ、英語の月名（後から試す）が採られること
+  assert.strictEqual(C.findDate('T+1 starts 2027-10-11, published 18 November 2026'), '2026-11-18');
 });
 
 console.log(`\n合計 ${pass + fail} 件 / 成功 ${pass} / 失敗 ${fail}`);

@@ -62,25 +62,51 @@ function ymdIfReal(y, mo, d){
   if (!(y>=1950 && y<=2100) || !(mo>=1 && mo<=12) || !(d>=1 && d<=31)) return null;   // 平成元年(1989)等があるので2000年始まりにしない
   const dt = new Date(Date.UTC(y, mo-1, d));
   if (dt.getUTCFullYear()!==y || dt.getUTCMonth()!==mo-1 || dt.getUTCDate()!==d) return null;
+  // ★公表日が未来になることはない。本文に書かれた施行日・開始日を公表日と取り違える
+  //   （ESMAの「One year to go for T+1 settlement」が本文の 11 October 2027 を拾った）。
+  //   時差で翌日付になる機関があるので2日だけ猶予する。
+  if (dt.getTime() > Date.now() + 2*86400000) return null;
   return `${y}-${pad(mo)}-${pad(d)}`;
 }
-function findDate(text){
+// 英語の月名。海外当局は「26 Nov 2026」「Nov 26, 2026」の形で書く。
+const EN_MONTH = {jan:1,feb:2,mar:3,apr:4,may:5,jun:6,jul:7,aug:8,sep:9,oct:10,nov:11,dec:12};
+// opts.dmy を立てた機関だけ「18/11/2026」（日/月/年）として読む。
+// 既定で有効にすると、米国式の「11/18/2026」（月/日/年）を取り違える。機関ごとに指定する。
+function findDate(text, opts){
   if(!text) return null; let m;
+  text = String(text);
+  // 全角数字を半角に落としてから判定する。警察庁（JAFIC）は「令和８年11月５日」のように
+  // 年と日だけ全角で書く。\d は全角に当たらないため、正規化しないと丸ごと落ちる。
+  text = text.replace(/[０-９]/g, c => String.fromCharCode(c.charCodeAt(0) - 0xFEE0));
   // 「令和元年」= 2019年。数字表記だけを見ていたため元年の公表物を丸ごと落としていた。
-  if ((m = text.match(/令和\s*(元|\d+)\s*年\s*(\d{1,2})\s*月\s*(\d{1,2})\s*日/))) return ymdIfReal(2018+(m[1]==='元'?1:+m[1]), +m[2], +m[3]);
+  if ((m = text.match(/令和\s*(元|[1-9]\d*)\s*年\s*(\d{1,2})\s*月\s*(\d{1,2})\s*日/))) { const v = ymdIfReal(2018+(m[1]==='元'?1:+m[1]), +m[2], +m[3]); if (v) return v; }
   // 「平成」も同様に扱う（過去資料のページに残る）。平成N年 = 1988+N、平成元年 = 1989。
-  if ((m = text.match(/平成\s*(元|\d+)\s*年\s*(\d{1,2})\s*月\s*(\d{1,2})\s*日/))) return ymdIfReal(1988+(m[1]==='元'?1:+m[1]), +m[2], +m[3]);
-  if ((m = text.match(/(20\d{2})\s*[年.\-\/]\s*(\d{1,2})\s*[月.\-\/]\s*(\d{1,2})/))) return ymdIfReal(+m[1], +m[2], +m[3]);
+  if ((m = text.match(/平成\s*(元|[1-9]\d*)\s*年\s*(\d{1,2})\s*月\s*(\d{1,2})\s*日/))) { const v = ymdIfReal(1988+(m[1]==='元'?1:+m[1]), +m[2], +m[3]); if (v) return v; }
+  if ((m = text.match(/(?:^|[^\d])(20\d{2})\s*[年.\-\/]\s*(\d{1,2})\s*[月.\-\/]\s*(\d{1,2})(?!\d)/))) { const v = ymdIfReal(+m[1], +m[2], +m[3]); if (v) return v; }
+  // 「26 Nov 2026」「26 November 2026」
+  if ((m = text.match(/(?:^|[^\dA-Za-z])(\d{1,2})\s+(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\.?,?\s+(20\d{2})(?!\d)/i)))
+    { const v = ymdIfReal(+m[3], EN_MONTH[m[2].slice(0,3).toLowerCase()], +m[1]); if (v) return v; }
+  // 「Nov 26, 2026」「November 26, 2026」
+  if ((m = text.match(/(?:^|[^A-Za-z])(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\.?\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(20\d{2})(?!\d)/i)))
+    { const v = ymdIfReal(+m[3], EN_MONTH[m[1].slice(0,3).toLowerCase()], +m[2]); if (v) return v; }
+  // 「18/11/2026」。opts.dmy を立てた機関だけ
+  if (opts && opts.dmy && (m = text.match(/(?:^|[^\d])(\d{1,2})\/(\d{1,2})\/(20\d{2})(?!\d)/)))
+    { const v = ymdIfReal(+m[3], +m[2], +m[1]); if (v) return v; }
   return null;
 }
 // RSSの日付は必ずJSTの暦日に落とす。getFullYear/getMonth/getDate は実行環境のローカル時刻を返すため、
 // GitHub Actions（UTC）で走らせると JST 00:00〜08:59 の公表が前日付になる（実測で確認済み）。
 const JST_OFFSET_MS = 9 * 60 * 60 * 1000;
 const ymdJst = d => new Date(d.getTime() + JST_OFFSET_MS).toISOString().slice(0, 10);
-function isoFromRSSDate(s){ if(!s) return null; const d=new Date(s); return !isNaN(d)?ymdJst(d):findDate(s); }
+const ymdUtc = d => d.toISOString().slice(0, 10);
+// 海外のRSSをJSTの暦日に落とすと、現地の日付より1日進む（EBAのpubDateは16:00 UTC）。
+// 国内はJST、海外はUTCのまま。機関ごとに utc:true を指定する。
+function isoFromRSSDate(s, utc){ if(!s) return null; const d=new Date(s); return !isNaN(d)?(utc?ymdUtc(d):ymdJst(d)):findDate(s); }
 function clean(s){
   return (s||'').replace(/<!\[CDATA\[|\]\]>/g,'').replace(/<[^>]+>/g,'')
-    .replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#8217;/g,"'")
+    .replace(/&nbsp;/g,' ').replace(/&#(\d+);/g,(_,n)=>String.fromCharCode(+n))
+    .replace(/&(apos|rsquo|lsquo);/g,"'").replace(/&(ldquo|rdquo);/g,'"').replace(/&(ndash|mdash);/g,'-')
+    .replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"')
     .replace(/\s+/g,' ').trim();
 }
 // http(s) 以外は捨てる。このURLは最終的にブラウザで <a href="..."> に出るため、
@@ -126,6 +152,8 @@ const NOISE_STRONG = [
   /^\[マーケット情報\]/,          // JPXサイト更新情報カテゴリ（データページの定期更新通知）
   /適時開示/,                     // 上場会社の開示。法令名を含んでも規制の公表ではない
   /自己株式|株主優待|決算短信|業績予想/,   // 同上（「会社法に基づく自己株式の取得状況を更新しました」等）
+  /^警察庁トップページ$/,        // パンくずのリンク。近傍に新着欄の日付があるため項目として拾われる
+  /^【.+】（https?:\/\//,         // 本文中の参照リンク（「【フィッシング対策】（https://…）」）。公表物ではない
 ];
 const REGULATORY_DOC = /府令|政令|省令|告示|ガイドライン|監督指針|事務ガイドライン|パブリックコメント|意見募集|報告徴求|行政処分|業務改善命令|自主規制規則/;
 function isRegulatoryContext(t){
@@ -140,7 +168,7 @@ function isNoise(title){
 }
 
 // ---- パーサ ----
-function parseRSS(xml, agency, base){
+function parseRSS(xml, agency, base, opts){
   const items=[];
   const blocks = xml.split(/<item[\s>]/i).slice(1).concat(xml.split(/<entry[\s>]/i).slice(1));
   for(const b of blocks){
@@ -149,7 +177,7 @@ function parseRSS(xml, agency, base){
     if(!link){ const lm=b.match(/<link[^>]*href="([^"]+)"/i); if(lm) link=lm[1]; }
     const dateRaw = (b.match(/<pubDate>([\s\S]*?)<\/pubDate>/i)||b.match(/<dc:date>([\s\S]*?)<\/dc:date>/i)||b.match(/<updated>([\s\S]*?)<\/updated>/i)||[])[1];
     // RSSのlinkが相対パス（JPX等）でも正しく解決するためフィードURLをbaseに使う
-    if(title && link) items.push({ agency, title, url: abs(link.trim(), base||('https://'+agency)), date: isoFromRSSDate(dateRaw) });
+    if(title && link) items.push({ agency, title, url: abs(link.trim(), base||('https://'+agency)), date: isoFromRSSDate(dateRaw, opts && opts.utc) });
   }
   return items;
 }
@@ -196,18 +224,67 @@ function parseFSA(html, base){
     const m=href.match(/(20\d{2})(\d{2})(\d{2})/); if(!m) return;
     const mm=+m[2], dd=+m[3]; if(mm<1||mm>12||dd<1||dd>31) return;
     const url=abs(href,base); if(!url||seen.has(url)) return; seen.add(url);
-    items.push({ agency:'金融庁', title, url, date:`${m[1]}-${m[2]}-${m[3]}` });
+    // 公表日は一覧の行が持つ <p class="news-date">令和８年11月27日</p> を最優先する。
+    // URLの8桁は審議会等では「開催日」で付番されるため、公表日より先の日付になる。
+    // 例: /news/r8/singi/20261204.html は 11月27日公表・12月4日開催 →
+    //     12月1日の画面に「2026年12月4日」の項目が最新として並んだ（2026-12-01 三根さん指摘）。
+    const rowDate = findDate(clean($(el).closest('li.news-item').find('p.news-date').first().text()));
+    // 20260231 のような非実在日は弾く。ただし ymdIfReal は未来日も弾くので、ここでは暦の妥当性だけを見る
+    // （未来日は下で巡回日に丸める。ここで落とすと行日付の無い開催予告が項目ごと消える＝取りこぼしになる）。
+    const uy=+m[1], ud=new Date(Date.UTC(uy, mm-1, dd));
+    const urlDate = (ud.getUTCFullYear()===uy && ud.getUTCMonth()===mm-1 && ud.getUTCDate()===dd)
+      ? `${m[1]}-${m[2]}-${m[3]}` : null;
+    if (!rowDate && !urlDate) return;
+    const today = ymdJst(new Date());           // 1項目の中で2回評価しない（JST 0時をまたぐと判定と返り値がずれる）
+    // 行に日付が無い版面では従来どおりURLの8桁を使う。ただし公表日が未来になることはないので巡回日に丸める。
+    // 丸めた日付は巡回のたびに進むので 'url-clamped' と区別し、再浮上（＝更新扱い）の対象から外す。
+    const clamped = !rowDate && urlDate > today;
+    const date = rowDate || (clamped ? today : urlDate);
+    items.push({ agency:'金融庁', title, url, date, dateSrc: rowDate ? 'row' : (clamped ? 'url-clamped' : 'url') });
   });
   return items;
 }
 // 汎用: 日付が近傍にある本文リンク
-function parseHTML(html, agency, base){
+function parseHTML(html, agency, base, opts){
   const $=cheerio.load(html); const items=[]; const seen=new Set();
-  $('a[href]').each((i,el)=>{
-    const $a=$(el); const title=clean($a.text()); let href=$a.attr('href');
+  // コメントアウトされた雛形に日付が残っているページがある（警察庁JAFICの「緊急のお知らせ」＝2012年12月25日）
+  $('*').contents().filter((i,el)=>el.type==='comment').remove();
+  // script・style の中は画面に出ない。中の文字列を日付と読まないよう先に捨てる。
+  // ただし実際に効いているのは下の textOf（cheerio では script の type が 'tag' でない）。
+  // この行を消してもテストは通るので、消さないこと
+  $('script, style, noscript').remove();
+  // ★指定したのに見つからないとき（サイト改装）は、全体へ落ちずに0件を返す
+  if (opts && opts.listSelector && !$(opts.listSelector).length) return items;
+  const scopeEls = (opts && opts.listSelector) ? $(opts.listSelector).toArray() : null;
+  const scope = scopeEls ? $(opts.listSelector) : $.root();
+
+  // ★子要素の文字を区切り無しでつなぐと「2026-11-25」＋「2027年…」が
+  //   「2026-11-252027年…」になり、数字の境界に引っかかって日付を落とす。空白を挟む
+  function textOf(node){
+    let out='';
+    node.contents().each((i, el)=>{
+      if (el.type === 'text') out += el.data;
+      else if (el.type === 'tag') out += ' ' + textOf($(el)) + ' ';
+    });
+    return out;
+  }
+
+  scope.find('a[href]').each((i,el)=>{
+    const $a=$(el);
+    const $t = (opts && opts.titleSelector) ? $a.find(opts.titleSelector).first() : null;
+    const title=clean($t && $t.length ? $t.text() : $a.text()); let href=$a.attr('href');
     if(!href || href.startsWith('#') || /^(javascript|mailto|tel):/i.test(href) || title.length<8) return;
     let date=null, node=$a;
-    for(let k=0;k<4 && !date;k++){ date=findDate($.html(node)); if(!date){ node=node.parent(); if(!node.length) break; } }
+    // ★日付は「画面に出る文字」からだけ取る。$.html() を渡すと href の中の数字を日付と読む
+    const ds = (opts && opts.dateStart) || 0;
+    for (let k=0;k<ds && node.length;k++) node = node.parent();
+    for(let k=ds;k<ds+4 && !date;k++){
+      date=findDate(textOf(node), opts);
+      if(date) break;
+      // ★一覧の入れ物より上は見ない。見出しや他の記事の日付を、その一覧の全件に付けてしまう
+      if(scopeEls && scopeEls.indexOf(node[0]) >= 0) break;
+      node=node.parent(); if(!node.length) break;
+    }
     if(!date) return;
     const url=abs(href,base); if(!url||seen.has(url)) return; seen.add(url);
     items.push({ agency, title:titleClean(title), url, date });
@@ -248,7 +325,7 @@ async function fetchFedReg(s){
   }
   // crawlSite は fedreg を40件で切る。実測は30日で12件だが、機関を増やすと境界に近づく。
   // 取りこぼしが起きる規模になったら健全性警告で気づけるようにしておく。
-  if (data.total_pages > 1 || data.results.length > 40)
+  if (data.total_pages > 1 || data.results.length >= 40)
     warn(`米国連邦官報: ${data.count}件が該当し、40件の上限に触れています（取りこぼしの可能性）`);
   return data.results.map(r => {
     // 親(Treasury Department 等)ではなく実際の発出機関を issuer にする。共同規則は複数併記。
@@ -284,8 +361,34 @@ const SITES = [
   { key:'jsda',  name:'日本証券業協会',    type:'html', url:'https://www.jsda.or.jp/shinchaku/index.html', fallbackFile:'jsda.html' },
   { key:'jvcea', name:'JVCEA',             type:'rss',  url:'https://jvcea.or.jp/feed/' },
   { key:'jicpa', name:'日本公認会計士協会', type:'html', url:'https://jicpa.or.jp/news/information/' },
+  // 警察庁 犯罪収益対策室（JAFIC）。犯収法・同施行規則の改正、犯罪収益移転危険度調査書（毎年11月）、FATF声明。
+  // 作成主体が国家公安委員会でも掲載はここ。RSSは無いので新着情報のHTMLを解析する。
+  { key:'npa',   name:'警察庁（JAFIC）',    type:'html', url:'https://www.npa.go.jp/sosikihanzai/jafic/index.htm' },
+  // ---- 海外。2026-11-27に、米国以外へ広げた（三根さん指示）。
+  // 各ページの日付の書き方は実測済み。findDate が英語の月名と dmy に対応している。
+  // 載せる・載せないの判断はしない。候補として集め、三根さんが選ぶ。
+  { key:'kr-fsc',  name:'韓国 金融委員会（FSC）', type:'html', region:'overseas',
+    url:'https://www.fsc.go.kr/eng/pr010101', listSelector:'ul.board-list', titleSelector:'dt' },   // 「Nov 26, 2026」
+  { key:'hk-hkma', name:'香港金融管理局（HKMA）', type:'html', region:'overseas',
+    url:'https://www.hkma.gov.hk/eng/news-and-media/press-releases/', listSelector:'.press-release-result', dateStart:2 },  // 「26 Nov 2026」
+  { key:'eu-eba',  name:'欧州銀行監督機構（EBA）', type:'rss', region:'overseas', utc:true,
+    url:'https://www.eba.europa.eu/rss.xml' },                     // pubDate は16:00 UTC。JSTに直すと1日ずれる
+  { key:'eu-esma', name:'欧州証券市場監督機構（ESMA）', type:'html', region:'overseas', dmy:true,
+    url:'https://www.esma.europa.eu/press-news/esma-news', listSelector:'article.node--type-news' },  // 「18/11/2026」＝日/月/年
+  { key:'tw-fsc',  name:'台湾 金融監督管理委員会', type:'html', region:'overseas',
+    url:'https://www.fsc.gov.tw/en/home.jsp?id=54&parentpath=0,2', listSelector:'div.newslist' },
+  { key:'cn-pboc', name:'中国人民銀行', type:'html', region:'overseas',
+    url:'http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/index.html' },
+  { key:'cn-csrc', name:'中国証券監督管理委員会（CSRC）', type:'html', region:'overseas',
+    url:'http://www.csrc.gov.cn/csrc_en/' },
+  // ★このクローラで取れないため、毎週手で当たる2つ。
+  //   手順は finoject-weekly/WEEKLY_ROUTINE.md の第1段階。
+  //   Geminiにも search:true で取りこぼしを探させる（2026-11-29 三根さん指示）。
+  //   シンガポール金融管理局（MAS）… 新着がJavaScriptで描かれる。https://www.mas.gov.sg/news
+  //   香港証券先物委員会（SFC）… ナビと本文を見分けられる入れ物が無く、ナビのリンクを拾ってしまう。
+  //                              https://www.sfc.hk/en/News-and-announcements/Policy-statements-and-announcements
   // 海外。規範の制定・改正(Rule / Proposed Rule)だけを、一次情報である官報から直接取る。AIの要約は経由しない。
-  { key:'fedreg', name:'米国連邦官報', type:'fedreg', url:'https://www.federalregister.gov/api/v1/documents.json',
+  { key:'fedreg', name:'米国連邦官報', type:'fedreg', region:'overseas', url:'https://www.federalregister.gov/api/v1/documents.json',
     agencies:['financial-crimes-enforcement-network','securities-and-exchange-commission','commodity-futures-trading-commission',
               'comptroller-of-the-currency','federal-deposit-insurance-corporation','federal-reserve-system'],
     docTypes:['RULE','PRORULE'], days:30 },
@@ -341,9 +444,10 @@ async function crawlSite(s){
         else throw err;
       }
       // fsa は上の else if で処理済みなので、ここに来るのは rss / html のみ
-      items = s.type==='rss' ? parseRSS(body, s.name, s.url)
-            : parseHTML(body, s.name, s.url);
+      items = s.type==='rss' ? parseRSS(body, s.name, s.url, s)
+            : parseHTML(body, s.name, s.url, s);
     }
+    if (s.region) items = items.map(it => (it.region ? it : { ...it, region: s.region }));
     const before = items.length;
     items = items.filter(it => it.date && it.url && it.title);
     const dropped = before - items.length;           // 日付・URL・表題が取れずに落ちた件数（0件成功の兆候）
@@ -388,7 +492,7 @@ function buildFeed(store){
     <title>finoject Financial Regulation Watch</title>
     <link>https://finoject.github.io/finoject-law-viewer/</link>
     <atom:link href="${SELF}" rel="self" type="application/rss+xml"/>
-    <description>金融庁・日本銀行・JPX・日本証券業協会・日本暗号資産等取引業協会・日本公認会計士協会の新着公表物（関連法令付き）と、米国連邦官報に載った金融規制の制定・改正。finoject提供・非公式。</description>
+    <description>金融庁・日本銀行・JPX・日本証券業協会・日本暗号資産等取引業協会・日本公認会計士協会・警察庁（JAFIC）の新着公表物（関連法令付き）と、米国連邦官報に載った金融規制の制定・改正。finoject提供・非公式。</description>
     <language>ja</language>
     <lastBuildDate>${rfc822(store.generatedAt || new Date().toISOString())}</lastBuildDate>
 ${entries}
@@ -624,16 +728,28 @@ async function main(){
     if (res.ok && res.items.length === 0 && (prevBySite[s.name]||0) > 0) zeroSites.push(s.name);
     const extra = (res.dropped ? ` / 日付等が取れず除外 ${res.dropped}件` : '') + (res.note || '');
     report.push(`${s.name}: ${res.ok?res.items.length+'件'+extra:'失敗('+res.error+')'}`);
+    // 機関を増やした回に、その機関の既存分を一気にSlackへ流さない。
+    // 蓄積が1件も無い機関は、この回は「baseline」として蓄積だけし、通知しない（2026-11-27 海外7機関の追加時）。
+    const siteIsNew = !(prevBySite[s.name] > 0);
+    if (siteIsNew && res.ok && res.items.length) console.log(`  ${s.name}: 初回のため ${res.items.length}件を蓄積のみ（通知しない）`);
     for (const it of res.items){
       if (isNoise(it.title)) continue;             // 無価値なノイズ（ページ更新通知等）は追加しない
       const prev = byUrl.get(it.url);
       if (!prev){                                  // 新規URL
-        const rec={ ...it, detectedAt: nowIso }; store.items.push(rec); byUrl.set(it.url, rec); addedItems.push(rec);
-      } else if (it.date && (!prev.date || it.date > prev.date)){
-        // 同一URLだがサイトの日付が新しい＝定例レポート等の更新。日付/タイトルを更新し「更新」として再浮上
+        const rec={ ...it, detectedAt: nowIso }; delete rec.dateSrc;   // dateSrcは判定用。data.jsonには残さない
+        store.items.push(rec); byUrl.set(it.url, rec);
+        if (!siteIsNew) addedItems.push(rec);
+      } else if (it.date && it.dateSrc !== 'url-clamped' && (!prev.date || it.date > prev.date)){
+        // 同一URLだがサイトの日付が新しい＝定例レポート等の更新。日付/タイトルを更新し「更新」として再浮上。
+        // 巡回日に丸めた日付(url-clamped)は毎日前に進むので、ここで拾うと同じ項目が毎日「更新」として再浮上する。
         prev.date = it.date; if(it.title) prev.title = it.title; prev.detectedAt = nowIso; prev.updated = true;
         delete prev.enriched;                        // タイトル更新の可能性 → 法令連携を再算出
         addedItems.push(prev);
+      } else if (it.dateSrc === 'row' && it.date && prev.date && it.date < prev.date){
+        // 一覧の行に書かれた公表日が、蓄積済みの日付より前＝以前にURLの8桁（審議会の開催日）を
+        // 公表日として取り込んでいた分。取得元の権威ある日付なので黙って下方修正する。
+        // 新着でも更新でもないので addedItems に積まない＝Slackへ再通知しない。
+        prev.date = it.date;
       }
     }
   }
@@ -693,8 +809,11 @@ async function main(){
   console.log('=== 巡回結果 ==='); report.forEach(r=>console.log(' - '+r));
   console.log(`新規追加: ${addedItems.length}件 / 総蓄積: ${store.items.length}件 -> ${OUT}`);
   // 新規分をSlackへ（初回baselineは投稿しない）
-  if (!firstRun) await postSlack(addedItems);
-  else console.log('初回baselineのためSlack投稿はスキップ');
+  // ★2026-11-27 三根さん指示「そもそも、もうSlackに流さなくていいよ」。
+  //   通知は止めた。RSS（feed.xml）と data.json への蓄積は続ける。
+  //   戻すときは次の行のコメントを外す。
+  // if (!firstRun) await postSlack(addedItems);
+  // else console.log('初回baselineのためSlack投稿はスキップ');
   writeHealth();
 }
 
@@ -703,4 +822,4 @@ async function main(){
 // 本番を壊してもテストが通る（実際に RSS日付の3件がその状態だった）。
 if (require.main === module) main();
 
-module.exports = { ymdJst, isoFromRSSDate, isNoise, isRegulatoryContext, titleClean, findDate, abs, parseRSS, parseHTML, parseFSA, discoverFsaMenus, fetchFedReg };
+module.exports = { ymdJst, ymdUtc, isoFromRSSDate, isNoise, isRegulatoryContext, titleClean, findDate, abs, parseRSS, parseHTML, parseFSA, discoverFsaMenus, fetchFedReg, SITES, crawlSite };
