@@ -1,6 +1,54 @@
 {
-  "generatedAt": "2026-12-01T04:49:57.167Z",
+  "generatedAt": "2026-12-01T06:28:24.170Z",
   "items": [
+    {
+      "agency": "日本証券業協会",
+      "title": "会長記者会見の要旨を公開しました。",
+      "url": "https://www.jsda.or.jp/houdou/kaiken/kaiken_2026.html",
+      "date": "2026-12-01",
+      "detectedAt": "2026-12-01T06:28:24.170Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "2026年3月18日付けの会長記者会見で、新規上場時の会計不正事例を踏まえた引受審査に関するガイドラインを公開し、協会員に対する監査基準の強化を示唆した。",
+        "協会員は上場審査時に会計不正リスク評価を強化し、新ガイドラインに基づいた引受審査を実施する必要がある。",
+        "本ガイドライン適用は2026年3月18日の公開以降、新規上場申請案件から適用される見込み。"
+      ],
+      "aiSumV": 3,
+      "updated": true,
+      "enriched": "2026-12-01T06:28:53.052Z"
+    },
+    {
+      "agency": "日本銀行",
+      "title": "【記者会見】植田総裁（名古屋、11月30日分）",
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261201a.pdf",
+      "date": "2026-12-01",
+      "region": "japan",
+      "detectedAt": "2026-12-01T06:28:24.170Z",
+      "enriched": "2026-12-01T06:28:53.053Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "日銀は6月・9月に利上げを実施し、現在の金融環境は株価下落や為替変動を受けつつも全体として依然緩和状態にあると判断。金融資本市場の動きを丁寧に分析しつつ金融政策を決定する方針を継続。",
+        "金融機関・企業は、AI関連投資の増加に伴う外部資金調達需要の増加を注視し、事業者の資金調達困難化の可能性や投資家心理の弱気化への対応を準備。今後の中東情勢・為替・AI期待値変化の影響を注視。",
+        "中立金利が1.1～2.5％のレンジとされる中、日銀は利上げの最終局面判断に向けマクロデータに加え中小企業・建設・不動産分野のヒアリングを通じ、過去6回の利上げ影響を きめ細かく把握（2026年12月時点）。"
+      ],
+      "aiSumV": 3
+    },
+    {
+      "agency": "日本銀行",
+      "title": "日・韓国間の二国間通貨スワップ契約の更新",
+      "url": "https://www.boj.or.jp/intl_finance/cooperate/coop261201a.pdf",
+      "date": "2026-12-01",
+      "region": "japan",
+      "detectedAt": "2026-12-01T06:28:24.170Z",
+      "enriched": "2026-12-01T06:28:53.053Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "日本銀行と韓国銀行が既存の日本・韓国間第三次二国間通貨スワップ契約を更新し、交換上限額は100億米ドルで変更なし。",
+        "日本及び韓国当局が自国通貨と米ドルを相互に交換することが可能となり、金融セーフティネット強化を通じて両国間の金融協力を深化させる。",
+        "本契約更新は2026年12月1日付で、アジア域内および国際的な金融安定に貢献する目的で実施。"
+      ],
+      "aiSumV": 3
+    },
     {
       "agency": "日本銀行",
       "title": "日銀当座預金増減要因と金融調節（11月実績）",
@@ -1816,22 +1864,6 @@
         "TOKYO PRO-BOND Marketは2008年金融商品取引法改正で導入された「プロ向け市場制度」に基づき2011年5月新設され、プロ投資家向けの英文のみ情報開示等を認める市場として機能している。"
       ],
       "aiSumV": 3
-    },
-    {
-      "agency": "日本証券業協会",
-      "title": "会長記者会見の資料を公開しました。",
-      "url": "https://www.jsda.or.jp/houdou/kaiken/kaiken_2026.html",
-      "date": "2026-11-18",
-      "detectedAt": "2026-11-18T04:41:49.000Z",
-      "enrichV": 2,
-      "aiSummary": [
-        "2026年3月18日付けの会長記者会見で、新規上場時の会計不正事例を踏まえた引受審査に関するガイドラインを公開し、協会員に対する監査基準の強化を示唆した。",
-        "協会員は上場審査時に会計不正リスク評価を強化し、新ガイドラインに基づいた引受審査を実施する必要がある。",
-        "本ガイドライン適用は2026年3月18日の公開以降、新規上場申請案件から適用される見込み。"
-      ],
-      "aiSumV": 3,
-      "updated": true,
-      "enriched": "2026-11-18T04:41:54.581Z"
     },
     {
       "agency": "日本銀行",
@@ -22849,6 +22881,18 @@
     ],
     "429M60000002007": [
       {
+        "title": "「ステーブルコインは選択肢の1つ」井林国交相──免税還付の新たな手段に",
+        "url": "https://news.yahoo.co.jp/articles/0599081b56888225c96eb7168bc4abca14ebd845",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "仮想通貨の値下がりで18億ドル超のマイナス──トランプ一族関連のWLFI急落、投資家損失は約3000億円に",
+        "url": "https://news.yahoo.co.jp/articles/ef31436f0ba465d2b62ab4d788979fd226753e5c",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "バイナンス幹部、日本は世界的なデジタル資産拠点になり得ると評価",
         "url": "https://news.yahoo.co.jp/articles/00f912100a6c579aa0fbc127138c0ee47d54cb1c",
         "source": "Yahoo",
@@ -22869,24 +22913,24 @@
       {
         "title": "暗号資産は「暗号を破らずに盗める」──AIを悪用する攻撃者は資金を動かす権限を狙う",
         "url": "https://news.yahoo.co.jp/articles/2b4d92e4636cb272cf876b9e757582dfc32a3cc3",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "コインチェック、あす導入の「顧客資産の全売却」条項めぐり回答",
-        "url": "https://news.yahoo.co.jp/articles/1f3c7b82c72ee21ba81d366232639a1f3833272b",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "最高値から約95％下落、トランプ一族が支援する暗号資産WLFIが週末に価格半減",
-        "url": "https://news.yahoo.co.jp/articles/d0cb8e375d8eb50ab64580b23b90f55670791528",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-16": [
       {
+        "title": "「ステーブルコインは選択肢の1つ」井林国交相──免税還付の新たな手段に",
+        "url": "https://news.yahoo.co.jp/articles/0599081b56888225c96eb7168bc4abca14ebd845",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "仮想通貨の値下がりで18億ドル超のマイナス──トランプ一族関連のWLFI急落、投資家損失は約3000億円に",
+        "url": "https://news.yahoo.co.jp/articles/ef31436f0ba465d2b62ab4d788979fd226753e5c",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "バイナンス幹部、日本は世界的なデジタル資産拠点になり得ると評価",
         "url": "https://news.yahoo.co.jp/articles/00f912100a6c579aa0fbc127138c0ee47d54cb1c",
         "source": "Yahoo",
@@ -22909,21 +22953,15 @@
         "url": "https://news.yahoo.co.jp/articles/2b4d92e4636cb272cf876b9e757582dfc32a3cc3",
         "source": "Yahoo",
         "date": ""
-      },
-      {
-        "title": "コインチェック、あす導入の「顧客資産の全売却」条項めぐり回答",
-        "url": "https://news.yahoo.co.jp/articles/1f3c7b82c72ee21ba81d366232639a1f3833272b",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "最高値から約95％下落、トランプ一族が支援する暗号資産WLFIが週末に価格半減",
-        "url": "https://news.yahoo.co.jp/articles/d0cb8e375d8eb50ab64580b23b90f55670791528",
-        "source": "Yahoo",
-        "date": ""
       }
     ],
     "422M60000002004": [
+      {
+        "title": "「ステーブルコインは選択肢の1つ」井林国交相──免税還付の新たな手段に",
+        "url": "https://news.yahoo.co.jp/articles/0599081b56888225c96eb7168bc4abca14ebd845",
+        "source": "Yahoo",
+        "date": ""
+      },
       {
         "title": "PayPayクレジット障害でレジ決済できず現金もない",
         "url": "https://news.yahoo.co.jp/articles/79acc9a826c493d602e7d5b6fe654d92277de501",
@@ -22951,18 +22989,18 @@
       {
         "title": "ステーブルコインの「1件100万円」上限、JPYCが見直し要望。全銀協は緩和に慎重",
         "url": "https://news.yahoo.co.jp/articles/9a9bab3bb142b1d7480fbcbe6f14de66eeb5c00e",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ステーブルコインの「100万円上限」、JPYCと全国銀行協会で見解分かれる",
-        "url": "https://news.yahoo.co.jp/articles/73940c395759be609c623c800c620ef660717711",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-14": [
       {
+        "title": "「ステーブルコインは選択肢の1つ」井林国交相──免税還付の新たな手段に",
+        "url": "https://news.yahoo.co.jp/articles/0599081b56888225c96eb7168bc4abca14ebd845",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "PayPayクレジット障害でレジ決済できず現金もない",
         "url": "https://news.yahoo.co.jp/articles/79acc9a826c493d602e7d5b6fe654d92277de501",
         "source": "Yahoo",
@@ -22989,12 +23027,6 @@
       {
         "title": "ステーブルコインの「1件100万円」上限、JPYCが見直し要望。全銀協は緩和に慎重",
         "url": "https://news.yahoo.co.jp/articles/9a9bab3bb142b1d7480fbcbe6f14de66eeb5c00e",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ステーブルコインの「100万円上限」、JPYCと全国銀行協会で見解分かれる",
-        "url": "https://news.yahoo.co.jp/articles/73940c395759be609c623c800c620ef660717711",
         "source": "Yahoo",
         "date": ""
       }
@@ -23077,6 +23109,30 @@
     ],
     "505M60000002048": [
       {
+        "title": "「ステーブルコインは選択肢の1つ」井林国交相──免税還付の新たな手段に",
+        "url": "https://news.yahoo.co.jp/articles/0599081b56888225c96eb7168bc4abca14ebd845",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "Secured FinanceがICMA加盟、オンチェーン国債レポの知見共有へ",
+        "url": "https://news.yahoo.co.jp/articles/d107496df223d74cb56bd391b15228ca61a57fd7",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "SBI VCトレード、新アプリ「SBI VCトレード Plus」提供開始。まずiOS版から",
+        "url": "https://news.yahoo.co.jp/articles/a35b22af826269070b397b3f0764ac9dbbd7ca38",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "クリプタクト、有料プランにUSDC・JPYC決済を導入。ガス代負担なし",
+        "url": "https://news.yahoo.co.jp/articles/75116f3fa9ed900da9a685a0b79a5791f2bac1e2",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "バイナンス幹部、日本は世界的なデジタル資産拠点になり得ると評価",
         "url": "https://news.yahoo.co.jp/articles/00f912100a6c579aa0fbc127138c0ee47d54cb1c",
         "source": "Yahoo",
@@ -23085,36 +23141,36 @@
       {
         "title": "【独自】デジタル庁、ステーブルコインで給付金を検討──シンガポールなど海外事例を調査",
         "url": "https://news.yahoo.co.jp/articles/96ea467269ba0854263b7b8d1bdbd4dd8f879d4c",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ステーブルコインとトークン化預金──3メガ銀は「両にらみ」、2大証券は実需を見極め【NIKKEI・NADAデジタルアセットカンファレンス2026】",
-        "url": "https://news.yahoo.co.jp/articles/b3033edb587c61891a2b23795abcb9a5887c68f9",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ビットコイン、三角持ち合いブレーク迫る 今週はフアンCEO公聴会と雇用統計【楽天ウォレットDaily Report】",
-        "url": "https://news.yahoo.co.jp/articles/742a19c8bf4e53cd852a49528624868c54fb62b0",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "流通量25億割れのJPYC、横浜銀行系から3億円を調達",
-        "url": "https://news.yahoo.co.jp/articles/c17b081e27ee740a319b16675056afe4172f6d15",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ICEとOKXの合弁、トークン化株式の取引の場を開設──許可制のAMMで売買する仕組みと、発行体67社の異議【MCB FinTechカタログ通信】",
-        "url": "https://news.yahoo.co.jp/articles/eef141f3a0724d737e3074bccef40eb2e6925673",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-17": [
       {
+        "title": "「ステーブルコインは選択肢の1つ」井林国交相──免税還付の新たな手段に",
+        "url": "https://news.yahoo.co.jp/articles/0599081b56888225c96eb7168bc4abca14ebd845",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "Secured FinanceがICMA加盟、オンチェーン国債レポの知見共有へ",
+        "url": "https://news.yahoo.co.jp/articles/d107496df223d74cb56bd391b15228ca61a57fd7",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "SBI VCトレード、新アプリ「SBI VCトレード Plus」提供開始。まずiOS版から",
+        "url": "https://news.yahoo.co.jp/articles/a35b22af826269070b397b3f0764ac9dbbd7ca38",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "クリプタクト、有料プランにUSDC・JPYC決済を導入。ガス代負担なし",
+        "url": "https://news.yahoo.co.jp/articles/75116f3fa9ed900da9a685a0b79a5791f2bac1e2",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "バイナンス幹部、日本は世界的なデジタル資産拠点になり得ると評価",
         "url": "https://news.yahoo.co.jp/articles/00f912100a6c579aa0fbc127138c0ee47d54cb1c",
         "source": "Yahoo",
@@ -23123,30 +23179,6 @@
       {
         "title": "【独自】デジタル庁、ステーブルコインで給付金を検討──シンガポールなど海外事例を調査",
         "url": "https://news.yahoo.co.jp/articles/96ea467269ba0854263b7b8d1bdbd4dd8f879d4c",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ステーブルコインとトークン化預金──3メガ銀は「両にらみ」、2大証券は実需を見極め【NIKKEI・NADAデジタルアセットカンファレンス2026】",
-        "url": "https://news.yahoo.co.jp/articles/b3033edb587c61891a2b23795abcb9a5887c68f9",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ビットコイン、三角持ち合いブレーク迫る 今週はフアンCEO公聴会と雇用統計【楽天ウォレットDaily Report】",
-        "url": "https://news.yahoo.co.jp/articles/742a19c8bf4e53cd852a49528624868c54fb62b0",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "流通量25億割れのJPYC、横浜銀行系から3億円を調達",
-        "url": "https://news.yahoo.co.jp/articles/c17b081e27ee740a319b16675056afe4172f6d15",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ICEとOKXの合弁、トークン化株式の取引の場を開設──許可制のAMMで売買する仕組みと、発行体67社の異議【MCB FinTechカタログ通信】",
-        "url": "https://news.yahoo.co.jp/articles/eef141f3a0724d737e3074bccef40eb2e6925673",
         "source": "Yahoo",
         "date": ""
       }
