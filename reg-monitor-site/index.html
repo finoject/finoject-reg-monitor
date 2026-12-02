@@ -93,12 +93,12 @@
   <div class="controls">
     <span class="chip on" data-ag="all">すべて</span>
     <span class="chip" data-ag="金融庁">金融庁</span>
-    <span class="chip" data-ag="日本銀行">日本銀行</span>
+    <span class="chip" data-ag="日本銀行">日銀</span>
     <span class="chip" data-ag="日本取引所グループ">JPX</span>
     <span class="chip" data-ag="日本証券業協会">日証協</span>
     <span class="chip" data-ag="JVCEA">JVCEA</span>
-    <span class="chip" data-ag="日本公認会計士協会">日本公認会計士協会</span>
-    <span class="chip" data-ag="警察庁（JAFIC）">警察庁（JAFIC）</span>
+    <span class="chip" data-ag="日本公認会計士協会">会計士協会</span>
+    <span class="chip" data-ag="警察庁（JAFIC）">警察庁</span>
     <span class="chip chip-law" data-ag="__lawlinked__">📖 法令リンクあり</span>
     <input id="q" placeholder="キーワード検索…">
   </div>
@@ -121,7 +121,12 @@ const COLORS = {
   '警察庁（JAFIC）':'#002060'
 };
 const AGENCY_ORDER = { '金融庁':1, '日本銀行':2, '日本取引所グループ':3, '日本証券業協会':4, 'JVCEA':5, '日本公認会計士協会':6, '警察庁（JAFIC）':7 };
-const SHORT = { '日本取引所グループ':'JPX' };  // バッジの表示短縮（データ上の名称は維持）
+// バッジ・フィルタの表示名。Deck（finoject-law-viewer の REG_SHORT）と同じ値にそろえる。
+// 2サイトで同じ機関が違う名前・違う幅で出ると、同じものだと読み取れなくなるため。
+// データ上の名称（it.agency）は正式名称のまま維持する＝絞り込みの値も正式名称。
+const SHORT = { '金融庁':'金融庁', '日本銀行':'日銀', '日本取引所グループ':'JPX',
+                '日本証券業協会':'日証協', 'JVCEA':'JVCEA',
+                '日本公認会計士協会':'会計士協会', '警察庁（JAFIC）':'警察庁' };
 let DATA = { items:[], generatedAt:null, sources:[] };
 let filterAg = 'all', keyword = '';
 
