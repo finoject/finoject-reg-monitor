@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-03T09:15:24.192Z",
+  "generatedAt": "2026-12-03T10:53:26.454Z",
   "items": [
+    {
+      "agency": "日本取引所グループ",
+      "title": "[東証]新規上場日の基準値段等：Ｏｎｅ ＥＴＦ 円建て社債（コード685A）",
+      "url": "https://www.jpx.co.jp/news/1030/20261203-02.html",
+      "date": "2026-12-03",
+      "region": "japan",
+      "detectedAt": "2026-12-03T10:53:26.454Z",
+      "enriched": "2026-12-03T10:53:55.220Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "One ETF円建て社債（コード685A）が2026年12月4日に東証に新規上場し、売買単位10口、基準値段999.8円、呼値制限値幅150円で取引開始となる。",
+        "取引参加者及び投資家は当該ETFの基準値段及び呼値制限値幅を確認し、取引執行時に適用する必要がある。",
+        "2026年12月4日から東京証券取引所における当該ETFの取引開始に伴い、取引所が定める基準値段等が適用される。"
+      ],
+      "aiSumV": 3
+    },
     {
       "agency": "日本証券業協会",
       "title": "株券等貸借取引状況（週間）",
@@ -24101,6 +24117,12 @@
     ],
     "415AC0000000057": [
       {
+        "title": "0:44不正アクセスで医療的ケア児等支援センターの個人情報流出か 香川県",
+        "url": "https://news.yahoo.co.jp/articles/8bf58d9e577a46f1308137467d72b82e7965d1dc",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "【速報】不倫相手の相談履歴を不正照会 容疑で滋賀県警本部の男性職員を書類送検 不同意性交疑いも 不倫していた女性の相談履歴を不正に照会したなどとして、滋賀県警は3日までに、個人情報保護法違反と不同意性交の疑いで、県警本部の50代男性職員を書類送検した。1",
         "url": "https://news.yahoo.co.jp/articles/ff917d7b0493e2f4549308be424415ab74bf6e27",
         "source": "Yahoo",
@@ -24127,18 +24149,18 @@
       {
         "title": "《陸自出身のサイバーセキュリティ専門家が警鐘》スマホの位置情報が漏洩し幹部自衛官の動線が丸見えに",
         "url": "https://news.yahoo.co.jp/articles/98ea492af54d44de9e503dbde7ead96406e53485",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "パスキーでも防げない情報漏えいとは？ 楽天証券に学ぶ「テスト環境」と顧客保護",
-        "url": "https://news.yahoo.co.jp/articles/07e4e9c73c5cdede11942be72c9f431f0dfaf983",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "415CO0000000507": [
       {
+        "title": "0:44不正アクセスで医療的ケア児等支援センターの個人情報流出か 香川県",
+        "url": "https://news.yahoo.co.jp/articles/8bf58d9e577a46f1308137467d72b82e7965d1dc",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "【速報】不倫相手の相談履歴を不正照会 容疑で滋賀県警本部の男性職員を書類送検 不同意性交疑いも 不倫していた女性の相談履歴を不正に照会したなどとして、滋賀県警は3日までに、個人情報保護法違反と不同意性交の疑いで、県警本部の50代男性職員を書類送検した。1",
         "url": "https://news.yahoo.co.jp/articles/ff917d7b0493e2f4549308be424415ab74bf6e27",
         "source": "Yahoo",
@@ -24165,18 +24187,18 @@
       {
         "title": "《陸自出身のサイバーセキュリティ専門家が警鐘》スマホの位置情報が漏洩し幹部自衛官の動線が丸見えに",
         "url": "https://news.yahoo.co.jp/articles/98ea492af54d44de9e503dbde7ead96406e53485",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "パスキーでも防げない情報漏えいとは？ 楽天証券に学ぶ「テスト環境」と顧客保護",
-        "url": "https://news.yahoo.co.jp/articles/07e4e9c73c5cdede11942be72c9f431f0dfaf983",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "428M60020000003": [
       {
+        "title": "0:44不正アクセスで医療的ケア児等支援センターの個人情報流出か 香川県",
+        "url": "https://news.yahoo.co.jp/articles/8bf58d9e577a46f1308137467d72b82e7965d1dc",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "【速報】不倫相手の相談履歴を不正照会 容疑で滋賀県警本部の男性職員を書類送検 不同意性交疑いも 不倫していた女性の相談履歴を不正に照会したなどとして、滋賀県警は3日までに、個人情報保護法違反と不同意性交の疑いで、県警本部の50代男性職員を書類送検した。1",
         "url": "https://news.yahoo.co.jp/articles/ff917d7b0493e2f4549308be424415ab74bf6e27",
         "source": "Yahoo",
@@ -24203,12 +24225,6 @@
       {
         "title": "《陸自出身のサイバーセキュリティ専門家が警鐘》スマホの位置情報が漏洩し幹部自衛官の動線が丸見えに",
         "url": "https://news.yahoo.co.jp/articles/98ea492af54d44de9e503dbde7ead96406e53485",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "パスキーでも防げない情報漏えいとは？ 楽天証券に学ぶ「テスト環境」と顧客保護",
-        "url": "https://news.yahoo.co.jp/articles/07e4e9c73c5cdede11942be72c9f431f0dfaf983",
         "source": "Yahoo",
         "date": ""
       }
