@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-02T23:21:19.248Z",
+  "generatedAt": "2026-12-03T01:01:42.555Z",
   "items": [
+    {
+      "agency": "日本銀行",
+      "title": "日銀当座預金増減要因（12月見込み）",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/juqp/juqp2612.xlsx",
+      "date": "2026-12-03",
+      "region": "japan",
+      "detectedAt": "2026-12-03T01:01:42.555Z",
+      "enriched": "2026-12-03T01:02:10.841Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "本文がバイナリデータ（Excelファイル）であり、テキスト形式の内容が抽出できないため、タイトルから推定：12月の日銀当座預金の増減要因について見込み値を示したもの。",
+        "金融機関等は、公表される日銀当座預金の増減見込みを踏まえて、資金繰り管理・流動性対応を適切に実施する必要がある。",
+        "2026年12月の当座預金管理に関わる情報であり、日本銀行の公表物に基づき月次の資金調整に活用される見込み。"
+      ],
+      "aiSumV": 3
+    },
     {
       "agency": "金融庁",
       "title": "金融審議会「保険制度ワーキング・グループ」（第３回）の開催の公表",
@@ -23223,6 +23239,12 @@
     ],
     "429M60000002007": [
       {
+        "title": "米中間選挙と暗号資産業界：法案審議の行方と業界・市場への影響",
+        "url": "https://news.yahoo.co.jp/articles/99e08d7bfaf42124493987c5642d059ebae76382",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "住民への支援金をデジタル通貨で、マイナカード利用を検討──マイナウォレット、Kaiaと自治体給付金のステーブルコイン活用へ",
         "url": "https://news.yahoo.co.jp/articles/b37e7ece650fbafd9b61c8b835865350a8bbe389",
         "source": "Yahoo",
@@ -23249,18 +23271,18 @@
       {
         "title": "ICEとOKXの合弁、トークン化株式の取引の場を開設──許可制のAMMで売買する仕組みと、発行体67社の異議【MCB FinTechカタログ通信】",
         "url": "https://news.yahoo.co.jp/articles/eef141f3a0724d737e3074bccef40eb2e6925673",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "暗号資産は「暗号を破らずに盗める」──AIを悪用する攻撃者は資金を動かす権限を狙う",
-        "url": "https://news.yahoo.co.jp/articles/2b4d92e4636cb272cf876b9e757582dfc32a3cc3",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-16": [
       {
+        "title": "米中間選挙と暗号資産業界：法案審議の行方と業界・市場への影響",
+        "url": "https://news.yahoo.co.jp/articles/99e08d7bfaf42124493987c5642d059ebae76382",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "住民への支援金をデジタル通貨で、マイナカード利用を検討──マイナウォレット、Kaiaと自治体給付金のステーブルコイン活用へ",
         "url": "https://news.yahoo.co.jp/articles/b37e7ece650fbafd9b61c8b835865350a8bbe389",
         "source": "Yahoo",
@@ -23287,12 +23309,6 @@
       {
         "title": "ICEとOKXの合弁、トークン化株式の取引の場を開設──許可制のAMMで売買する仕組みと、発行体67社の異議【MCB FinTechカタログ通信】",
         "url": "https://news.yahoo.co.jp/articles/eef141f3a0724d737e3074bccef40eb2e6925673",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "暗号資産は「暗号を破らずに盗める」──AIを悪用する攻撃者は資金を動かす権限を狙う",
-        "url": "https://news.yahoo.co.jp/articles/2b4d92e4636cb272cf876b9e757582dfc32a3cc3",
         "source": "Yahoo",
         "date": ""
       }
