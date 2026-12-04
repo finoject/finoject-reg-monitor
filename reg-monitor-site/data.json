@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-04T03:38:38.806Z",
+  "generatedAt": "2026-12-04T05:27:12.190Z",
   "items": [
+    {
+      "agency": "日本取引所グループ",
+      "title": "[東証]新規上場日の初値決定前の気配運用について：（株）Ｇｉｎｚａ",
+      "url": "https://www.jpx.co.jp/news/1031/20261204_01.html",
+      "date": "2026-12-04",
+      "region": "japan",
+      "detectedAt": "2026-12-04T05:27:12.190Z",
+      "enriched": "2026-12-04T05:27:41.783Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "（株）Ｇｉｎｚａ（コード672A）は2026年12月7日に東証上場、初値決定前の気配は板中心値段2,665円から開始し、上限6,130円（更新幅134円・10分間隔）、下限1,999円（通常幅・3分間隔）で運用される。",
+        "取引参加者は同社新規上場日において成行呼値を禁止し、注文受付価格667円以上10,660円以下の範囲内で指値のみで注文を受け付け、初値決定まで制限値幅を適用しない。",
+        "初値決定後は当該初値を基準値段として通常の呼値制限値幅が適用され、新規上場日に売買が不成立の場合も初値決定日まで成行呼値禁止が継続される。"
+      ],
+      "aiSumV": 3
+    },
     {
       "agency": "日本取引所グループ",
       "title": "[OSE]国債先物における受渡適格銘柄及び交換比率一覧表の更新",
@@ -23211,6 +23227,12 @@
     ],
     "421AC0000000059": [
       {
+        "title": "日本円ステーブルコインJPYC、償還上限1回100万円に変更",
+        "url": "https://news.yahoo.co.jp/articles/33a2916408dae89dddecba53c119e5f0214d3fa3",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "サイバー犯罪に手を染めた少年に立ち直り支援 千葉県警、対象3人目 支援を受けたのは、専門学校に通う少年（19）。暗号資産の交換を無登録で行ったとして、資金決済法違反の疑いで県警の捜査を受けている。 県警が2月に立ち直り支援を開始",
         "url": "https://news.yahoo.co.jp/articles/1c6b1a3014f923449dfd7f5b2caab306e50fd5a4",
         "source": "Yahoo",
@@ -23237,18 +23259,18 @@
       {
         "title": "【独自】JPYC岡部社長「率直に、伸びていない」──発行1年、誤算を語る",
         "url": "https://news.yahoo.co.jp/articles/4efff3921bb110e120cfc29941a306ae3a030fae",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "香港レドットペイ、日本の暗号資産取引所BTCBOX買収",
-        "url": "https://news.yahoo.co.jp/articles/bc2bf969546c79bafb251b45f3213baa88f38053",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "422CO0000000019": [
       {
+        "title": "日本円ステーブルコインJPYC、償還上限1回100万円に変更",
+        "url": "https://news.yahoo.co.jp/articles/33a2916408dae89dddecba53c119e5f0214d3fa3",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "サイバー犯罪に手を染めた少年に立ち直り支援 千葉県警、対象3人目 支援を受けたのは、専門学校に通う少年（19）。暗号資産の交換を無登録で行ったとして、資金決済法違反の疑いで県警の捜査を受けている。 県警が2月に立ち直り支援を開始",
         "url": "https://news.yahoo.co.jp/articles/1c6b1a3014f923449dfd7f5b2caab306e50fd5a4",
         "source": "Yahoo",
@@ -23275,12 +23297,6 @@
       {
         "title": "【独自】JPYC岡部社長「率直に、伸びていない」──発行1年、誤算を語る",
         "url": "https://news.yahoo.co.jp/articles/4efff3921bb110e120cfc29941a306ae3a030fae",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "香港レドットペイ、日本の暗号資産取引所BTCBOX買収",
-        "url": "https://news.yahoo.co.jp/articles/bc2bf969546c79bafb251b45f3213baa88f38053",
         "source": "Yahoo",
         "date": ""
       }
@@ -23363,6 +23379,12 @@
     ],
     "422M60000002004": [
       {
+        "title": "日本円ステーブルコインJPYC、償還上限1回100万円に変更",
+        "url": "https://news.yahoo.co.jp/articles/33a2916408dae89dddecba53c119e5f0214d3fa3",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "「ステーブルコインは選択肢の1つ」井林国交相──免税還付の新たな手段に",
         "url": "https://news.yahoo.co.jp/articles/0599081b56888225c96eb7168bc4abca14ebd845",
         "source": "Yahoo",
@@ -23389,18 +23411,18 @@
       {
         "title": "【独自】JPYC岡部社長「率直に、伸びていない」──発行1年、誤算を語る",
         "url": "https://news.yahoo.co.jp/articles/4efff3921bb110e120cfc29941a306ae3a030fae",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "JPYC社、公取委に決済市場の情報提供、「JPYC決済割引」への見解も公表",
-        "url": "https://news.yahoo.co.jp/articles/226aba3d35861e9eb170de4cbcf468e1338e1847",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-14": [
       {
+        "title": "日本円ステーブルコインJPYC、償還上限1回100万円に変更",
+        "url": "https://news.yahoo.co.jp/articles/33a2916408dae89dddecba53c119e5f0214d3fa3",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "「ステーブルコインは選択肢の1つ」井林国交相──免税還付の新たな手段に",
         "url": "https://news.yahoo.co.jp/articles/0599081b56888225c96eb7168bc4abca14ebd845",
         "source": "Yahoo",
@@ -23427,12 +23449,6 @@
       {
         "title": "【独自】JPYC岡部社長「率直に、伸びていない」──発行1年、誤算を語る",
         "url": "https://news.yahoo.co.jp/articles/4efff3921bb110e120cfc29941a306ae3a030fae",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "JPYC社、公取委に決済市場の情報提供、「JPYC決済割引」への見解も公表",
-        "url": "https://news.yahoo.co.jp/articles/226aba3d35861e9eb170de4cbcf468e1338e1847",
         "source": "Yahoo",
         "date": ""
       }
@@ -23467,6 +23483,18 @@
     ],
     "505M60000002048": [
       {
+        "title": "米国外ステーブルコイン需要がドル高・短期国債利回り低下要因に＝ＢＩＳ",
+        "url": "https://news.yahoo.co.jp/articles/03dae30d5565980203ec9d3f3ef6acf3fb60dc3d",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "日本円ステーブルコインJPYC、償還上限1回100万円に変更",
+        "url": "https://news.yahoo.co.jp/articles/33a2916408dae89dddecba53c119e5f0214d3fa3",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "カイアとマイナウォレット、自治体の給付金・地域通貨にステーブルコイン活用を検討",
         "url": "https://news.yahoo.co.jp/articles/84cfa64f89b50b89befb7645603530d7929c3dee",
         "source": "Yahoo",
@@ -23487,24 +23515,24 @@
       {
         "title": "住民への支援金をデジタル通貨で、マイナカード利用を検討──マイナウォレット、Kaiaと自治体給付金のステーブルコイン活用へ",
         "url": "https://news.yahoo.co.jp/articles/b37e7ece650fbafd9b61c8b835865350a8bbe389",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "x402社、「AgentPay402 MCP」α版にJPYC決済追加。ClaudeやMuseでデータ購入",
-        "url": "https://news.yahoo.co.jp/articles/ab28741bacaa4cbc3c1eb310730ed8022d5d892a",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "テザー「USDT」、レイヤーゼロ開発の新チェーン「Zero」に公開初日より対応",
-        "url": "https://news.yahoo.co.jp/articles/116a661e6ea92e217dbfdd7b713b72cfcc960903",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-17": [
       {
+        "title": "米国外ステーブルコイン需要がドル高・短期国債利回り低下要因に＝ＢＩＳ",
+        "url": "https://news.yahoo.co.jp/articles/03dae30d5565980203ec9d3f3ef6acf3fb60dc3d",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "日本円ステーブルコインJPYC、償還上限1回100万円に変更",
+        "url": "https://news.yahoo.co.jp/articles/33a2916408dae89dddecba53c119e5f0214d3fa3",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "カイアとマイナウォレット、自治体の給付金・地域通貨にステーブルコイン活用を検討",
         "url": "https://news.yahoo.co.jp/articles/84cfa64f89b50b89befb7645603530d7929c3dee",
         "source": "Yahoo",
@@ -23525,18 +23553,6 @@
       {
         "title": "住民への支援金をデジタル通貨で、マイナカード利用を検討──マイナウォレット、Kaiaと自治体給付金のステーブルコイン活用へ",
         "url": "https://news.yahoo.co.jp/articles/b37e7ece650fbafd9b61c8b835865350a8bbe389",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "x402社、「AgentPay402 MCP」α版にJPYC決済追加。ClaudeやMuseでデータ購入",
-        "url": "https://news.yahoo.co.jp/articles/ab28741bacaa4cbc3c1eb310730ed8022d5d892a",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "テザー「USDT」、レイヤーゼロ開発の新チェーン「Zero」に公開初日より対応",
-        "url": "https://news.yahoo.co.jp/articles/116a661e6ea92e217dbfdd7b713b72cfcc960903",
         "source": "Yahoo",
         "date": ""
       }
