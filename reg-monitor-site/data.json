@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-04T06:26:08.031Z",
+  "generatedAt": "2026-12-04T07:28:17.221Z",
   "items": [
+    {
+      "agency": "日本取引所グループ",
+      "title": "ジェリービーンズグループ（3070）",
+      "url": "https://www.jpx.co.jp/markets/equities/suspended/index.html",
+      "date": "2026-12-04",
+      "detectedAt": "2026-12-04T07:28:17.221Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "サツドラホールディングス（3544）の株式について、公開買付に関する発表に伴い東京証券取引所が監理銘柄に指定し、2026年6月19日17時30分から17時55分まで売買を停止した。",
+        "投資者の投資判断に重大な影響を与えるおそれがある情報（公開買付、経営統合、第三者割当増資等）が生じた場合、当該上場会社は速やかに発表を行い、取引所に報告する必要がある。",
+        "東京証券取引所は重要情報開示時に売買停止措置を講じ、情報の周知徹底と市場の適正性維持を図る運用を継続している。"
+      ],
+      "aiSumV": 3,
+      "updated": true,
+      "enriched": "2026-12-04T07:28:47.714Z"
+    },
     {
       "agency": "日本取引所グループ",
       "title": "[東証]新規上場日の初値決定前の気配運用について：（株）Ｇｉｎｚａ",
@@ -762,22 +778,6 @@
         "東京証券取引所が本決定を公表し、速やかに上場廃止すべき事情が発生した場合は整理銘柄指定期間および上場廃止日を変更する可能性を留保している。"
       ],
       "aiSumV": 3
-    },
-    {
-      "agency": "日本取引所グループ",
-      "title": "データホライゾン（3628）",
-      "url": "https://www.jpx.co.jp/markets/equities/suspended/index.html",
-      "date": "2026-11-30",
-      "detectedAt": "2026-11-30T07:54:18.916Z",
-      "enrichV": 2,
-      "aiSummary": [
-        "サツドラホールディングス（3544）の株式について、公開買付に関する発表に伴い東京証券取引所が監理銘柄に指定し、2026年6月19日17時30分から17時55分まで売買を停止した。",
-        "投資者の投資判断に重大な影響を与えるおそれがある情報（公開買付、経営統合、第三者割当増資等）が生じた場合、当該上場会社は速やかに発表を行い、取引所に報告する必要がある。",
-        "東京証券取引所は重要情報開示時に売買停止措置を講じ、情報の周知徹底と市場の適正性維持を図る運用を継続している。"
-      ],
-      "aiSumV": 3,
-      "updated": true,
-      "enriched": "2026-11-30T07:54:26.065Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -23075,6 +23075,12 @@
   "lawnews": {
     "323AC0000000025": [
       {
+        "title": "「メタバースで高報酬」うたい6400人から集金か 金商法違反容疑",
+        "url": "https://news.yahoo.co.jp/articles/182908fda7a2b6cce89f2f2df88cf0ee88e71c54",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "TOB関与、数百万円利益か インサイダー容疑の元弁護士ら 東京地検",
         "url": "https://news.yahoo.co.jp/articles/49916c46285afc3d78bdff991c9022a5ec508ae8",
         "source": "Yahoo",
@@ -23101,18 +23107,18 @@
       {
         "title": "インサイダー取引疑い 元外国弁護士ら2人逮捕 東京地検特捜部",
         "url": "https://news.yahoo.co.jp/articles/a9e258829fc024077e05cd779836c64c47c175ea",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "西村あさひの元弁護士をインサイダー疑いで逮捕 交際相手名義で株買付け 東京地検特捜部",
-        "url": "https://news.yahoo.co.jp/articles/6bd2a9a5dfaf11ddd01e88ccb337f24cde4da558",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "340CO0000000321": [
       {
+        "title": "「メタバースで高報酬」うたい6400人から集金か 金商法違反容疑",
+        "url": "https://news.yahoo.co.jp/articles/182908fda7a2b6cce89f2f2df88cf0ee88e71c54",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "TOB関与、数百万円利益か インサイダー容疑の元弁護士ら 東京地検",
         "url": "https://news.yahoo.co.jp/articles/49916c46285afc3d78bdff991c9022a5ec508ae8",
         "source": "Yahoo",
@@ -23139,18 +23145,18 @@
       {
         "title": "インサイダー取引疑い 元外国弁護士ら2人逮捕 東京地検特捜部",
         "url": "https://news.yahoo.co.jp/articles/a9e258829fc024077e05cd779836c64c47c175ea",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "西村あさひの元弁護士をインサイダー疑いで逮捕 交際相手名義で株買付け 東京地検特捜部",
-        "url": "https://news.yahoo.co.jp/articles/6bd2a9a5dfaf11ddd01e88ccb337f24cde4da558",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "419M60000002052": [
       {
+        "title": "「メタバースで高報酬」うたい6400人から集金か 金商法違反容疑",
+        "url": "https://news.yahoo.co.jp/articles/182908fda7a2b6cce89f2f2df88cf0ee88e71c54",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "TOB関与、数百万円利益か インサイダー容疑の元弁護士ら 東京地検",
         "url": "https://news.yahoo.co.jp/articles/49916c46285afc3d78bdff991c9022a5ec508ae8",
         "source": "Yahoo",
@@ -23177,18 +23183,18 @@
       {
         "title": "インサイダー取引疑い 元外国弁護士ら2人逮捕 東京地検特捜部",
         "url": "https://news.yahoo.co.jp/articles/a9e258829fc024077e05cd779836c64c47c175ea",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "西村あさひの元弁護士をインサイダー疑いで逮捕 交際相手名義で株買付け 東京地検特捜部",
-        "url": "https://news.yahoo.co.jp/articles/6bd2a9a5dfaf11ddd01e88ccb337f24cde4da558",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-kantoku-kinsho": [
       {
+        "title": "「メタバースで高報酬」うたい6400人から集金か 金商法違反容疑",
+        "url": "https://news.yahoo.co.jp/articles/182908fda7a2b6cce89f2f2df88cf0ee88e71c54",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "TOB関与、数百万円利益か インサイダー容疑の元弁護士ら 東京地検",
         "url": "https://news.yahoo.co.jp/articles/49916c46285afc3d78bdff991c9022a5ec508ae8",
         "source": "Yahoo",
@@ -23215,12 +23221,6 @@
       {
         "title": "インサイダー取引疑い 元外国弁護士ら2人逮捕 東京地検特捜部",
         "url": "https://news.yahoo.co.jp/articles/a9e258829fc024077e05cd779836c64c47c175ea",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "西村あさひの元弁護士をインサイダー疑いで逮捕 交際相手名義で株買付け 東京地検特捜部",
-        "url": "https://news.yahoo.co.jp/articles/6bd2a9a5dfaf11ddd01e88ccb337f24cde4da558",
         "source": "Yahoo",
         "date": ""
       }
@@ -23303,6 +23303,12 @@
     ],
     "429M60000002007": [
       {
+        "title": "ブロックチェーンドットコム、シンガポールのガルフ銀行と提携。米ドルを24時間即時精算",
+        "url": "https://news.yahoo.co.jp/articles/cf83b971ea2b3207c2525f39eac2488c487e1a4e",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "日本円建て暗号資産インデックス「NADAインデックス」の算出方法と運営体制を定めた規程類を公表",
         "url": "https://news.yahoo.co.jp/articles/443cf5886f61619ffc0284d04afa22b21c727b2c",
         "source": "Yahoo",
@@ -23329,18 +23335,18 @@
       {
         "title": "ステーブルコインで狙うインドネシア3億人市場、日本企業に求められる戦略とは",
         "url": "https://news.yahoo.co.jp/articles/cf81d99708e4a68c7f9a95f98fe906b7b1061752",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "米ＮＳＡと大手ＩＴ、ＡＩが暗号に脅威と警鐘 ビットコイン2年ぶり安値",
-        "url": "https://news.yahoo.co.jp/articles/6017ecf4287ae3eeba8186639a56432e48a92d61",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-16": [
       {
+        "title": "ブロックチェーンドットコム、シンガポールのガルフ銀行と提携。米ドルを24時間即時精算",
+        "url": "https://news.yahoo.co.jp/articles/cf83b971ea2b3207c2525f39eac2488c487e1a4e",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "日本円建て暗号資産インデックス「NADAインデックス」の算出方法と運営体制を定めた規程類を公表",
         "url": "https://news.yahoo.co.jp/articles/443cf5886f61619ffc0284d04afa22b21c727b2c",
         "source": "Yahoo",
@@ -23367,12 +23373,6 @@
       {
         "title": "ステーブルコインで狙うインドネシア3億人市場、日本企業に求められる戦略とは",
         "url": "https://news.yahoo.co.jp/articles/cf81d99708e4a68c7f9a95f98fe906b7b1061752",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "米ＮＳＡと大手ＩＴ、ＡＩが暗号に脅威と警鐘 ビットコイン2年ぶり安値",
-        "url": "https://news.yahoo.co.jp/articles/6017ecf4287ae3eeba8186639a56432e48a92d61",
         "source": "Yahoo",
         "date": ""
       }
