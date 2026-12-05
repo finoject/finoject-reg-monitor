@@ -19,14 +19,31 @@ const FEED_OUT = path.join(__dirname, '..', 'reg-monitor-site', 'feed.xml');   /
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
 
 // fetch を試し、失敗したら curl にフォールバック（一部サイトはNode fetchが繋がらないため）
+//
+// ★最後に掴んだものを LAST_GET に残す（2026-12-06 追加）。
+//   curl へのフォールバックは 403 や遮断ページでも本文を返すため、例外にならない。
+//   そのまま parse すると0件になり、「取れていない」が「新着なし」に化ける。
+//   0件で打ち切ったときにこの中身をログへ出し、次の実行が自分で理由を語れるようにする。
+let LAST_GET = { url:'', status:0, via:'', len:0, head:'' };
 async function get(url){
   try {
     const r = await fetch(url, { headers:{ 'User-Agent':UA, 'Accept-Language':'ja,en;q=0.8' }, signal: AbortSignal.timeout(25000) });
+    LAST_GET = { url, status:r.status, via:'fetch', len:0, head:'' };
     if (!r.ok) throw new Error('HTTP ' + r.status);
-    return await r.text();
+    const text = await r.text();
+    LAST_GET.len = text.length;
+    LAST_GET.head = text.slice(0, 160).replace(/\s+/g, ' ');
+    return text;
   } catch (e) {
-    return execFileSync('curl', ['-sL','--max-time','30','-A',UA,'-H','Accept-Language: ja',url],
+    // -w で状態コードを本文の後ろに足して受け取る（-s のため stdout は本文＋印）
+    const MARK = '\n__HTTP_STATUS__';
+    const out = execFileSync('curl', ['-sL','--max-time','30','-A',UA,'-H','Accept-Language: ja','-w',MARK+'%{http_code}',url],
       { encoding:'utf8', maxBuffer: 50*1024*1024 });
+    const i = out.lastIndexOf(MARK);
+    const body = i >= 0 ? out.slice(0, i) : out;
+    const code = i >= 0 ? Number(out.slice(i + MARK.length).trim()) : 0;
+    LAST_GET = { url, status:code, via:'curl', len:body.length, head:body.slice(0, 160).replace(/\s+/g, ' ') };
+    return body;
   }
 }
 
@@ -379,7 +396,11 @@ const SITES = [
   { key:'jpx',   name:'日本取引所グループ', region:'japan', type:'rss-index', url:'https://www.jpx.co.jp/rss/index.html', excludeFeeds:['site-updates'] },  // サイト更新情報(ページ更新の保守通知=ノイズ)は除外
   { key:'jsda',  name:'日本証券業協会',    region:'japan', type:'html', url:'https://www.jsda.or.jp/shinchaku/index.html', fallbackFile:'jsda.html' },
   { key:'jvcea', name:'JVCEA',             region:'japan', type:'rss',  url:'https://jvcea.or.jp/feed/' },
-  { key:'jicpa', name:'日本公認会計士協会', region:'japan', type:'html', url:'https://jicpa.or.jp/news/information/' },
+  // ★HTMLの一覧ページ（/news/information/）は、GitHub Actions のランナーからだけ間欠的に0件になる。
+  //   2026-11-29〜12-06、健全性チェックがほぼ毎回これで落ちていた（母艦からは常に取れる）。
+  //   公式RSSは同じ「お知らせ」の37件を、題名・日付・リンクつきで返す（2026-12-06 実測で一致）。
+  //   取得が軽く、解析も parseRSS に寄せられるので、こちらを正とする。
+  { key:'jicpa', name:'日本公認会計士協会', region:'japan', type:'rss', url:'https://jicpa.or.jp/feed/sp_topics.xml' },
   // 警察庁 犯罪収益対策室（JAFIC）。犯収法・同施行規則の改正、犯罪収益移転危険度調査書（毎年11月）、FATF声明。
   // 作成主体が国家公安委員会でも掲載はここ。RSSは無いので新着情報のHTMLを解析する。
   { key:'npa',   name:'警察庁（JAFIC）',    region:'japan', type:'html', url:'https://www.npa.go.jp/sosikihanzai/jafic/index.htm' },
@@ -514,7 +535,13 @@ async function crawlSite(s){
         if (fromFallback){ subNote = '（ローカルの控えを読んだが0件）'; break; }
         const wait = RETRY_WAITS_MS[attempt - 1];
         // 打ち切り。0件のまま ok:true で返し、健全性チェック（crawl.yml ステップ11）に拾わせる
-        if (wait === undefined){ subNote = `（${attempt}回引いて0件）`; break; }
+        if (wait === undefined){
+          subNote = `（${attempt}回引いて0件）`;
+          // ★なぜ0件なのかを次の実行で分かるようにする（2026-12-06 追加）。
+          //   HTTPの状態・バイト数・本文の先頭が分かれば、遮断・空ページ・構造変更を切り分けられる。
+          console.error(`  ${s.name}: 0件で打ち切り。最後の取得＝${LAST_GET.via} / HTTP ${LAST_GET.status} / ${LAST_GET.len}バイト / 先頭「${LAST_GET.head}」`);
+          break;
+        }
         console.error(`  ${s.name}: 0件のため${wait/1000}秒待って再取得（${attempt}/${RETRY_WAITS_MS.length}回目）`);
         await sleep(wait);
       }
