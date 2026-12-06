@@ -385,6 +385,33 @@ async function fetchFedReg(s){
   });
 }
 
+// ---- ブラウザで描かれるページの取得 ----
+// MAS・SFC・FATF・Europol は、本文がJavaScriptで描かれるか、素のHTTPだと遮断される。
+// curl/fetch では空の器か403しか返らないので、本物のブラウザに描かせてからHTMLを取る。
+// 使うのは `render:true` を書いた巡回先だけ。毎時の巡回(crawl.yml)は触らない＝遅くならない。
+// ★2026-12-05 実測：FATFは curl 403 / ブラウザ 200。MAS・SFCは curl だと記事のリンクが0件。
+const UA_BROWSER = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 '
+  + '(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
+let _browser = null;
+function requirePlaywright(){
+  const tries = ['playwright', path.join(os.homedir(), 'Vault/ClaudeCode/finoject-site/node_modules/playwright')];
+  for (const t of tries){ try { return require(t); } catch(e){} }
+  throw new Error('playwright が見つかりません（reg-monitor で npm i playwright && npx playwright install chromium）');
+}
+async function getRendered(url){
+  const { chromium } = requirePlaywright();
+  if (!_browser) _browser = await chromium.launch();
+  const ctx = await _browser.newContext({ userAgent: UA_BROWSER, locale: 'en-US' });
+  const page = await ctx.newPage();
+  try {
+    await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 45000 });
+    await page.waitForTimeout(3500);          // 描画待ち。実測でMAS・SFCとも3秒あれば一覧が出る
+    return await page.content();
+  } finally { await ctx.close(); }
+}
+// ブラウザを開いたままだとNodeが終われない。週次の候補出しは最後にこれを呼ぶ。
+async function closeBrowser(){ if (_browser){ await _browser.close(); _browser = null; } }
+
 // 監視対象の全機関。1回の巡回でこの配列を全件ループ取得する（巡回は機関単位でなくワークフロー単位）。
 // → cron（crawl.yml: JST 8/11/14/17/20 の1日5回）は全機関共通。ここに機関を追加すれば自動的に同頻度で監視される。
 // 【恒久ルール】全組織を1日複数回巡回する。将来追加する組織もこの配列に足すだけで同頻度監視。頻度は減らさない。
@@ -429,6 +456,55 @@ const SITES = [
   //   シンガポール金融管理局（MAS）… 新着がJavaScriptで描かれる。https://www.mas.gov.sg/news
   //   香港証券先物委員会（SFC）… ナビと本文を見分けられる入れ物が無く、ナビのリンクを拾ってしまう。
   //                              https://www.sfc.hk/en/News-and-announcements/Policy-statements-and-announcements
+  // ===== 2026-12-05 追加。週次レポートの3項目（情報セキュリティ／リスク管理／金融犯罪）=====
+  // weeklyOnly:true ＝ 週次レポートの候補出し専用。法令ビューアのWatch（data.json・feed.xml）には出さない。
+  // render:true   ＝ 本文がJavaScriptで描かれるか素のHTTPだと遮断されるため、ブラウザに描かせてから取る。
+  // すべて2026-12-05に実測し、日付・表題・URLが取れることを確認した（件数は当日の実測値）。
+
+  // --- 情報セキュリティ（国内）---
+  { key:'jc3',    name:'JC3（日本サイバー犯罪対策センター）', region:'japan', type:'html', weeklyOnly:true,
+    url:'https://www.jc3.or.jp/topics/' },                                  // 12件
+  { key:'fisc',   name:'FISC（金融情報システムセンター）', region:'japan', type:'html', weeklyOnly:true,
+    url:'https://www.fisc.or.jp/' },                                        // 20件。安全対策基準の改訂はここ
+  { key:'jpcert', name:'JPCERT/CC',  region:'japan', type:'rss', weeklyOnly:true,
+    url:'https://www.jpcert.or.jp/rss/jpcert.rdf' },                        // 21件
+  { key:'ipa',    name:'IPA（情報処理推進機構）', region:'japan', type:'rss', weeklyOnly:true,
+    url:'https://www.ipa.go.jp/security/alert-rss.rdf' },                   // 30件
+
+  { key:'nisc',   name:'NISC（内閣サイバーセキュリティセンター）', region:'japan', type:'html', weeklyOnly:true, render:true,
+    url:'https://www.nisc.go.jp/news/index.html' },                        // 18件。素のHTTPだと0件
+
+  // --- 金融犯罪（国内）。警察庁（JAFIC）は上の npa で既に巡回している ---
+  { key:'sesc',   name:'証券取引等監視委員会', region:'japan', type:'html', weeklyOnly:true, render:true,
+    url:'https://www.fsa.go.jp/sesc/index.htm' },                          // 14件。課徴金納付命令の勧告はここ
+  { key:'zenginkyo', name:'全国銀行協会', region:'japan', type:'html', weeklyOnly:true,
+    url:'https://www.zenginkyo.or.jp/news/' },                              // 40件
+
+  // --- リスク管理・国際基準（海外）---
+  { key:'bis-bcbs', name:'バーゼル銀行監督委員会（BCBS）', region:'overseas', type:'rss', weeklyOnly:true,
+    url:'https://www.bis.org/doclist/all_pressrels.rss' },                  // BISの報道発表。直近4件中3件がBasel委員会
+  { key:'fsb',      name:'金融安定理事会（FSB）', region:'overseas', type:'rss', weeklyOnly:true,
+    url:'https://www.fsb.org/feed/' },                                      // 10件
+  // ★IOSCO は Cloudflare に遮断され、ブラウザでも 403（2026-12-05 実測）。経路を別途用意する。
+
+  // --- 金融犯罪・制裁（海外）---
+  { key:'ofac',    name:'米国財務省 外国資産管理室（OFAC）', region:'overseas', type:'html', weeklyOnly:true,
+    url:'https://ofac.treasury.gov/recent-actions' },                       // 11件
+  { key:'europol', name:'Europol', region:'overseas', type:'html', weeklyOnly:true, render:true,
+    url:'https://www.europol.europa.eu/media-press/newsroom' },             // 12件
+  { key:'cn-nfra', name:'国家金融監督管理総局（NFRA）', region:'overseas', type:'html', weeklyOnly:true, render:true,
+    url:'https://www.nfra.gov.cn/cn/view/pages/index/index.html' },        // 6件。素のHTTPだと一覧が描かれない
+  { key:'nca-uk',  name:'英国 国家犯罪対策庁（NCA）', region:'overseas', type:'rss', weeklyOnly:true,
+    url:'https://www.nationalcrimeagency.gov.uk/news?format=feed&type=rss' },  // 20件。ページ内に隠れていたRSS
+  { key:'fatf',    name:'金融活動作業部会（FATF）', region:'overseas', type:'html', weeklyOnly:true, render:true,
+    url:'https://www.fatf-gafi.org/en/publications.html' },                 // 27件。curlは403、ブラウザなら200
+
+  // --- これまで「取れない」として手作業に回していた2つ。ブラウザ経由で取れるようになった ---
+  { key:'sg-mas',  name:'シンガポール金融管理局（MAS）', region:'overseas', type:'html', weeklyOnly:true, render:true,
+    url:'https://www.mas.gov.sg/news' },                                    // 15件
+  { key:'hk-sfc',  name:'香港証券先物委員会（SFC）', region:'overseas', type:'html', weeklyOnly:true, render:true,
+    url:'https://www.sfc.hk/en/News-and-announcements/News/All-news' },     // 24件
+
   // 海外。規範の制定・改正(Rule / Proposed Rule)だけを、一次情報である官報から直接取る。AIの要約は経由しない。
   { key:'fedreg', name:'米国連邦官報', type:'fedreg', region:'overseas', url:'https://www.federalregister.gov/api/v1/documents.json',
     agencies:['financial-crimes-enforcement-network','securities-and-exchange-commission','commodity-futures-trading-commission',
@@ -445,7 +521,8 @@ if (UNTAGGED_SITES.length) {
   throw new Error('巡回先に region が書かれていません（japan か overseas を必ず書く）: '
     + UNTAGGED_SITES.map(s => s.key || s.name).join('、'));
 }
-const WATCH_SITES = SITES.filter(s => s.region === 'japan');
+// weeklyOnly は週次レポートの候補出し専用。法令ビューアのWatch（data.json・feed.xml）には出さない。
+const WATCH_SITES = SITES.filter(s => s.region === 'japan' && !s.weeklyOnly);
 
 // 既に data.json に溜まっている海外の項目も、毎回の巡回で取り除く（恒久クリーンアップ）。
 // region が入っていない古い記録に備えて、機関名でも照合する。
@@ -507,7 +584,7 @@ async function crawlSite(s){
       //   よって機関を限定せず「0件なら引き直す」で扱う（0件は他機関でも異常なので限定する理由がない）。
       for (let attempt = 1; attempt <= RETRY_WAITS_MS.length + 1; attempt++){
         let body, fromFallback = false;
-        try { body = await get(s.url); }
+        try { body = s.render ? await getRendered(s.url) : await get(s.url); }
         catch(err){
           // host環境(VPN等)で取得できない場合のローカルフォールバック（クラウド実行では不要）
           if (s.fallbackFile && fs.existsSync(path.join(__dirname, s.fallbackFile))){
@@ -957,4 +1034,4 @@ if (require.main === module) main();
 
 // RETRY_WAITS_MS はテストが待ち時間を詰めるために公開する（配列の中身を差し替えて使う）。
 // 本番で書き換えないこと。
-module.exports = { ymdJst, ymdUtc, isoFromRSSDate, isNoise, isRegulatoryContext, titleClean, findDate, abs, parseRSS, parseHTML, parseFSA, discoverFsaMenus, fetchFedReg, SITES, WATCH_SITES, isOverseasItem, crawlSite, RETRY_WAITS_MS };
+module.exports = { closeBrowser, ymdJst, ymdUtc, isoFromRSSDate, isNoise, isRegulatoryContext, titleClean, findDate, abs, parseRSS, parseHTML, parseFSA, discoverFsaMenus, fetchFedReg, SITES, WATCH_SITES, isOverseasItem, crawlSite, RETRY_WAITS_MS };
