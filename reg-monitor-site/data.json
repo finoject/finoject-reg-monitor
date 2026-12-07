@@ -1,6 +1,52 @@
 {
-  "generatedAt": "2026-12-07T03:49:33.976Z",
+  "generatedAt": "2026-12-07T05:36:17.293Z",
   "items": [
+    {
+      "agency": "日本銀行",
+      "title": "消費活動指数",
+      "url": "https://www.boj.or.jp/research/research_data/cai/index.htm",
+      "date": "2026-12-07",
+      "detectedAt": "2026-12-07T05:36:17.293Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "日本銀行は消費活動指数を毎月第5営業日14:00に公表し、2026年4月に2020年基準への改定に伴う見直しを実施、名目値・実質値、旅行収支調整の有無など複数系列を提供している。",
+        "個人消費動向の把握が必要な政策当局・分析担当者は、財・サービス販売統計を基礎とした月次・四半期の消費活動指数（耐久財8.6%、非耐久財44.3%、サービス47.1%）を活用し景気判断に活かすべき。",
+        "季節調整はX-12-ARIMA使用で毎年4月頃全期間データで替え実施、ARIMA次数は原則automdlで選択、曜日・祝日・異常値調整はAICベースで判定（2026年5月時点スペック適用）。"
+      ],
+      "aiSumV": 3,
+      "updated": true,
+      "enriched": "2026-12-07T05:36:22.258Z"
+    },
+    {
+      "agency": "日本公認会計士協会",
+      "title": "委託研究「日本の監査実務の質を確保・向上させる新たな方法の探求の研究に関する共同研究」の成果物（２回目）の受領について",
+      "url": "https://jicpa.or.jp/news/information/2026/20261207cjq.html",
+      "date": "2026-12-07",
+      "region": "japan",
+      "detectedAt": "2026-12-07T05:36:17.293Z",
+      "lawrefs": [
+        {
+          "id": "323AC0000000025",
+          "art": null,
+          "kind": "改正",
+          "label": "金融商品取引法"
+        },
+        {
+          "id": "417AC0000000086",
+          "art": null,
+          "kind": "改正",
+          "label": "会社法"
+        }
+      ],
+      "enriched": "2026-12-07T05:36:25.519Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "日本公認会計士協会が青山学院大学研究チームから受領した報告書「監査の努力は報われているか？－監査時間データでみる三つの環境変化」は、監査人交代・四半期レビュー任意化・IFRS適用が監査時間と監査報酬の関係に与える影響を分析し、監査人交代初年度は交代企業で監査時間が多いのに報酬単価が低く、IFRS適用では同率増加することを実証したもの。",
+        "監査事務所および監査従事者は、監査契約が競争的に配分される場面で監査努力と報酬の乖離が生じやすいことを認識し、必要な監査時間確保と報酬設定の整合性を図る必要があり、同報告書の監査時間分析結果が監査品質向上の示唆として活用される。",
+        "本報告書は2026年10月30日に完成し、監査品質向上のための研究成果物として提供されており、法定監査従事者の必須研修科目「監査の品質及び不正リスク対応」研修教材（教材コードW030003、5単位）として指定されている。"
+      ],
+      "aiSumV": 3
+    },
     {
       "agency": "日本取引所グループ",
       "title": "[東証]新規上場の承認取消し（プライム市場）：（株）WHI Holdings",
@@ -3926,22 +3972,6 @@
         "拡大幅は東証の自主規制に基づき11月10日から適用され、ストップ高安以外での売買成立翌営業日から通常幅に戻る。"
       ],
       "aiSumV": 3
-    },
-    {
-      "agency": "日本銀行",
-      "title": "消費活動指数",
-      "url": "https://www.boj.or.jp/research/research_data/cai/index.htm",
-      "date": "2026-11-09",
-      "detectedAt": "2026-11-09T05:54:12.440Z",
-      "enrichV": 2,
-      "aiSummary": [
-        "日本銀行は消費活動指数を毎月第5営業日14:00に公表し、2026年4月に2020年基準への改定に伴う見直しを実施、名目値・実質値、旅行収支調整の有無など複数系列を提供している。",
-        "個人消費動向の把握が必要な政策当局・分析担当者は、財・サービス販売統計を基礎とした月次・四半期の消費活動指数（耐久財8.6%、非耐久財44.3%、サービス47.1%）を活用し景気判断に活かすべき。",
-        "季節調整はX-12-ARIMA使用で毎年4月頃全期間データで替え実施、ARIMA次数は原則automdlで選択、曜日・祝日・異常値調整はAICベースで判定（2026年5月時点スペック適用）。"
-      ],
-      "aiSumV": 3,
-      "updated": true,
-      "enriched": "2026-11-09T05:54:18.173Z"
     },
     {
       "agency": "日本公認会計士協会",
@@ -23504,6 +23534,12 @@
     ],
     "429M60000002007": [
       {
+        "title": "ビットコイン、4万ドルへ急落 暗号技術FUD連鎖で耐量子対応が始動？【楽天ウォレットDaily Report】",
+        "url": "https://news.yahoo.co.jp/articles/189dc7fb6a24a1bb689205f192e6ef5200071176",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "ビットコインに新たな危機? AI・量子コンピューターは暗号技術を破るのか",
         "url": "https://news.yahoo.co.jp/articles/f991be97d15d35584b09885fa96b7c1aaff80958",
         "source": "Yahoo",
@@ -23530,18 +23566,18 @@
       {
         "title": "【2027年相場展望】ビットコイン予想：2027年の後半には8万5000ドル前後への回復を試す展開に【マネックス証券】",
         "url": "https://news.yahoo.co.jp/articles/ff8e29e062bd1d75b9a2bd78713508933d249298",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ブロックチェーンドットコム、シンガポールのガルフ銀行と提携。米ドルを24時間即時精算",
-        "url": "https://news.yahoo.co.jp/articles/cf83b971ea2b3207c2525f39eac2488c487e1a4e",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-16": [
       {
+        "title": "ビットコイン、4万ドルへ急落 暗号技術FUD連鎖で耐量子対応が始動？【楽天ウォレットDaily Report】",
+        "url": "https://news.yahoo.co.jp/articles/189dc7fb6a24a1bb689205f192e6ef5200071176",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "ビットコインに新たな危機? AI・量子コンピューターは暗号技術を破るのか",
         "url": "https://news.yahoo.co.jp/articles/f991be97d15d35584b09885fa96b7c1aaff80958",
         "source": "Yahoo",
@@ -23568,12 +23604,6 @@
       {
         "title": "【2027年相場展望】ビットコイン予想：2027年の後半には8万5000ドル前後への回復を試す展開に【マネックス証券】",
         "url": "https://news.yahoo.co.jp/articles/ff8e29e062bd1d75b9a2bd78713508933d249298",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ブロックチェーンドットコム、シンガポールのガルフ銀行と提携。米ドルを24時間即時精算",
-        "url": "https://news.yahoo.co.jp/articles/cf83b971ea2b3207c2525f39eac2488c487e1a4e",
         "source": "Yahoo",
         "date": ""
       }
@@ -23696,6 +23726,12 @@
     ],
     "505M60000002048": [
       {
+        "title": "BIS、米国外のステーブルコイン需要がドル高・米短期国債利回り低下の要因と分析",
+        "url": "https://news.yahoo.co.jp/articles/78d32d9fb5d0637eca50cfbc2277ae1aa61c1aea",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "ステーブルコイン、露2市場で開始日に成約なし＝報道",
         "url": "https://news.yahoo.co.jp/articles/2f2871765144f56227df7b0b6f19b4830b1aa9db",
         "source": "Yahoo",
@@ -23722,18 +23758,18 @@
       {
         "title": "日本円ステーブルコインJPYC、償還上限1回100万円に変更",
         "url": "https://news.yahoo.co.jp/articles/33a2916408dae89dddecba53c119e5f0214d3fa3",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "カイアとマイナウォレット、自治体の給付金・地域通貨にステーブルコイン活用を検討",
-        "url": "https://news.yahoo.co.jp/articles/84cfa64f89b50b89befb7645603530d7929c3dee",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-17": [
       {
+        "title": "BIS、米国外のステーブルコイン需要がドル高・米短期国債利回り低下の要因と分析",
+        "url": "https://news.yahoo.co.jp/articles/78d32d9fb5d0637eca50cfbc2277ae1aa61c1aea",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "ステーブルコイン、露2市場で開始日に成約なし＝報道",
         "url": "https://news.yahoo.co.jp/articles/2f2871765144f56227df7b0b6f19b4830b1aa9db",
         "source": "Yahoo",
@@ -23760,12 +23796,6 @@
       {
         "title": "日本円ステーブルコインJPYC、償還上限1回100万円に変更",
         "url": "https://news.yahoo.co.jp/articles/33a2916408dae89dddecba53c119e5f0214d3fa3",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "カイアとマイナウォレット、自治体の給付金・地域通貨にステーブルコイン活用を検討",
-        "url": "https://news.yahoo.co.jp/articles/84cfa64f89b50b89befb7645603530d7929c3dee",
         "source": "Yahoo",
         "date": ""
       }
@@ -24340,6 +24370,12 @@
     ],
     "415AC0000000057": [
       {
+        "title": "韓国・公訴庁で約1万4000人の個人情報流出",
+        "url": "https://news.yahoo.co.jp/articles/9359b0a424359f9c8ff16b1e1275719c273c7bd6",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "外部サービスからの漏えい急増 サイバー攻撃、11月は全体の2割に 集積情報狙い撃ち・民間調査",
         "url": "https://news.yahoo.co.jp/articles/7b1cb9ab3aabee4a36fea7450e0f98e0310a593a",
         "source": "Yahoo",
@@ -24366,18 +24402,18 @@
       {
         "title": "0:44不正アクセスで医療的ケア児等支援センターの個人情報流出か 香川県",
         "url": "https://news.yahoo.co.jp/articles/8bf58d9e577a46f1308137467d72b82e7965d1dc",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "不倫相手の相談履歴を不正照会 容疑で滋賀県警本部の男性職員を書類送検 不同意性交疑いも 不倫していた女性の相談履歴を不正に照会したなどとして、滋賀県警は3日までに、個人情報保護法違反と不同意性交の疑いで、県警本部の50代男性職員を書類送検した。1",
-        "url": "https://news.yahoo.co.jp/articles/ff917d7b0493e2f4549308be424415ab74bf6e27",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "415CO0000000507": [
       {
+        "title": "韓国・公訴庁で約1万4000人の個人情報流出",
+        "url": "https://news.yahoo.co.jp/articles/9359b0a424359f9c8ff16b1e1275719c273c7bd6",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "外部サービスからの漏えい急増 サイバー攻撃、11月は全体の2割に 集積情報狙い撃ち・民間調査",
         "url": "https://news.yahoo.co.jp/articles/7b1cb9ab3aabee4a36fea7450e0f98e0310a593a",
         "source": "Yahoo",
@@ -24404,18 +24440,18 @@
       {
         "title": "0:44不正アクセスで医療的ケア児等支援センターの個人情報流出か 香川県",
         "url": "https://news.yahoo.co.jp/articles/8bf58d9e577a46f1308137467d72b82e7965d1dc",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "不倫相手の相談履歴を不正照会 容疑で滋賀県警本部の男性職員を書類送検 不同意性交疑いも 不倫していた女性の相談履歴を不正に照会したなどとして、滋賀県警は3日までに、個人情報保護法違反と不同意性交の疑いで、県警本部の50代男性職員を書類送検した。1",
-        "url": "https://news.yahoo.co.jp/articles/ff917d7b0493e2f4549308be424415ab74bf6e27",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "428M60020000003": [
       {
+        "title": "韓国・公訴庁で約1万4000人の個人情報流出",
+        "url": "https://news.yahoo.co.jp/articles/9359b0a424359f9c8ff16b1e1275719c273c7bd6",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "外部サービスからの漏えい急増 サイバー攻撃、11月は全体の2割に 集積情報狙い撃ち・民間調査",
         "url": "https://news.yahoo.co.jp/articles/7b1cb9ab3aabee4a36fea7450e0f98e0310a593a",
         "source": "Yahoo",
@@ -24442,12 +24478,6 @@
       {
         "title": "0:44不正アクセスで医療的ケア児等支援センターの個人情報流出か 香川県",
         "url": "https://news.yahoo.co.jp/articles/8bf58d9e577a46f1308137467d72b82e7965d1dc",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "不倫相手の相談履歴を不正照会 容疑で滋賀県警本部の男性職員を書類送検 不同意性交疑いも 不倫していた女性の相談履歴を不正に照会したなどとして、滋賀県警は3日までに、個人情報保護法違反と不同意性交の疑いで、県警本部の50代男性職員を書類送検した。1",
-        "url": "https://news.yahoo.co.jp/articles/ff917d7b0493e2f4549308be424415ab74bf6e27",
         "source": "Yahoo",
         "date": ""
       }
