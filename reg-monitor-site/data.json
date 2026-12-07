@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-07T02:16:19.322Z",
+  "generatedAt": "2026-12-07T03:49:33.976Z",
   "items": [
+    {
+      "agency": "日本取引所グループ",
+      "title": "[東証]新規上場の承認取消し（プライム市場）：（株）WHI Holdings",
+      "url": "https://www.jpx.co.jp/news/1021/20261207-12.html",
+      "date": "2026-12-07",
+      "region": "japan",
+      "detectedAt": "2026-12-07T03:49:33.976Z",
+      "enriched": "2026-12-07T03:50:02.405Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "東京証券取引所が（株）WHI Holdingsのプライム市場への新規上場承認を、同社の申出に基づいて取り消した。",
+        "（株）WHI Holdingsが上場承認取消しを申し出て、東証がこれを受けて承認を取り消す手続を実行した。",
+        "2026年12月7日付で東証が新規上場承認の取消し決定を公表し、プライム市場上場規則に基づく上場承認の取消し手続が適用された。"
+      ],
+      "aiSumV": 3
+    },
     {
       "agency": "日本取引所グループ",
       "title": "プラザホールディングス（7502）",
@@ -23488,6 +23504,12 @@
     ],
     "429M60000002007": [
       {
+        "title": "ビットコインに新たな危機? AI・量子コンピューターは暗号技術を破るのか",
+        "url": "https://news.yahoo.co.jp/articles/f991be97d15d35584b09885fa96b7c1aaff80958",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "トランプ・メディア、暗号資産巡りマージンコール受ける＝関係筋",
         "url": "https://news.yahoo.co.jp/articles/e6300d851b6e96f2112816397709421ea2f008f4",
         "source": "Yahoo",
@@ -23514,18 +23536,18 @@
       {
         "title": "ブロックチェーンドットコム、シンガポールのガルフ銀行と提携。米ドルを24時間即時精算",
         "url": "https://news.yahoo.co.jp/articles/cf83b971ea2b3207c2525f39eac2488c487e1a4e",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "日本円建て暗号資産インデックス「NADAインデックス」の算出方法と運営体制を定めた規程類を公表",
-        "url": "https://news.yahoo.co.jp/articles/443cf5886f61619ffc0284d04afa22b21c727b2c",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-16": [
       {
+        "title": "ビットコインに新たな危機? AI・量子コンピューターは暗号技術を破るのか",
+        "url": "https://news.yahoo.co.jp/articles/f991be97d15d35584b09885fa96b7c1aaff80958",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "トランプ・メディア、暗号資産巡りマージンコール受ける＝関係筋",
         "url": "https://news.yahoo.co.jp/articles/e6300d851b6e96f2112816397709421ea2f008f4",
         "source": "Yahoo",
@@ -23552,12 +23574,6 @@
       {
         "title": "ブロックチェーンドットコム、シンガポールのガルフ銀行と提携。米ドルを24時間即時精算",
         "url": "https://news.yahoo.co.jp/articles/cf83b971ea2b3207c2525f39eac2488c487e1a4e",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "日本円建て暗号資産インデックス「NADAインデックス」の算出方法と運営体制を定めた規程類を公表",
-        "url": "https://news.yahoo.co.jp/articles/443cf5886f61619ffc0284d04afa22b21c727b2c",
         "source": "Yahoo",
         "date": ""
       }
