@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-07T08:57:56.513Z",
+  "generatedAt": "2026-12-07T09:44:40.521Z",
   "items": [
+    {
+      "agency": "日本取引所グループ",
+      "title": "[東証]第3回「グロース市場の発展に向けた検討会」の開催について",
+      "url": "https://www.jpx.co.jp/corporate/news/news-releases/1020/20261207-01.html",
+      "date": "2026-12-07",
+      "region": "japan",
+      "detectedAt": "2026-12-07T09:44:40.521Z",
+      "enriched": "2026-12-07T09:45:10.999Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "東京証券取引所が2026年12月7日にグロース市場の発展に向けた検討会（第3回）を開催し、当日資料を公表した。",
+        "グロース市場に関心を持つ上場企業・市場参加者は、東証上場部企画グループが提供する検討会資料等を確認し、市場発展に向けた動向を把握する必要がある。",
+        "詳細資料は東証のグロース市場の発展に向けた検討会ページで公開されており、問合せは上場部企画グループ（電話03-3666-0141）まで。"
+      ],
+      "aiSumV": 3
+    },
     {
       "agency": "日本取引所グループ",
       "title": "[東証]新規上場の承認（TOKYO PRO Market）：（株）ＭＡＣオフィス",
@@ -24418,6 +24434,12 @@
     ],
     "415AC0000000057": [
       {
+        "title": "【速報】不倫相手の相談履歴不正照会疑いの滋賀県警元職員、不起訴処分 大津地検は理由明かさず 大津地検は7日までに、不倫相手の女性の相談履歴を不正に照会したなどとして、個人情報保護法違反と不同意性交の疑いで書類送検された滋賀県警元職員の50代男性=依",
+        "url": "https://news.yahoo.co.jp/articles/03f5b603a2fff062df7a9ff306a1d1ee4bc370fb",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "韓国・公訴庁で約1万4000人の個人情報流出",
         "url": "https://news.yahoo.co.jp/articles/9359b0a424359f9c8ff16b1e1275719c273c7bd6",
         "source": "Yahoo",
@@ -24444,18 +24466,18 @@
       {
         "title": "1:31県警が回収した旧免許証を不正流用「個人情報保護法抵触の可能性」警察庁と連携し調査へ《長崎》",
         "url": "https://news.yahoo.co.jp/articles/28745005d6482b716b4d6e269ef6a3ad90754313",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "0:44不正アクセスで医療的ケア児等支援センターの個人情報流出か 香川県",
-        "url": "https://news.yahoo.co.jp/articles/8bf58d9e577a46f1308137467d72b82e7965d1dc",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "415CO0000000507": [
       {
+        "title": "【速報】不倫相手の相談履歴不正照会疑いの滋賀県警元職員、不起訴処分 大津地検は理由明かさず 大津地検は7日までに、不倫相手の女性の相談履歴を不正に照会したなどとして、個人情報保護法違反と不同意性交の疑いで書類送検された滋賀県警元職員の50代男性=依",
+        "url": "https://news.yahoo.co.jp/articles/03f5b603a2fff062df7a9ff306a1d1ee4bc370fb",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "韓国・公訴庁で約1万4000人の個人情報流出",
         "url": "https://news.yahoo.co.jp/articles/9359b0a424359f9c8ff16b1e1275719c273c7bd6",
         "source": "Yahoo",
@@ -24482,18 +24504,18 @@
       {
         "title": "1:31県警が回収した旧免許証を不正流用「個人情報保護法抵触の可能性」警察庁と連携し調査へ《長崎》",
         "url": "https://news.yahoo.co.jp/articles/28745005d6482b716b4d6e269ef6a3ad90754313",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "0:44不正アクセスで医療的ケア児等支援センターの個人情報流出か 香川県",
-        "url": "https://news.yahoo.co.jp/articles/8bf58d9e577a46f1308137467d72b82e7965d1dc",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "428M60020000003": [
       {
+        "title": "【速報】不倫相手の相談履歴不正照会疑いの滋賀県警元職員、不起訴処分 大津地検は理由明かさず 大津地検は7日までに、不倫相手の女性の相談履歴を不正に照会したなどとして、個人情報保護法違反と不同意性交の疑いで書類送検された滋賀県警元職員の50代男性=依",
+        "url": "https://news.yahoo.co.jp/articles/03f5b603a2fff062df7a9ff306a1d1ee4bc370fb",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "韓国・公訴庁で約1万4000人の個人情報流出",
         "url": "https://news.yahoo.co.jp/articles/9359b0a424359f9c8ff16b1e1275719c273c7bd6",
         "source": "Yahoo",
@@ -24520,12 +24542,6 @@
       {
         "title": "1:31県警が回収した旧免許証を不正流用「個人情報保護法抵触の可能性」警察庁と連携し調査へ《長崎》",
         "url": "https://news.yahoo.co.jp/articles/28745005d6482b716b4d6e269ef6a3ad90754313",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "0:44不正アクセスで医療的ケア児等支援センターの個人情報流出か 香川県",
-        "url": "https://news.yahoo.co.jp/articles/8bf58d9e577a46f1308137467d72b82e7965d1dc",
         "source": "Yahoo",
         "date": ""
       }
