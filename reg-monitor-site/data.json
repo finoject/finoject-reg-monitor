@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-08T09:29:30.108Z",
+  "generatedAt": "2026-12-08T11:02:43.538Z",
   "items": [
+    {
+      "agency": "金融庁",
+      "title": "「自己資本比率規制（第１の柱・第３の柱）に関する告示の一部改正（案）」の公表",
+      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261208.html",
+      "date": "2026-12-08",
+      "region": "japan",
+      "detectedAt": "2026-12-08T11:02:43.538Z",
+      "lawrefs": [
+        {
+          "id": "357M50000040010",
+          "art": "第19条の2",
+          "kind": "改正",
+          "label": "銀行法施行規則 第19条の2"
+        },
+        {
+          "id": "356AC0000000059",
+          "art": "第14条の2",
+          "kind": "改正",
+          "label": "銀行法 第14条の2"
+        },
+        {
+          "id": "356AC0000000059",
+          "art": "第52条の25",
+          "kind": "改正",
+          "label": "銀行法 第52条の25"
+        }
+      ],
+      "enriched": "2026-12-08T11:03:15.487Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "バーゼル銀行監督委員会のCAP50(Prudent Valuation Guidance)を導入し、国際統一基準行のうち対象ポジション額が一定閾値を上回る先に対し、金融商品の時価評価ガバナンス・評価手法・モデル管理・独立価格検証の体制整備を求める。銀行法第14条の2に基づく告示改正。",
+        "時価評価額に重要な不確実性が認められる場合、健全性観点から必要な規制上評価調整を認識し、その額をCET1資本から控除することを対象行に求める。銀行・銀行持株会社のほか信用金庫連合会等国際統一基準業態も同様改正対象。",
+        "パブリックコメント期間は令和9年1月8日15時00分(必着)まで。改正案は別紙1～6に記載(銀行法第14条の2・第52条の25及び銀行法施行規則第19条の2に基づく告示改正)で、金融庁銀行・証券監督局へ郵便またはe-Govで意見提出。"
+      ],
+      "aiSumV": 3
+    },
     {
       "agency": "日本取引所グループ",
       "title": "[東証]第2回「更なる少額投資の実現に向けた制度・実務ワーキング・グループ」の開催について",
@@ -24647,6 +24683,18 @@
     ],
     "415AC0000000057": [
       {
+        "title": "3:55回収免許証の不正流用 大分県警本部長が謝罪、実態調査へ 弁護士「個人情報保護法違反の可能性高い」",
+        "url": "https://news.yahoo.co.jp/articles/a56f2559f4ca5511189ebea57279cb24e2f14622",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "1:12古い運転免許証を警備部門に引き渡し 長崎県警が県議会で経緯説明 個人情報は消去へ",
+        "url": "https://news.yahoo.co.jp/articles/7a29ca7b87ddcd2fb3bceef278209b2779cec0d3",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "「カルテ」情報流出の影響拡大、２億件超す可能性",
         "url": "https://news.yahoo.co.jp/articles/13030b17b93cd235718f35abc05f179215af5da3",
         "source": "Yahoo",
@@ -24667,24 +24715,24 @@
       {
         "title": "韓国・公訴庁で約1万4000人の個人情報流出",
         "url": "https://news.yahoo.co.jp/articles/9359b0a424359f9c8ff16b1e1275719c273c7bd6",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "外部サービスからの漏えい急増 サイバー攻撃、11月は全体の2割に 集積情報狙い撃ち・民間調査",
-        "url": "https://news.yahoo.co.jp/articles/7b1cb9ab3aabee4a36fea7450e0f98e0310a593a",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "静岡県警でも回収免許証の不適切な利用 顔写真の収集などに使用 「個人情報保護法に抵触する可能性が高い行為」",
-        "url": "https://news.yahoo.co.jp/articles/e962da5cce656a8d0c0f3182a87886dfe3a954c1",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "415CO0000000507": [
       {
+        "title": "3:55回収免許証の不正流用 大分県警本部長が謝罪、実態調査へ 弁護士「個人情報保護法違反の可能性高い」",
+        "url": "https://news.yahoo.co.jp/articles/a56f2559f4ca5511189ebea57279cb24e2f14622",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "1:12古い運転免許証を警備部門に引き渡し 長崎県警が県議会で経緯説明 個人情報は消去へ",
+        "url": "https://news.yahoo.co.jp/articles/7a29ca7b87ddcd2fb3bceef278209b2779cec0d3",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "「カルテ」情報流出の影響拡大、２億件超す可能性",
         "url": "https://news.yahoo.co.jp/articles/13030b17b93cd235718f35abc05f179215af5da3",
         "source": "Yahoo",
@@ -24705,24 +24753,24 @@
       {
         "title": "韓国・公訴庁で約1万4000人の個人情報流出",
         "url": "https://news.yahoo.co.jp/articles/9359b0a424359f9c8ff16b1e1275719c273c7bd6",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "外部サービスからの漏えい急増 サイバー攻撃、11月は全体の2割に 集積情報狙い撃ち・民間調査",
-        "url": "https://news.yahoo.co.jp/articles/7b1cb9ab3aabee4a36fea7450e0f98e0310a593a",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "静岡県警でも回収免許証の不適切な利用 顔写真の収集などに使用 「個人情報保護法に抵触する可能性が高い行為」",
-        "url": "https://news.yahoo.co.jp/articles/e962da5cce656a8d0c0f3182a87886dfe3a954c1",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "428M60020000003": [
       {
+        "title": "3:55回収免許証の不正流用 大分県警本部長が謝罪、実態調査へ 弁護士「個人情報保護法違反の可能性高い」",
+        "url": "https://news.yahoo.co.jp/articles/a56f2559f4ca5511189ebea57279cb24e2f14622",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "1:12古い運転免許証を警備部門に引き渡し 長崎県警が県議会で経緯説明 個人情報は消去へ",
+        "url": "https://news.yahoo.co.jp/articles/7a29ca7b87ddcd2fb3bceef278209b2779cec0d3",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "「カルテ」情報流出の影響拡大、２億件超す可能性",
         "url": "https://news.yahoo.co.jp/articles/13030b17b93cd235718f35abc05f179215af5da3",
         "source": "Yahoo",
@@ -24743,18 +24791,6 @@
       {
         "title": "韓国・公訴庁で約1万4000人の個人情報流出",
         "url": "https://news.yahoo.co.jp/articles/9359b0a424359f9c8ff16b1e1275719c273c7bd6",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "外部サービスからの漏えい急増 サイバー攻撃、11月は全体の2割に 集積情報狙い撃ち・民間調査",
-        "url": "https://news.yahoo.co.jp/articles/7b1cb9ab3aabee4a36fea7450e0f98e0310a593a",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "静岡県警でも回収免許証の不適切な利用 顔写真の収集などに使用 「個人情報保護法に抵触する可能性が高い行為」",
-        "url": "https://news.yahoo.co.jp/articles/e962da5cce656a8d0c0f3182a87886dfe3a954c1",
         "source": "Yahoo",
         "date": ""
       }
