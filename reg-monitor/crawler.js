@@ -137,7 +137,15 @@ const ymdJst = d => new Date(d.getTime() + JST_OFFSET_MS).toISOString().slice(0,
 const ymdUtc = d => d.toISOString().slice(0, 10);
 // 海外のRSSをJSTの暦日に落とすと、現地の日付より1日進む（EBAのpubDateは16:00 UTC）。
 // 国内はJST、海外はUTCのまま。機関ごとに utc:true を指定する。
-function isoFromRSSDate(s, utc){ if(!s) return null; const d=new Date(s); return !isNaN(d)?(utc?ymdUtc(d):ymdJst(d)):findDate(s); }
+// 金融庁のRSSは pubDate の時間帯を「JST」と綴る（例: Mon, 07 Dec 2026 17:00:00 JST）。
+// JavaScript の Date は JST を解釈できず Invalid Date になり、findDate にも英字の月名の
+// 受け皿が無いため日付なしで落ちる＝必須項目フィルタで全件消える（0件＝「新着なし」に化ける）。
+// 数値のオフセットに直してから渡す。他機関のRFC822日付（+0900 / GMT 等）は素通りする。
+function isoFromRSSDate(s, utc){
+  if(!s) return null;
+  const d = new Date(String(s).replace(/\bJST\b/i, '+0900'));
+  return !isNaN(d)?(utc?ymdUtc(d):ymdJst(d)):findDate(s);
+}
 function clean(s){
   return (s||'').replace(/<!\[CDATA\[|\]\]>/g,'').replace(/<[^>]+>/g,'')
     .replace(/&nbsp;/g,' ').replace(/&#(\d+);/g,(_,n)=>String.fromCharCode(+n))
@@ -190,6 +198,8 @@ const NOISE_STRONG = [
   /自己株式|株主優待|決算短信|業績予想/,   // 同上（「会社法に基づく自己株式の取得状況を更新しました」等）
   /^警察庁トップページ$/,        // パンくずのリンク。近傍に新着欄の日付があるため項目として拾われる
   /^【.+】（https?:\/\//,         // 本文中の参照リンク（「【フィッシング対策】（https://…）」）。公表物ではない
+  /職員を募集しています/,         // 金融庁RSSの分類「採用」。規制の公表ではない
+  /^採用,/,                       // 同上（分類の接頭辞を落とす前に当たった場合の受け）
 ];
 const REGULATORY_DOC = /府令|政令|省令|告示|ガイドライン|監督指針|事務ガイドライン|パブリックコメント|意見募集|報告徴求|行政処分|業務改善命令|自主規制規則/;
 function isRegulatoryContext(t){
@@ -208,7 +218,10 @@ function parseRSS(xml, agency, base, opts){
   const items=[];
   const blocks = xml.split(/<item[\s>]/i).slice(1).concat(xml.split(/<entry[\s>]/i).slice(1));
   for(const b of blocks){
-    const title = clean((b.match(/<title[^>]*>([\s\S]*?)<\/title>/i)||[])[1]);
+    let title = clean((b.match(/<title[^>]*>([\s\S]*?)<\/title>/i)||[])[1]);
+    // 金融庁のRSSは題名の頭に分類を「国際関係,」「採用,」の形で付ける。
+    // 機関名は別の欄に入るので、この接頭辞は落とす。足した機関だけに効かせる（既存機関の題名は変えない）。
+    if (opts && opts.stripCategory) title = title.replace(/^[^\s,、]{2,8},\s*/, '');
     let link = (b.match(/<link[^>]*>([\s\S]*?)<\/link>/i)||[])[1];
     if(!link){ const lm=b.match(/<link[^>]*href="([^"]+)"/i); if(lm) link=lm[1]; }
     const dateRaw = (b.match(/<pubDate>([\s\S]*?)<\/pubDate>/i)||b.match(/<dc:date>([\s\S]*?)<\/dc:date>/i)||b.match(/<updated>([\s\S]*?)<\/updated>/i)||[])[1];
@@ -418,6 +431,15 @@ async function closeBrowser(){ if (_browser){ await _browser.close(); _browser =
 const SITES = [
   // url は報道発表のハブ。実際の一覧は discoverFsaMenus が見つける年度別メニュー(rN_news_menu.html)から取る
   { key:'fsa',   name:'金融庁',            region:'japan', type:'fsa',  url:'https://www.fsa.go.jp/news/index.html' },
+  // ★金融庁の公式RSS。報道発表(/news/)だけを見る parseFSA の取りこぼしを塞ぐために足した（2026-12-08）。
+  //   金融庁はメールマガジンを出しておらず、一次配信はこのRSSとXだけ。
+  //   parseFSA は URL に `/news/` を含むものしか採らないため、審議会(/singi/)・政策(/policy/)・
+  //   国際関係(/inter/)・意見交換会の論点(/common/)・相談室(/soudan/)が丸ごと落ちていた。
+  //   RSSは公表日時を本文に持つので、URLの8桁から日付を推測して生じる1年ズレも起きない。
+  //   直近15件しか載らないため、巡回の間隔が5日を超えると取りこぼす（いまは毎時なので足りる）。
+  //   同じURLは byUrl で突き合わせるので parseFSA と二重には出ない。name を揃えてあるのはそのため。
+  { key:'fsa-rss', name:'金融庁',            region:'japan', type:'rss',  stripCategory:true,
+    url:'https://www.fsa.go.jp/fsaNewsListAll_rss2.xml' },
   { key:'boj',   name:'日本銀行',          region:'japan', type:'rss',  url:'https://www.boj.or.jp/rss/whatsnew.xml' },
   // JPXは「RSS一覧」ページ(ハブ)を指定。マーケットニュース/JPXニュース/売買停止(株式)/売買停止(先物・オプション)/注意喚起/サイト更新情報 の全子RSSを毎回自動発見して巡回する。
   { key:'jpx',   name:'日本取引所グループ', region:'japan', type:'rss-index', url:'https://www.jpx.co.jp/rss/index.html', excludeFeeds:['site-updates'] },  // サイト更新情報(ページ更新の保守通知=ノイズ)は除外
