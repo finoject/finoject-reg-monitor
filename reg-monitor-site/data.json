@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-08T22:26:35.619Z",
+  "generatedAt": "2026-12-09T00:03:11.795Z",
   "items": [
+    {
+      "agency": "日本銀行",
+      "title": "マネーストック（11月）",
+      "url": "https://www.boj.or.jp/statistics/money/ms/ms2611.pdf",
+      "date": "2026-12-09",
+      "region": "japan",
+      "detectedAt": "2026-12-09T00:03:11.795Z",
+      "enriched": "2026-12-09T00:03:43.053Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "2026年11月のM2前年比伸び率は1.5%（季調済前月比年率0.2%）、M3は0.7%（同-0.3%）で、前月比で両指標とも伸び率が低下した。",
+        "日本銀行が毎月公表するマネーストック統計の一環として、金融機関・事業法人・家計等の資金需給状況を把握する必要がある場合、本統計を参照する。",
+        "本統計は日本銀行調査統計局が毎月速報値を公表しており、2026年11月分は12月9日8時50分に対外公表されている。"
+      ],
+      "aiSumV": 3
+    },
     {
       "agency": "金融庁",
       "title": "「自己資本比率規制（第１の柱・第３の柱）に関する告示の一部改正（案）」の公表",
@@ -23847,6 +23863,12 @@
     ],
     "429M60000002007": [
       {
+        "title": "時価総額27兆円超のテザー社がDeFi支援を強化、デジタルドルの普及拡大に向け新会社へ出資",
+        "url": "https://news.yahoo.co.jp/articles/43de132c77e91edc0b5998b90ede32b289b22c9c",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "トランプ・メディア株の終値が上場来安値、ビットコイン担保融資のリスク",
         "url": "https://news.yahoo.co.jp/articles/660752def50132652b750ce19069278902e71d08",
         "source": "Yahoo",
@@ -23873,18 +23895,18 @@
       {
         "title": "ビットコイン、4万ドルへ急落 暗号技術FUD連鎖で耐量子対応が始動？【楽天ウォレットDaily Report】",
         "url": "https://news.yahoo.co.jp/articles/189dc7fb6a24a1bb689205f192e6ef5200071176",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ビットコインに新たな危機? AI・量子コンピューターは暗号技術を破るのか",
-        "url": "https://news.yahoo.co.jp/articles/f991be97d15d35584b09885fa96b7c1aaff80958",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-16": [
       {
+        "title": "時価総額27兆円超のテザー社がDeFi支援を強化、デジタルドルの普及拡大に向け新会社へ出資",
+        "url": "https://news.yahoo.co.jp/articles/43de132c77e91edc0b5998b90ede32b289b22c9c",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "トランプ・メディア株の終値が上場来安値、ビットコイン担保融資のリスク",
         "url": "https://news.yahoo.co.jp/articles/660752def50132652b750ce19069278902e71d08",
         "source": "Yahoo",
@@ -23911,12 +23933,6 @@
       {
         "title": "ビットコイン、4万ドルへ急落 暗号技術FUD連鎖で耐量子対応が始動？【楽天ウォレットDaily Report】",
         "url": "https://news.yahoo.co.jp/articles/189dc7fb6a24a1bb689205f192e6ef5200071176",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ビットコインに新たな危機? AI・量子コンピューターは暗号技術を破るのか",
-        "url": "https://news.yahoo.co.jp/articles/f991be97d15d35584b09885fa96b7c1aaff80958",
         "source": "Yahoo",
         "date": ""
       }
