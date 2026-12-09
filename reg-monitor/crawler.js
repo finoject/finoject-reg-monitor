@@ -449,7 +449,12 @@ const SITES = [
   //   2026-11-29〜12-06、健全性チェックがほぼ毎回これで落ちていた（母艦からは常に取れる）。
   //   公式RSSは同じ「お知らせ」の37件を、題名・日付・リンクつきで返す（2026-12-06 実測で一致）。
   //   取得が軽く、解析も parseRSS に寄せられるので、こちらを正とする。
-  { key:'jicpa', name:'日本公認会計士協会', region:'japan', type:'rss', url:'https://jicpa.or.jp/feed/sp_topics.xml' },
+  // ★JICPAは GitHub Actions のランナーから HTTP 403 で弾かれる（2026-11-20ごろから強まり、
+  //   11-29以降はほぼ毎回。母艦からは常に200で読める＝こちらのコードの問題ではない）。
+  //   母艦が1時間ごとに cache/jicpa-sp_topics.xml を更新してコミットしており、
+  //   ランナーで0件になったときだけ、その控えを読む。JICPAが解放されれば自然に生の取得が勝つ。
+  { key:'jicpa', name:'日本公認会計士協会', region:'japan', type:'rss', url:'https://jicpa.or.jp/feed/sp_topics.xml',
+    cacheFile:'cache/jicpa-sp_topics.xml' },
   // 警察庁 犯罪収益対策室（JAFIC）。犯収法・同施行規則の改正、犯罪収益移転危険度調査書（毎年11月）、FATF声明。
   // 作成主体が国家公安委員会でも掲載はここ。RSSは無いので新着情報のHTMLを解析する。
   { key:'npa',   name:'警察庁（JAFIC）',    region:'japan', type:'html', url:'https://www.npa.go.jp/sosikihanzai/jafic/index.htm' },
@@ -635,6 +640,19 @@ async function crawlSite(s){
         const wait = RETRY_WAITS_MS[attempt - 1];
         // 打ち切り。0件のまま ok:true で返し、健全性チェック（crawl.yml ステップ11）に拾わせる
         if (wait === undefined){
+          // ★引き直しても0件のときは、母艦が置いた控えを読む（2026-12-10 追加）。
+          //   控えが無い・読めない・控えからも0件のときは、これまでどおり0件のまま返し、
+          //   健全性チェックに拾わせる（＝母艦側も止まっているということなので、気づく必要がある）。
+          const cached = s.cacheFile ? readCache(s) : null;
+          if (cached && cached.items.length){
+            items = cached.items;
+            subNote = `（母艦の控えから取得・取得時刻 ${cached.fetchedAt || '不明'}）`;
+            console.error(`  ${s.name}: ${attempt}回引いて0件。母艦の控え ${s.cacheFile} を読んだ（${cached.items.length}件 / 取得時刻 ${cached.fetchedAt || '不明'}）`);
+            if (cached.staleHours !== null && cached.staleHours > CACHE_STALE_HOURS){
+              warn(`${s.name} の控えが古い（${Math.round(cached.staleHours)}時間前）。母艦の取得が止まっている疑い`);
+            }
+            break;
+          }
           subNote = `（${attempt}回引いて0件）`;
           // ★なぜ0件なのかを次の実行で分かるようにする（2026-12-06 追加）。
           //   HTTPの状態・バイト数・本文の先頭が分かれば、遮断・空ページ・構造変更を切り分けられる。
@@ -896,6 +914,41 @@ function warn(msg){
   console.log(`::warning::${msg}`);      // GitHub Actions の注釈として実行ログの先頭に出る
   console.error('健全性警告: ' + msg);
 }
+// 母艦が置いた控えを読む（2026-12-10 追加）
+//
+// ★なぜ要るか：JICPAが GitHub Actions のランナーを HTTP 403 で弾く。母艦からは200で読める。
+//   母艦が1時間ごとに cache/<名前>.xml と .meta.json を更新してコミットし、
+//   ランナーは生の取得が0件だったときだけ、この控えを読む。
+// ★取得時刻は .meta.json に書く。gitのcheckoutはファイルの更新時刻を保たないため、
+//   mtime では古さを判定できない。
+const CACHE_STALE_HOURS = 6;
+function readCache(site){
+  try {
+    const xml = path.join(__dirname, site.cacheFile);
+    if (!fs.existsSync(xml)) return null;
+    const body = fs.readFileSync(xml, 'utf8');
+    const items = (site.type === 'rss' ? parseRSS(body, site.name, site.url, site)
+                                       : parseHTML(body, site.name, site.url, site))
+                  .filter(it => it.date && it.url && it.title);
+    let fetchedAt = null, staleHours = null;
+    const meta = xml.replace(/\.xml$/, '.meta.json');
+    if (fs.existsSync(meta)) {
+      try {
+        const m = JSON.parse(fs.readFileSync(meta, 'utf8'));
+        fetchedAt = m.fetchedAt || null;
+        if (fetchedAt) {
+          const t = Date.parse(fetchedAt);
+          if (!Number.isNaN(t)) staleHours = (Date.now() - t) / 3600000;
+        }
+      } catch(e){ /* 控えは読めているので、時刻が読めないだけでは落とさない */ }
+    }
+    return { items: items.slice(0, 40), fetchedAt, staleHours };
+  } catch(e){
+    console.error('控えの読み取りに失敗: ' + (e.message || e));
+    return null;
+  }
+}
+
 function writeHealth(){
   try { if (_warnings.length) fs.writeFileSync(HEALTH, _warnings.join('\n') + '\n', 'utf8');
         else if (fs.existsSync(HEALTH)) fs.unlinkSync(HEALTH); } catch(e){ console.error('健全性ファイルの書き出しに失敗: ' + (e.message||e)); }
