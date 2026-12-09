@@ -1,6 +1,54 @@
 {
-  "generatedAt": "2026-12-09T06:05:59.717Z",
+  "generatedAt": "2026-12-09T07:37:42.192Z",
   "items": [
+    {
+      "agency": "日本取引所グループ",
+      "title": "売れるネット広告社グループ（9235）",
+      "url": "https://www.jpx.co.jp/markets/equities/suspended/index.html",
+      "date": "2026-12-09",
+      "detectedAt": "2026-12-09T07:37:42.192Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "サツドラホールディングス（3544）の株式について、公開買付に関する発表に伴い東京証券取引所が監理銘柄に指定し、2026年6月19日17時30分から17時55分まで売買を停止した。",
+        "投資者の投資判断に重大な影響を与えるおそれがある情報（公開買付、経営統合、第三者割当増資等）が生じた場合、当該上場会社は速やかに発表を行い、取引所に報告する必要がある。",
+        "東京証券取引所は重要情報開示時に売買停止措置を講じ、情報の周知徹底と市場の適正性維持を図る運用を継続している。"
+      ],
+      "aiSumV": 3,
+      "updated": true,
+      "enriched": "2026-12-09T07:38:12.011Z"
+    },
+    {
+      "agency": "日本証券業協会",
+      "title": "「株主コミュニティの統計情報・取扱状況」を更新しました。",
+      "url": "https://www.jsda.or.jp/shiryoshitsu/toukei/kabucommunity/index.html",
+      "date": "2026-12-09",
+      "detectedAt": "2026-12-09T07:37:42.192Z",
+      "updated": true,
+      "enrichV": 2,
+      "aiSummary": [
+        "日本証券業協会は株主コミュニティの運営会員（証券会社）から提出された毎週末の取扱状況報告をもとに、週次・月次・年次の統計情報を集計・公表している。",
+        "運営会員は毎週末現在の取扱状況を報告し、協会は翌週第３営業日を目途に週次統計を公表するとともに、月次は翌月10日、年次は翌年1月10日を目途に公表する。",
+        "株主コミュニティ銘柄及び取扱運営会員はExcelファイルで週単位（例：6月8日～12日報告分を6月17日公表）で掲載される。"
+      ],
+      "aiSumV": 3,
+      "enriched": "2026-12-09T07:38:12.011Z"
+    },
+    {
+      "agency": "日本取引所グループ",
+      "title": "[東証]新規上場の承認取消し（グロース市場）：（株）Ｂｅｒｒｙ",
+      "url": "https://www.jpx.co.jp/news/1021/20261209-11.html",
+      "date": "2026-12-09",
+      "region": "japan",
+      "detectedAt": "2026-12-09T07:37:42.192Z",
+      "enriched": "2026-12-09T07:38:12.012Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "東京証券取引所はグロース市場への（株）Berryの新規上場承認を、同社からの申出により取り消した。",
+        "（株）Berryは新規上場承認取消しの申出を東証に行い、既に承認された上場が無効となる。",
+        "2026年12月9日付で東証が発表し、同社のグロース市場上場は承認取消しとなる。"
+      ],
+      "aiSumV": 3
+    },
     {
       "agency": "日本取引所グループ",
       "title": "[東証]「ＡＩ時代の企業変革をけん引する新たな表彰制度」に関する資料の公開について",
@@ -132,22 +180,6 @@
         "詳細は国際決済銀行ウェブサイトのプレス・リリース（原文）にて確認可能であり、具体的な適用開始日や改正内容は同資料を参照。"
       ],
       "aiSumV": 3
-    },
-    {
-      "agency": "日本取引所グループ",
-      "title": "アライドアーキテクツ（6081）",
-      "url": "https://www.jpx.co.jp/markets/equities/suspended/index.html",
-      "date": "2026-12-08",
-      "detectedAt": "2026-12-08T07:47:16.213Z",
-      "enrichV": 2,
-      "aiSummary": [
-        "サツドラホールディングス（3544）の株式について、公開買付に関する発表に伴い東京証券取引所が監理銘柄に指定し、2026年6月19日17時30分から17時55分まで売買を停止した。",
-        "投資者の投資判断に重大な影響を与えるおそれがある情報（公開買付、経営統合、第三者割当増資等）が生じた場合、当該上場会社は速やかに発表を行い、取引所に報告する必要がある。",
-        "東京証券取引所は重要情報開示時に売買停止措置を講じ、情報の周知徹底と市場の適正性維持を図る運用を継続している。"
-      ],
-      "aiSumV": 3,
-      "updated": true,
-      "enriched": "2026-12-08T07:47:46.679Z"
     },
     {
       "agency": "日本銀行",
@@ -890,22 +922,6 @@
         "2026年12月3日の新規上場に向け、東証が基準値段等を公表し、取引開始に向けた準備が進められている。"
       ],
       "aiSumV": 3
-    },
-    {
-      "agency": "日本証券業協会",
-      "title": "「株主コミュニティの統計情報・取扱状況」を更新しました。",
-      "url": "https://www.jsda.or.jp/shiryoshitsu/toukei/kabucommunity/index.html",
-      "date": "2026-12-02",
-      "detectedAt": "2026-12-02T07:33:55.414Z",
-      "updated": true,
-      "enrichV": 2,
-      "aiSummary": [
-        "日本証券業協会は株主コミュニティの運営会員（証券会社）から提出された毎週末の取扱状況報告をもとに、週次・月次・年次の統計情報を集計・公表している。",
-        "運営会員は毎週末現在の取扱状況を報告し、協会は翌週第３営業日を目途に週次統計を公表するとともに、月次は翌月10日、年次は翌年1月10日を目途に公表する。",
-        "株主コミュニティ銘柄及び取扱運営会員はExcelファイルで週単位（例：6月8日～12日報告分を6月17日公表）で掲載される。"
-      ],
-      "aiSumV": 3,
-      "enriched": "2026-12-02T07:34:25.567Z"
     },
     {
       "agency": "日本証券業協会",
@@ -23911,6 +23927,12 @@
     ],
     "429M60000002007": [
       {
+        "title": "テザー、エセナラボへの戦略的投資を計画、DeFiでUSDTなどの流通拡大へ",
+        "url": "https://news.yahoo.co.jp/articles/da1d8466648b3220eae3bfa9b689302aa3dd5eb8",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "米労働省、401kの代替資産投資ルールを最終決定、暗号資産も対象",
         "url": "https://news.yahoo.co.jp/articles/04e8f72b0cf8c68006f12524a0ef6325fe1c508a",
         "source": "Yahoo",
@@ -23937,18 +23959,18 @@
       {
         "title": "トランプ・メディア株の終値が上場来安値、ビットコイン担保融資のリスク",
         "url": "https://news.yahoo.co.jp/articles/660752def50132652b750ce19069278902e71d08",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ビットコイン量子脅威対策、ブラックロックやコインベースなど金融・暗号資産大手が支援",
-        "url": "https://news.yahoo.co.jp/articles/128658fdaaf7f62b222146004213463c1d39f8c2",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-16": [
       {
+        "title": "テザー、エセナラボへの戦略的投資を計画、DeFiでUSDTなどの流通拡大へ",
+        "url": "https://news.yahoo.co.jp/articles/da1d8466648b3220eae3bfa9b689302aa3dd5eb8",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "米労働省、401kの代替資産投資ルールを最終決定、暗号資産も対象",
         "url": "https://news.yahoo.co.jp/articles/04e8f72b0cf8c68006f12524a0ef6325fe1c508a",
         "source": "Yahoo",
@@ -23975,12 +23997,6 @@
       {
         "title": "トランプ・メディア株の終値が上場来安値、ビットコイン担保融資のリスク",
         "url": "https://news.yahoo.co.jp/articles/660752def50132652b750ce19069278902e71d08",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ビットコイン量子脅威対策、ブラックロックやコインベースなど金融・暗号資産大手が支援",
-        "url": "https://news.yahoo.co.jp/articles/128658fdaaf7f62b222146004213463c1d39f8c2",
         "source": "Yahoo",
         "date": ""
       }
@@ -24103,6 +24119,12 @@
     ],
     "505M60000002048": [
       {
+        "title": "テザー、エセナラボへの戦略的投資を計画、DeFiでUSDTなどの流通拡大へ",
+        "url": "https://news.yahoo.co.jp/articles/da1d8466648b3220eae3bfa9b689302aa3dd5eb8",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "預金がブロックチェーンで管理されると暮らしは何が変わる？みんなの銀行に聞いた──トークン化預金とは",
         "url": "https://news.yahoo.co.jp/articles/f11f478a9e2456a80404698fe7ec90942286d25c",
         "source": "Yahoo",
@@ -24129,18 +24151,18 @@
       {
         "title": "BIS、米国外のステーブルコイン需要がドル高・米短期国債利回り低下の要因と分析",
         "url": "https://news.yahoo.co.jp/articles/78d32d9fb5d0637eca50cfbc2277ae1aa61c1aea",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ステーブルコイン、露2市場で開始日に成約なし＝報道",
-        "url": "https://news.yahoo.co.jp/articles/2f2871765144f56227df7b0b6f19b4830b1aa9db",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-17": [
       {
+        "title": "テザー、エセナラボへの戦略的投資を計画、DeFiでUSDTなどの流通拡大へ",
+        "url": "https://news.yahoo.co.jp/articles/da1d8466648b3220eae3bfa9b689302aa3dd5eb8",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "預金がブロックチェーンで管理されると暮らしは何が変わる？みんなの銀行に聞いた──トークン化預金とは",
         "url": "https://news.yahoo.co.jp/articles/f11f478a9e2456a80404698fe7ec90942286d25c",
         "source": "Yahoo",
@@ -24167,12 +24189,6 @@
       {
         "title": "BIS、米国外のステーブルコイン需要がドル高・米短期国債利回り低下の要因と分析",
         "url": "https://news.yahoo.co.jp/articles/78d32d9fb5d0637eca50cfbc2277ae1aa61c1aea",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ステーブルコイン、露2市場で開始日に成約なし＝報道",
-        "url": "https://news.yahoo.co.jp/articles/2f2871765144f56227df7b0b6f19b4830b1aa9db",
         "source": "Yahoo",
         "date": ""
       }
