@@ -874,10 +874,20 @@ const ROTATING_LIST = /\/markets\/equities\/[a-z]+\/index\.html?$/i;
 
 // ★見出しに銘柄コードがあるのに、要約が別のコードしか挙げていない＝取り違え。
 //   見出しにコードが無いもの（「制限値幅の拡大：2銘柄」等）は、要約が銘柄を挙げるのが正しいので対象外。
+function aiSumCodes(text){
+  const out = new Set();
+  for (const m of String(text||'').match(/[（(]\d{4}[）)]/g) || []){
+    const n = m.replace(/\D/g, '');
+    // ★年号は銘柄コードではない。「報告書（2025）」のような題名が実在する（2026-12-11 実測）
+    if (Number(n) >= 1900 && Number(n) <= 2099) continue;
+    out.add(n);
+  }
+  return out;
+}
 function aiSumCodeMismatch(title, lines){
-  const tc = new Set((String(title||'').match(/[（(]\d{4}[）)]/g) || []).map(x=>x.replace(/\D/g,'')));
+  const tc = aiSumCodes(title);
   if (!tc.size) return false;
-  const sc = new Set(((lines||[]).join(' ').match(/[（(]\d{4}[）)]/g) || []).map(x=>x.replace(/\D/g,'')));
+  const sc = aiSumCodes((lines||[]).join(' '));
   if (!sc.size) return false;
   for (const c of sc) if (tc.has(c)) return false;
   return true;
@@ -895,15 +905,18 @@ async function aiSummarize(items){
     // ★一覧ページ由来は要約を作らない。既にあるものも捨てる（本文が見出しの件と対応しないため）
     if (ROTATING_LIST.test(it.url || '')){
       if (it.aiSummary){ delete it.aiSummary; delete it.aiSumV; dropped++; }
-      it.aiSumSkip = 'rotating-list';
+      it.aiSumSkip = 'rotating-list'; it.aiSumSkipV = AI_SUM_VERSION;
       continue;
     }
-    // ★既存の要約でも、見出しの銘柄コードと食い違うものは捨てて、作り直さない
+    // ★既存の要約でも、見出しの銘柄コードと食い違うものは捨てる
     if (Array.isArray(it.aiSummary) && aiSumCodeMismatch(it.title, it.aiSummary)){
       delete it.aiSummary; delete it.aiSumV; dropped++;
-      it.aiSumSkip = 'code-mismatch';
+      it.aiSumSkip = 'code-mismatch'; it.aiSumSkipV = AI_SUM_VERSION;
     }
-    if (it.aiSumSkip) continue;
+    // ★スキップは版で縛る。AI_SUM_VERSION を上げれば、取り違えで捨てたものも作り直す。
+    //   こうしないと、一度の生成失敗が永久に要約なしを固定してしまう。
+    if (it.aiSumSkip && it.aiSumSkipV === AI_SUM_VERSION) continue;
+    if (it.aiSumSkip){ delete it.aiSumSkip; delete it.aiSumSkipV; }
     if (Array.isArray(it.aiSummary) && it.aiSumV === AI_SUM_VERSION) continue;   // 生成済みは再生成しない
     // 本文を取得（PDF含む）。法令紐づきが無い項目（日銀会見・講演・談話、当局の公表等）でも、本文が読めれば本文ベースで要約する。
     let body = BODY_CACHE.get(it.url);
@@ -924,8 +937,8 @@ async function aiSummarize(items){
       const j = await r.json();
       if (j && Array.isArray(j.lines) && j.lines.length){
         const lines = j.lines.slice(0, 4).map(s => String(s));
-        if (aiSumCodeMismatch(it.title, lines)){     // ★取り違えは採用しない。作り直しもしない
-          it.aiSumSkip = 'code-mismatch'; dropped++; continue;
+        if (aiSumCodeMismatch(it.title, lines)){     // ★取り違えは採用しない
+          it.aiSumSkip = 'code-mismatch'; it.aiSumSkipV = AI_SUM_VERSION; dropped++; continue;
         }
         it.aiSummary = lines;
         it.aiSumV = AI_SUM_VERSION;
