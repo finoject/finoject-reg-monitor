@@ -867,15 +867,43 @@ async function enrichItems(items){
 // APIキーはWorker側のsecretにあり、ここ(reg-monitorリポジトリ/Actions)には置かない。
 const AI_BASE = process.env.AI_ENDPOINT || 'https://finoject-proxy.kimihiro-mine.workers.dev/ai';
 const AI_SUM_VERSION = 3;            // 要点プロンプト/様式を変えたら +1（既存も一度だけ再生成）。v2=本文を渡して具体化(2026-06-19)／v3=URL自体がPDFでも本文抽出＋法令紐づきが無くても本文があれば要約(2026-06-22)
+// ★中身が日々入れ替わる一覧ページ。恒久URLなので「見出しの件」と本文が対応しない。
+//   2026-12-11 実測：この2本から拾った2件は、どちらも別銘柄の要約になっていた
+//   （スバル興業(9632)の見出しにサツドラ(3544)の6月の事象／三井化学(4183)の見出しに7630）。
+const ROTATING_LIST = /\/markets\/equities\/[a-z]+\/index\.html?$/i;
+
+// ★見出しに銘柄コードがあるのに、要約が別のコードしか挙げていない＝取り違え。
+//   見出しにコードが無いもの（「制限値幅の拡大：2銘柄」等）は、要約が銘柄を挙げるのが正しいので対象外。
+function aiSumCodeMismatch(title, lines){
+  const tc = new Set((String(title||'').match(/[（(]\d{4}[）)]/g) || []).map(x=>x.replace(/\D/g,'')));
+  if (!tc.size) return false;
+  const sc = new Set(((lines||[]).join(' ').match(/[（(]\d{4}[）)]/g) || []).map(x=>x.replace(/\D/g,'')));
+  if (!sc.size) return false;
+  for (const c of sc) if (tc.has(c)) return false;
+  return true;
+}
+
 const MAX_AI_PER_RUN = 20;           // 1巡回あたりの生成上限（コスト/レート制御＋本文取得の所要時間。未処理は次回以降に回る）
 async function aiSummarize(items){
-  let made = 0, tried = 0;
+  let made = 0, tried = 0, dropped = 0;
   for (const it of items){                                   // items は日付降順済み＝新しい更新から生成
     if (made >= MAX_AI_PER_RUN || tried >= MAX_AI_PER_RUN) break;   // 生成・試行の両方に上限（本文取得の負荷も抑制）
     if (isNoise(it.title)) continue;                         // サイト保守通知等のノイズは要約しない
     // 海外はAI要約を作らない。週次レポートは一次情報(官報の原文)に当たって書く方針なので、
     // 材料にAIの要約を混ぜない。あわせて本文取得とAI生成の枠(MAX_AI_PER_RUN)を国内に残す。
     if (it.region === 'overseas') continue;
+    // ★一覧ページ由来は要約を作らない。既にあるものも捨てる（本文が見出しの件と対応しないため）
+    if (ROTATING_LIST.test(it.url || '')){
+      if (it.aiSummary){ delete it.aiSummary; delete it.aiSumV; dropped++; }
+      it.aiSumSkip = 'rotating-list';
+      continue;
+    }
+    // ★既存の要約でも、見出しの銘柄コードと食い違うものは捨てて、作り直さない
+    if (Array.isArray(it.aiSummary) && aiSumCodeMismatch(it.title, it.aiSummary)){
+      delete it.aiSummary; delete it.aiSumV; dropped++;
+      it.aiSumSkip = 'code-mismatch';
+    }
+    if (it.aiSumSkip) continue;
     if (Array.isArray(it.aiSummary) && it.aiSumV === AI_SUM_VERSION) continue;   // 生成済みは再生成しない
     // 本文を取得（PDF含む）。法令紐づきが無い項目（日銀会見・講演・談話、当局の公表等）でも、本文が読めれば本文ベースで要約する。
     let body = BODY_CACHE.get(it.url);
@@ -895,13 +923,17 @@ async function aiSummarize(items){
       if (!r.ok) continue;                                   // 未デプロイ/失敗時はスキップ（次回再試行）
       const j = await r.json();
       if (j && Array.isArray(j.lines) && j.lines.length){
-        it.aiSummary = j.lines.slice(0, 4).map(s => String(s));
+        const lines = j.lines.slice(0, 4).map(s => String(s));
+        if (aiSumCodeMismatch(it.title, lines)){     // ★取り違えは採用しない。作り直しもしない
+          it.aiSumSkip = 'code-mismatch'; dropped++; continue;
+        }
+        it.aiSummary = lines;
         it.aiSumV = AI_SUM_VERSION;
         made++;
       }
     } catch(_){}
   }
-  console.log(`AI要点: 生成 ${made}件 / 試行 ${tried}件 / 保有 ${items.filter(i=>Array.isArray(i.aiSummary)).length}件`);
+  console.log(`AI要点: 生成 ${made}件 / 試行 ${tried}件 / 破棄 ${dropped}件 / 保有 ${items.filter(i=>Array.isArray(i.aiSummary)).length}件`);
 }
 
 // 「巡回自体は回っているが中身が取れていない」種類の異常。ここで process.exitCode を立てると
