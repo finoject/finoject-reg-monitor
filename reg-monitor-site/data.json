@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-09T23:07:20.114Z",
+  "generatedAt": "2026-12-10T00:47:27.031Z",
   "items": [
+    {
+      "agency": "日本銀行",
+      "title": "企業物価指数（11月）",
+      "url": "https://www.boj.or.jp/statistics/pi/cgpi_release/cgpi2611.pdf",
+      "date": "2026-12-10",
+      "region": "japan",
+      "detectedAt": "2026-12-10T00:47:27.031Z",
+      "enriched": "2026-12-10T00:47:55.249Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "2026年11月の国内企業物価指数は前月比0.6％上昇（前年比7.7％）、輸入物価指数は円ベース前月比2.7％上昇（前年比28.0％）と公表された。",
+        "企業物価指数の時系列データは日本銀行ホームページの「時系列統計データ検索サイト」からダウンロード可能。",
+        "本速報は2026年12月10日8時50分に日本銀行調査統計局から公表された。"
+      ],
+      "aiSumV": 3
+    },
     {
       "agency": "日本取引所グループ",
       "title": "[東証]新規上場日の基準値段等：iシェアーズ 日本株 半導体メーカー トップ 10 ETF （MSCI）（コード690A）等10銘柄",
@@ -24019,6 +24035,12 @@
     ],
     "422M60000002004": [
       {
+        "title": "国や自治体の給付をデジタルで配るには、今の制度に2つの壁──ステーブルコイン給付とJPYCの上限",
+        "url": "https://news.yahoo.co.jp/articles/3a5aaf6e807667e02bebef329902b946bc582a5c",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "日本円ステーブルコインJPYC、償還上限1回100万円に変更",
         "url": "https://news.yahoo.co.jp/articles/33a2916408dae89dddecba53c119e5f0214d3fa3",
         "source": "Yahoo",
@@ -24045,18 +24067,18 @@
       {
         "title": "ステーブルコインの「100万円上限」、JPYCと全国銀行協会で見解分かれる",
         "url": "https://news.yahoo.co.jp/articles/73940c395759be609c623c800c620ef660717711",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "【独自】JPYC岡部社長「率直に、伸びていない」──発行1年、誤算を語る",
-        "url": "https://news.yahoo.co.jp/articles/4efff3921bb110e120cfc29941a306ae3a030fae",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-14": [
       {
+        "title": "国や自治体の給付をデジタルで配るには、今の制度に2つの壁──ステーブルコイン給付とJPYCの上限",
+        "url": "https://news.yahoo.co.jp/articles/3a5aaf6e807667e02bebef329902b946bc582a5c",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "日本円ステーブルコインJPYC、償還上限1回100万円に変更",
         "url": "https://news.yahoo.co.jp/articles/33a2916408dae89dddecba53c119e5f0214d3fa3",
         "source": "Yahoo",
@@ -24083,12 +24105,6 @@
       {
         "title": "ステーブルコインの「100万円上限」、JPYCと全国銀行協会で見解分かれる",
         "url": "https://news.yahoo.co.jp/articles/73940c395759be609c623c800c620ef660717711",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "【独自】JPYC岡部社長「率直に、伸びていない」──発行1年、誤算を語る",
-        "url": "https://news.yahoo.co.jp/articles/4efff3921bb110e120cfc29941a306ae3a030fae",
         "source": "Yahoo",
         "date": ""
       }
@@ -24135,6 +24151,12 @@
     ],
     "505M60000002048": [
       {
+        "title": "国や自治体の給付をデジタルで配るには、今の制度に2つの壁──ステーブルコイン給付とJPYCの上限",
+        "url": "https://news.yahoo.co.jp/articles/3a5aaf6e807667e02bebef329902b946bc582a5c",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "テザー、エセナラボへの戦略的投資を計画、DeFiでUSDTなどの流通拡大へ",
         "url": "https://news.yahoo.co.jp/articles/da1d8466648b3220eae3bfa9b689302aa3dd5eb8",
         "source": "Yahoo",
@@ -24161,18 +24183,18 @@
       {
         "title": "ICE傘下の米先物取引所、暗号資産先物の証拠金にUSDC受け入れへ",
         "url": "https://news.yahoo.co.jp/articles/7f3a7d4c8c0b887245fdb17f026316906deb481c",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "BIS、米国外のステーブルコイン需要がドル高・米短期国債利回り低下の要因と分析",
-        "url": "https://news.yahoo.co.jp/articles/78d32d9fb5d0637eca50cfbc2277ae1aa61c1aea",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-17": [
       {
+        "title": "国や自治体の給付をデジタルで配るには、今の制度に2つの壁──ステーブルコイン給付とJPYCの上限",
+        "url": "https://news.yahoo.co.jp/articles/3a5aaf6e807667e02bebef329902b946bc582a5c",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "テザー、エセナラボへの戦略的投資を計画、DeFiでUSDTなどの流通拡大へ",
         "url": "https://news.yahoo.co.jp/articles/da1d8466648b3220eae3bfa9b689302aa3dd5eb8",
         "source": "Yahoo",
@@ -24199,12 +24221,6 @@
       {
         "title": "ICE傘下の米先物取引所、暗号資産先物の証拠金にUSDC受け入れへ",
         "url": "https://news.yahoo.co.jp/articles/7f3a7d4c8c0b887245fdb17f026316906deb481c",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "BIS、米国外のステーブルコイン需要がドル高・米短期国債利回り低下の要因と分析",
-        "url": "https://news.yahoo.co.jp/articles/78d32d9fb5d0637eca50cfbc2277ae1aa61c1aea",
         "source": "Yahoo",
         "date": ""
       }
