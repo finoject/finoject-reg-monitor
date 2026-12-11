@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T03:11:57.769Z",
+  "generatedAt": "2026-12-11T04:42:54.592Z",
   "items": [
     {
       "agency": "金融庁",
@@ -24543,6 +24543,12 @@
     ],
     "505M60000002048": [
       {
+        "title": "コインチェック、USDC決済サービス「Coincheck Pay」提供開始。第1弾は京都寺社の賽銭受付に",
+        "url": "https://news.yahoo.co.jp/articles/b5f7f46b37a38c7ecbe7a93c2fa8dcd0a6887aba",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "カードのポイントを円建てステーブルコインに交換できるように──暗号資産ステーブルコインの受け取り方",
         "url": "https://news.yahoo.co.jp/articles/45c41936b94828d07cb7ea7eca0076f8c9dc28be",
         "source": "Yahoo",
@@ -24569,18 +24575,18 @@
       {
         "title": "預金がブロックチェーンで管理されると暮らしは何が変わる？みんなの銀行に聞いた──トークン化預金とは",
         "url": "https://news.yahoo.co.jp/articles/f11f478a9e2456a80404698fe7ec90942286d25c",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ステーブルコイン約1億6100万円分、宛先の入力ミスで届かず",
-        "url": "https://news.yahoo.co.jp/articles/d3a115e7260f1cb7731ba66f32b7943e08a5638b",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-17": [
       {
+        "title": "コインチェック、USDC決済サービス「Coincheck Pay」提供開始。第1弾は京都寺社の賽銭受付に",
+        "url": "https://news.yahoo.co.jp/articles/b5f7f46b37a38c7ecbe7a93c2fa8dcd0a6887aba",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "カードのポイントを円建てステーブルコインに交換できるように──暗号資産ステーブルコインの受け取り方",
         "url": "https://news.yahoo.co.jp/articles/45c41936b94828d07cb7ea7eca0076f8c9dc28be",
         "source": "Yahoo",
@@ -24607,12 +24613,6 @@
       {
         "title": "預金がブロックチェーンで管理されると暮らしは何が変わる？みんなの銀行に聞いた──トークン化預金とは",
         "url": "https://news.yahoo.co.jp/articles/f11f478a9e2456a80404698fe7ec90942286d25c",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ステーブルコイン約1億6100万円分、宛先の入力ミスで届かず",
-        "url": "https://news.yahoo.co.jp/articles/d3a115e7260f1cb7731ba66f32b7943e08a5638b",
         "source": "Yahoo",
         "date": ""
       }
