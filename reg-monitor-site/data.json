@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-11T09:26:52.186Z",
+  "generatedAt": "2026-12-11T11:03:10.093Z",
   "items": [
+    {
+      "agency": "日本取引所グループ",
+      "title": "[東証]新規上場日の基準値段等：ニッセイＥＴＦ 日経高配当株３０（コード714A）",
+      "url": "https://www.jpx.co.jp/news/1030/20261211-04.html",
+      "date": "2026-12-11",
+      "region": "japan",
+      "detectedAt": "2026-12-11T11:03:10.093Z",
+      "enriched": "2026-12-11T11:03:40.427Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "ニッセイETF日経高配当株30（コード714A）が2026年12月14日に東証に新規上場し、基準値段は1口1,478円、呼値の制限値幅は300円に設定された。",
+        "取引参加者及び投資家は同銘柄の売買単位が1口であることと基準値段・制限値幅を確認して取引に対応する。",
+        "2026年12月14日の上場開始日から東京証券取引所での取引が開始され、ETF取扱いに関する規則が適用される。"
+      ],
+      "aiSumV": 3
+    },
     {
       "agency": "日本取引所グループ",
       "title": "[東証]新規上場の承認（TOKYO PRO Market）：（株）ランドピア",
@@ -24283,6 +24299,12 @@
   "lawnews": {
     "323AC0000000025": [
       {
+        "title": "楽天証券、情報漏えいの約271万人に「1人2000円相当」のおわび 再発防止策も発表 データガバナンスの面では、保有情報の見直しを進める。これまで犯罪収益移転防止法や金融商品取引法などの保存義務を厳守しつつ、未開設者や退会者の情報も利用目的の範囲内",
+        "url": "https://news.yahoo.co.jp/articles/8ad301b0a86805c88e1a74b9b4479ef9861a9b07",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "「オルツ」粉飾決算事件 金融商品取引法違反の罪に問われた前社長に懲役2年6か月の実刑判決 東京地裁",
         "url": "https://news.yahoo.co.jp/articles/719d4563c0f61730788923ea704ad5f8d2514e77",
         "source": "Yahoo",
@@ -24309,18 +24331,18 @@
       {
         "title": "0:50メタバース事業への出資を無登録で勧誘か 金商法違反の疑いで会社役員の男ら男女7人を逮捕",
         "url": "https://news.yahoo.co.jp/articles/a79ce3af61cf41437b6e39116834a92ec8e1bfe6",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "2:23「マインド設定」「ノリといきおい」で３６億円集めたか メタバース事業への\"無許可投資勧誘”で男女７人逮捕 ノートには「マインド設定」「ノリといきおい」など手書きの文字も。 金融商品取引法違反の疑いで逮捕されたのは福岡市の会社役員・宮崎潤一容疑者（60）ら男女7人です。KBC九州朝日放送福岡12/4(金) 20:00",
-        "url": "https://news.yahoo.co.jp/articles/8075599bb991d4b3b02ea340ba33ea72eb69dd0f",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "340CO0000000321": [
       {
+        "title": "楽天証券、情報漏えいの約271万人に「1人2000円相当」のおわび 再発防止策も発表 データガバナンスの面では、保有情報の見直しを進める。これまで犯罪収益移転防止法や金融商品取引法などの保存義務を厳守しつつ、未開設者や退会者の情報も利用目的の範囲内",
+        "url": "https://news.yahoo.co.jp/articles/8ad301b0a86805c88e1a74b9b4479ef9861a9b07",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "「オルツ」粉飾決算事件 金融商品取引法違反の罪に問われた前社長に懲役2年6か月の実刑判決 東京地裁",
         "url": "https://news.yahoo.co.jp/articles/719d4563c0f61730788923ea704ad5f8d2514e77",
         "source": "Yahoo",
@@ -24347,18 +24369,18 @@
       {
         "title": "0:50メタバース事業への出資を無登録で勧誘か 金商法違反の疑いで会社役員の男ら男女7人を逮捕",
         "url": "https://news.yahoo.co.jp/articles/a79ce3af61cf41437b6e39116834a92ec8e1bfe6",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "2:23「マインド設定」「ノリといきおい」で３６億円集めたか メタバース事業への\"無許可投資勧誘”で男女７人逮捕 ノートには「マインド設定」「ノリといきおい」など手書きの文字も。 金融商品取引法違反の疑いで逮捕されたのは福岡市の会社役員・宮崎潤一容疑者（60）ら男女7人です。KBC九州朝日放送福岡12/4(金) 20:00",
-        "url": "https://news.yahoo.co.jp/articles/8075599bb991d4b3b02ea340ba33ea72eb69dd0f",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "419M60000002052": [
       {
+        "title": "楽天証券、情報漏えいの約271万人に「1人2000円相当」のおわび 再発防止策も発表 データガバナンスの面では、保有情報の見直しを進める。これまで犯罪収益移転防止法や金融商品取引法などの保存義務を厳守しつつ、未開設者や退会者の情報も利用目的の範囲内",
+        "url": "https://news.yahoo.co.jp/articles/8ad301b0a86805c88e1a74b9b4479ef9861a9b07",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "「オルツ」粉飾決算事件 金融商品取引法違反の罪に問われた前社長に懲役2年6か月の実刑判決 東京地裁",
         "url": "https://news.yahoo.co.jp/articles/719d4563c0f61730788923ea704ad5f8d2514e77",
         "source": "Yahoo",
@@ -24385,18 +24407,18 @@
       {
         "title": "0:50メタバース事業への出資を無登録で勧誘か 金商法違反の疑いで会社役員の男ら男女7人を逮捕",
         "url": "https://news.yahoo.co.jp/articles/a79ce3af61cf41437b6e39116834a92ec8e1bfe6",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "2:23「マインド設定」「ノリといきおい」で３６億円集めたか メタバース事業への\"無許可投資勧誘”で男女７人逮捕 ノートには「マインド設定」「ノリといきおい」など手書きの文字も。 金融商品取引法違反の疑いで逮捕されたのは福岡市の会社役員・宮崎潤一容疑者（60）ら男女7人です。KBC九州朝日放送福岡12/4(金) 20:00",
-        "url": "https://news.yahoo.co.jp/articles/8075599bb991d4b3b02ea340ba33ea72eb69dd0f",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-kantoku-kinsho": [
       {
+        "title": "楽天証券、情報漏えいの約271万人に「1人2000円相当」のおわび 再発防止策も発表 データガバナンスの面では、保有情報の見直しを進める。これまで犯罪収益移転防止法や金融商品取引法などの保存義務を厳守しつつ、未開設者や退会者の情報も利用目的の範囲内",
+        "url": "https://news.yahoo.co.jp/articles/8ad301b0a86805c88e1a74b9b4479ef9861a9b07",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "「オルツ」粉飾決算事件 金融商品取引法違反の罪に問われた前社長に懲役2年6か月の実刑判決 東京地裁",
         "url": "https://news.yahoo.co.jp/articles/719d4563c0f61730788923ea704ad5f8d2514e77",
         "source": "Yahoo",
@@ -24423,12 +24445,6 @@
       {
         "title": "0:50メタバース事業への出資を無登録で勧誘か 金商法違反の疑いで会社役員の男ら男女7人を逮捕",
         "url": "https://news.yahoo.co.jp/articles/a79ce3af61cf41437b6e39116834a92ec8e1bfe6",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "2:23「マインド設定」「ノリといきおい」で３６億円集めたか メタバース事業への\"無許可投資勧誘”で男女７人逮捕 ノートには「マインド設定」「ノリといきおい」など手書きの文字も。 金融商品取引法違反の疑いで逮捕されたのは福岡市の会社役員・宮崎潤一容疑者（60）ら男女7人です。KBC九州朝日放送福岡12/4(金) 20:00",
-        "url": "https://news.yahoo.co.jp/articles/8075599bb991d4b3b02ea340ba33ea72eb69dd0f",
         "source": "Yahoo",
         "date": ""
       }
@@ -24511,6 +24527,12 @@
     ],
     "429M60000002007": [
       {
+        "title": "ナスダック、トークン化株式の取引市場を2027年Q2開設へ、BNYやペイワードと協業予定",
+        "url": "https://news.yahoo.co.jp/articles/eed4ba782b2aac758ccaefd2fe7c1e3fbb644f06",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "トランプ・メディア株、上場来安値を再び更新──ビットコインの急落が財務を圧迫",
         "url": "https://news.yahoo.co.jp/articles/053b00089d0caa201f876ca9647f014adca6ffff",
         "source": "Yahoo",
@@ -24537,18 +24559,18 @@
       {
         "title": "ＥＵ、暗号資産業者クーコインの取引禁止提案 対ロ制裁第22弾で",
         "url": "https://news.yahoo.co.jp/articles/250617b9dfc4eb01f309676e85f670b0f8e290b6",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "時価総額27兆円超のテザー社がDeFi支援を強化、デジタルドルの普及拡大に向け新会社へ出資",
-        "url": "https://news.yahoo.co.jp/articles/43de132c77e91edc0b5998b90ede32b289b22c9c",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-16": [
       {
+        "title": "ナスダック、トークン化株式の取引市場を2027年Q2開設へ、BNYやペイワードと協業予定",
+        "url": "https://news.yahoo.co.jp/articles/eed4ba782b2aac758ccaefd2fe7c1e3fbb644f06",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "トランプ・メディア株、上場来安値を再び更新──ビットコインの急落が財務を圧迫",
         "url": "https://news.yahoo.co.jp/articles/053b00089d0caa201f876ca9647f014adca6ffff",
         "source": "Yahoo",
@@ -24575,12 +24597,6 @@
       {
         "title": "ＥＵ、暗号資産業者クーコインの取引禁止提案 対ロ制裁第22弾で",
         "url": "https://news.yahoo.co.jp/articles/250617b9dfc4eb01f309676e85f670b0f8e290b6",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "時価総額27兆円超のテザー社がDeFi支援を強化、デジタルドルの普及拡大に向け新会社へ出資",
-        "url": "https://news.yahoo.co.jp/articles/43de132c77e91edc0b5998b90ede32b289b22c9c",
         "source": "Yahoo",
         "date": ""
       }
