@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-11T04:42:54.592Z",
+  "generatedAt": "2026-12-11T06:21:29.323Z",
   "items": [
+    {
+      "agency": "金融庁",
+      "title": "破綻金融機関の処理のために講じた措置の内容等に関する報告について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261211/20261211.html",
+      "date": "2026-12-11",
+      "region": "japan",
+      "detectedAt": "2026-12-11T06:21:29.323Z",
+      "enriched": "2026-12-11T06:21:59.008Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "金融庁は金融機能の再生のための緊急措置に関する法律第5条の規定に基づき、令和8年4月1日から9月30日までの破綻金融機関処理措置に関する報告を国会に提出した。",
+        "国会は金融庁から提出された破綻金融機関処理措置報告書の内容を確認し、実施状況を把握する必要がある。",
+        "本報告は金融機能の再生のための緊急措置に関する法律第5条により義務付けられた定期報告であり、破綻金融機関処理に関わる施策の透明性確保に関わる。"
+      ],
+      "aiSumV": 3
+    },
+    {
+      "agency": "日本銀行",
+      "title": "通貨及び金融の調節に関する報告書",
+      "url": "https://www.boj.or.jp/mopo/diet/d_report_2026/semi2612a.pdf",
+      "date": "2026-12-11",
+      "region": "japan",
+      "detectedAt": "2026-12-11T06:21:29.323Z",
+      "enriched": "2026-12-11T06:21:59.008Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "令和８年6月と9月の金融政策決定会合で、無担保コールレート（オーバーナイト物）の目標を段階的に引き上げ、6月に0.75％程度から1.0％程度へ、9月に1.25％程度へ変更した。",
+        "金融機関は、補完当座預金制度の付利金利と基準貸付利率の変更に対応し、6月時点で各々1.0％・1.25％に、9月時点で1.25％・1.5％に設定する必要がある。",
+        "長期国債買入れについて、令和9年1月から3月までは毎四半期2,000億円程度ずつ減額し、9年4月以降は月間2兆円程度の買入れに移行すると決定された（日本銀行法第54条に基づく国会報告）。"
+      ],
+      "aiSumV": 3
+    },
     {
       "agency": "金融庁",
       "title": "「海外に所在する無登録業者によるＦＸ取引等の勧誘にご注意ください！」について注意喚起文等を更新しました。",
@@ -24543,6 +24575,12 @@
     ],
     "505M60000002048": [
       {
+        "title": "コインチェック、USDC決済を開始──京都の寺院で賽銭に",
+        "url": "https://news.yahoo.co.jp/articles/2e42f336a54a189662fb5403e04bd414807ca309",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "コインチェック、USDC決済サービス「Coincheck Pay」提供開始。第1弾は京都寺社の賽銭受付に",
         "url": "https://news.yahoo.co.jp/articles/b5f7f46b37a38c7ecbe7a93c2fa8dcd0a6887aba",
         "source": "Yahoo",
@@ -24569,18 +24607,18 @@
       {
         "title": "テザー、エセナラボへの戦略的投資を計画、DeFiでUSDTなどの流通拡大へ",
         "url": "https://news.yahoo.co.jp/articles/da1d8466648b3220eae3bfa9b689302aa3dd5eb8",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "預金がブロックチェーンで管理されると暮らしは何が変わる？みんなの銀行に聞いた──トークン化預金とは",
-        "url": "https://news.yahoo.co.jp/articles/f11f478a9e2456a80404698fe7ec90942286d25c",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-17": [
       {
+        "title": "コインチェック、USDC決済を開始──京都の寺院で賽銭に",
+        "url": "https://news.yahoo.co.jp/articles/2e42f336a54a189662fb5403e04bd414807ca309",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "コインチェック、USDC決済サービス「Coincheck Pay」提供開始。第1弾は京都寺社の賽銭受付に",
         "url": "https://news.yahoo.co.jp/articles/b5f7f46b37a38c7ecbe7a93c2fa8dcd0a6887aba",
         "source": "Yahoo",
@@ -24607,12 +24645,6 @@
       {
         "title": "テザー、エセナラボへの戦略的投資を計画、DeFiでUSDTなどの流通拡大へ",
         "url": "https://news.yahoo.co.jp/articles/da1d8466648b3220eae3bfa9b689302aa3dd5eb8",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "預金がブロックチェーンで管理されると暮らしは何が変わる？みんなの銀行に聞いた──トークン化預金とは",
-        "url": "https://news.yahoo.co.jp/articles/f11f478a9e2456a80404698fe7ec90942286d25c",
         "source": "Yahoo",
         "date": ""
       }
