@@ -871,6 +871,35 @@ const AI_SUM_VERSION = 3;            // 要点プロンプト/様式を変えた
 //   2026-12-11 実測：この2本から拾った2件は、どちらも別銘柄の要約になっていた
 //   （スバル興業(9632)の見出しにサツドラ(3544)の6月の事象／三井化学(4183)の見出しに7630）。
 const ROTATING_LIST = /\/markets\/equities\/[a-z]+\/index\.html?$/i;
+// ★JPXの「市場・上場・商品」配下の一覧ページ（index.html か / で終わるもの）も同じ扱い。
+//   2026-12-14 実測：TOKYO PRO Market の新規上場一覧（tpm/issues/index.html）で、
+//   ランドピア（716A）の見出しに PRO HOLDINGS（594A）の6月の要約が残っていた。
+//   同じ形でダブル・スコープ（市場区分変更一覧）・GROWTH VERSE（新規上場一覧）・OSEの制限値幅にも旧要約が残っていた。
+//   一覧は見出しの件と本文が対応しないので、個別資料を照合できるまで要約しない。
+//   さらに 02.html・03.html・01.html の形の常設ページも差し替え型だった（Codexの実データ確認）：
+//   国債先物の受渡適格銘柄一覧（12/4の見出しに7/3の要約）、規則改正新旧対照表（6/9の行と2/12の行の内容が混ざる）など。
+//   JPXで1件ごとの資料は /news/ か /corporate/news/ の下にあるか、PDF等の文書ファイル。それ以外は常設ページ＝一覧扱い。
+const JPX_HOST = /^https?:\/\/(www\.)?jpx\.co\.jp\//i;
+const JPX_ITEM_PATH = /^https?:\/\/(www\.)?jpx\.co\.jp\/(corporate\/)?news\//i;
+const JPX_NEWS_INDEX = /^https?:\/\/(www\.)?jpx\.co\.jp\/(corporate\/)?news(\/[^?#]*)?(\/index\.html?|\/)([?#].*)?$/i;   // news配下でも一覧そのもの
+const DOC_FILE = /^[^?#]*\.(pdf|xlsx?|csv|zip|docx?|pptx?)([?#].*)?$/i;   // 拡張子はパス部だけで見る（クエリ内の .pdf に釣られない）
+function isJpxStandingPage(url){
+  const u = String(url || '');
+  if (!JPX_HOST.test(u) || DOC_FILE.test(u)) return false;
+  return !JPX_ITEM_PATH.test(u) || JPX_NEWS_INDEX.test(u);
+}
+function isRotatingList(url){ return ROTATING_LIST.test(url || '') || isJpxStandingPage(url); }
+
+// ★要約は「どの見出し・日付に対して作ったか」を一緒に持つ（aiSumFor）。
+//   同じURLのまま見出しや日付が変わったら、その要約は別の件のもの＝捨てる。
+//   aiSumFor を持たない既存の要約は、更新（updated）を経たものだけ照合できないので捨てる。
+function aiSumKey(it){ return String(it.title || '') + '|' + String(it.date || ''); }
+function dropAiSummary(it){ delete it.aiSummary; delete it.aiSumV; delete it.aiSumFor; }
+function aiSumStale(it){
+  if (!Array.isArray(it.aiSummary)) return false;
+  if (it.aiSumFor !== undefined) return it.aiSumFor !== aiSumKey(it);
+  return it.updated === true;
+}
 
 // ★見出しに銘柄コードがあるのに、要約が別のコードしか挙げていない＝取り違え。
 //   見出しにコードが無いもの（「制限値幅の拡大：2銘柄」等）は、要約が銘柄を挙げるのが正しいので対象外。
@@ -896,23 +925,34 @@ function aiSumCodeMismatch(title, lines){
 const MAX_AI_PER_RUN = 20;           // 1巡回あたりの生成上限（コスト/レート制御＋本文取得の所要時間。未処理は次回以降に回る）
 async function aiSummarize(items){
   let made = 0, tried = 0, dropped = 0;
+  // ★既存の誤要約の掃除は、生成の上限（MAX_AI_PER_RUN）より前に全件へかける。
+  //   生成ループの中でやると、上限で break した後ろの項目に誤要約が残り続ける。
+  for (const it of items){
+    if (isRotatingList(it.url)){
+      if (it.aiSummary){ dropAiSummary(it); dropped++; }
+      it.aiSumSkip = 'rotating-list'; it.aiSumSkipV = AI_SUM_VERSION;
+      continue;
+    }
+    // 一覧判定を後で狭めたとき、一覧扱いの印が版縛りで残り続けないようにする
+    if (it.aiSumSkip === 'rotating-list'){ delete it.aiSumSkip; delete it.aiSumSkipV; }
+    // 古い要約を捨てたら、同じ版のスキップの印も解く（残すと作り直されない）
+    if (aiSumStale(it)){ dropAiSummary(it); delete it.aiSumSkip; delete it.aiSumSkipV; dropped++; }
+    if (Array.isArray(it.aiSummary) && aiSumCodeMismatch(it.title, it.aiSummary)){
+      dropAiSummary(it); dropped++;
+      it.aiSumSkip = 'code-mismatch'; it.aiSumSkipV = AI_SUM_VERSION;
+    }
+    // 残った既存の要約に、いまの見出し・日付を結びつける。
+    //   これは「以後に見出し・日付が変わったら捨てる」ための印で、要約の中身が正しいことの保証ではない
+    if (Array.isArray(it.aiSummary) && it.aiSumFor === undefined) it.aiSumFor = aiSumKey(it);
+  }
   for (const it of items){                                   // items は日付降順済み＝新しい更新から生成
     if (made >= MAX_AI_PER_RUN || tried >= MAX_AI_PER_RUN) break;   // 生成・試行の両方に上限（本文取得の負荷も抑制）
     if (isNoise(it.title)) continue;                         // サイト保守通知等のノイズは要約しない
     // 海外はAI要約を作らない。週次レポートは一次情報(官報の原文)に当たって書く方針なので、
     // 材料にAIの要約を混ぜない。あわせて本文取得とAI生成の枠(MAX_AI_PER_RUN)を国内に残す。
     if (it.region === 'overseas') continue;
-    // ★一覧ページ由来は要約を作らない。既にあるものも捨てる（本文が見出しの件と対応しないため）
-    if (ROTATING_LIST.test(it.url || '')){
-      if (it.aiSummary){ delete it.aiSummary; delete it.aiSumV; dropped++; }
-      it.aiSumSkip = 'rotating-list'; it.aiSumSkipV = AI_SUM_VERSION;
-      continue;
-    }
-    // ★既存の要約でも、見出しの銘柄コードと食い違うものは捨てる
-    if (Array.isArray(it.aiSummary) && aiSumCodeMismatch(it.title, it.aiSummary)){
-      delete it.aiSummary; delete it.aiSumV; dropped++;
-      it.aiSumSkip = 'code-mismatch'; it.aiSumSkipV = AI_SUM_VERSION;
-    }
+    // ★一覧ページ由来は要約を作らない（既存の要約は上の掃除で全件から外してある）
+    if (isRotatingList(it.url)) continue;
     // ★スキップは版で縛る。AI_SUM_VERSION を上げれば、取り違えで捨てたものも作り直す。
     //   こうしないと、一度の生成失敗が永久に要約なしを固定してしまう。
     if (it.aiSumSkip && it.aiSumSkipV === AI_SUM_VERSION) continue;
@@ -942,6 +982,7 @@ async function aiSummarize(items){
         }
         it.aiSummary = lines;
         it.aiSumV = AI_SUM_VERSION;
+        it.aiSumFor = aiSumKey(it);
         made++;
       }
     } catch(_){}
@@ -1057,12 +1098,16 @@ async function main(){
         // 巡回日に丸めた日付(url-clamped)は毎日前に進むので、ここで拾うと同じ項目が毎日「更新」として再浮上する。
         prev.date = it.date; if(it.title) prev.title = it.title; prev.detectedAt = nowIso; prev.updated = true;
         delete prev.enriched;                        // タイトル更新の可能性 → 法令連携を再算出
+        // ★旧要約は前の件のもの。見出し・日付が変わったら捨て、要約の版縛りのスキップも解く（2026-12-14）
+        dropAiSummary(prev); delete prev.aiSumSkip; delete prev.aiSumSkipV;
         addedItems.push(prev);
       } else if (it.dateSrc === 'row' && it.date && prev.date && it.date < prev.date){
         // 一覧の行に書かれた公表日が、蓄積済みの日付より前＝以前にURLの8桁（審議会の開催日）を
         // 公表日として取り込んでいた分。取得元の権威ある日付なので黙って下方修正する。
         // 新着でも更新でもないので addedItems に積まない＝Slackへ再通知しない。
         prev.date = it.date;
+        // ★日付が変わったので旧要約は照合できない。通知はせず、要約とスキップの印だけ捨てて作り直させる（2026-12-14 Codex指摘）
+        dropAiSummary(prev); delete prev.aiSumSkip; delete prev.aiSumSkipV;
       }
     }
   }
@@ -1154,4 +1199,4 @@ if (require.main === module) main();
 
 // RETRY_WAITS_MS はテストが待ち時間を詰めるために公開する（配列の中身を差し替えて使う）。
 // 本番で書き換えないこと。
-module.exports = { closeBrowser, ymdJst, ymdUtc, isoFromRSSDate, isNoise, isRegulatoryContext, titleClean, findDate, abs, parseRSS, parseHTML, parseFSA, discoverFsaMenus, fetchFedReg, SITES, WATCH_SITES, isOverseasItem, crawlSite, RETRY_WAITS_MS };
+module.exports = { closeBrowser, isRotatingList, aiSumStale, aiSumKey, aiSummarize, ymdJst, ymdUtc, isoFromRSSDate, isNoise, isRegulatoryContext, titleClean, findDate, abs, parseRSS, parseHTML, parseFSA, discoverFsaMenus, fetchFedReg, SITES, WATCH_SITES, isOverseasItem, crawlSite, RETRY_WAITS_MS };

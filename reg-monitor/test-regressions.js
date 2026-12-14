@@ -475,8 +475,10 @@ t('[形の確認] 巡回対象は「japan と書いてあるものを採る」�
   // 実行では「除外する形」との差が出ない（今は全件に region があるため）。
   // 差が出るのは region を書き落とした巡回先が足されたときだけなので、ここは形で守る。
   const src = fs.readFileSync(path.join(__dirname, 'crawler.js'), 'utf8');
-  assert.ok(/const WATCH_SITES = SITES\.filter\(s => s\.region === 'japan'\);/.test(src),
-    'WATCH_SITES が「japan を採る」形ではありません');
+  // 2026-12-06 に weeklyOnly（週次レポートの候補出し専用）が入った。
+  // 「japan を採る」形は保ったまま、weeklyOnly だけを落とす形であることを確かめる。
+  assert.ok(/const WATCH_SITES = SITES\.filter\(s => s\.region === 'japan' && !s\.weeklyOnly\);/.test(src),
+    'WATCH_SITES が「japan を採り weeklyOnly を落とす」形ではありません');
   assert.ok(/region が書かれていません/.test(src), 'region 未記入を止める検査が消えています');
 });
 t('WATCH_SITES は japan と書いてあるものだけを採る（除外ではなく採用）', () => {
@@ -489,10 +491,18 @@ t('WATCH_SITES に region:overseas が1件も入っていない', () => {
   const bad = C.WATCH_SITES.filter(s => s.region === 'overseas').map(s => s.name);
   assert.strictEqual(bad.length, 0, '海外の機関が巡回対象に残っています: ' + bad.join('、'));
 });
-t('WATCH_SITES は SITES の国内ぶんと一致する（国内を1つも落としていない）', () => {
-  const domestic = C.SITES.filter(s => s.region === 'japan').map(s => s.key);
-  assert.deepStrictEqual(C.WATCH_SITES.map(s => s.key), domestic);
-  assert.ok(domestic.length >= 7, '国内の巡回先が減っています（' + domestic.length + '件）');
+t('WATCH_SITES は SITES の国内ぶん（週次専用を除く）と一致する（国内を1つも落としていない）', () => {
+  const watchable = C.SITES.filter(s => s.region === 'japan' && !s.weeklyOnly).map(s => s.key);
+  assert.deepStrictEqual(C.WATCH_SITES.map(s => s.key), watchable);
+  assert.ok(watchable.length >= 7, '国内の巡回先が減っています（' + watchable.length + '件）');
+});
+t('weeklyOnly の国内機関は Watch に出さないが、SITES からは消えていない', () => {
+  // 2026-12-06 に情報セキュリティ・金融犯罪の機関を週次レポートの候補出し専用として足した。
+  // Watch（data.json・feed.xml）には出さない＝ここが崩れると Watch に無関係な記事が流れ込む。
+  const weeklyOnlyJp = C.SITES.filter(s => s.region === 'japan' && s.weeklyOnly).map(s => s.key);
+  assert.ok(weeklyOnlyJp.length > 0, '週次専用の国内機関が1件も無くなっています');
+  const inWatch = C.WATCH_SITES.map(s => s.key).filter(k => weeklyOnlyJp.includes(k));
+  assert.deepStrictEqual(inWatch, [], '週次専用の機関が巡回対象に入っています: ' + inWatch.join('、'));
 });
 t('SITES には海外を残す（週次レポートの候補出しが使うため）', () => {
   const names = C.SITES.filter(s => s.region === 'overseas').map(s => s.name);
@@ -907,7 +917,108 @@ async function asyncTests() {
   }
 }
 
-asyncTests().catch(e => {
+// ---- AI要約の取り違え（2026-12-14 ランドピア716Aの見出しに PRO HOLDINGS 594A の要約）----
+t('JPXの新規上場一覧（TOKYO PRO Market）は一覧扱い＝要約しない', () => {
+  assert.ok(C.isRotatingList('https://www.jpx.co.jp/equities/products/tpm/issues/index.html'));
+  assert.ok(C.isRotatingList('https://www.jpx.co.jp/listing/stocks/new/index.html'));
+  assert.ok(C.isRotatingList('https://www.jpx.co.jp/listing/stocks/transfers/index.html'));
+  assert.ok(C.isRotatingList('https://www.jpx.co.jp/markets/derivatives/price-limits/'));
+  assert.ok(C.isRotatingList('https://www.jpx.co.jp/markets/equities/suspended/index.html'));   // 12/11 の既存規則
+  assert.ok(C.isRotatingList('https://www.jpx.co.jp/listing/'));                                // 第1階層
+  assert.ok(C.isRotatingList('https://www.jpx.co.jp/equities/products/tpm/issues/index.html?page=2'));   // クエリ付き
+  assert.ok(C.isRotatingList('https://www.jpx.co.jp/derivatives/products/jgb/jgb-futures/02.html'));   // 番号名の常設ページ
+  assert.ok(C.isRotatingList('https://www.jpx.co.jp/rules-participants/rules/revise/03.html'));
+  assert.ok(C.isRotatingList('https://www.jpx.co.jp/listing/stocks/new/index.html?file=a.pdf'), 'クエリ内の .pdf で文書扱いにしている');
+  assert.ok(C.isRotatingList('https://www.jpx.co.jp/news/index.html'), 'news配下の一覧そのもの');
+  assert.ok(C.isRotatingList('https://www.jpx.co.jp/news/1023/'));
+});
+t('JPXの個別記事・PDFは一覧扱いにしない', () => {
+  assert.ok(!C.isRotatingList('https://www.jpx.co.jp/news/1023/20261210-12.html'));
+  assert.ok(!C.isRotatingList('https://www.jpx.co.jp/news/1031/20261214_01.html'));
+  assert.ok(!C.isRotatingList('https://www.jpx.co.jp/corporate/news/news-releases/0060/20261201-02.html'));
+  assert.ok(!C.isRotatingList('https://www.jpx.co.jp/equities/products/tpm/issues/tvdivq0000001abc-att/716A.pdf'));
+  assert.ok(!C.isRotatingList('https://www.fsa.go.jp/news/r8/ginkou/index.html'));
+  assert.ok(!C.isRotatingList(''));
+  assert.ok(!C.isRotatingList(undefined));
+});
+t('要約を作った見出し・日付と今の見出し・日付が違えば古い要約', () => {
+  const it = { title:'A社', date:'2026-06-19', aiSummary:['x'] };
+  it.aiSumFor = C.aiSumKey(it);
+  assert.strictEqual(C.aiSumStale(it), false);
+  it.title = 'B社';
+  assert.strictEqual(C.aiSumStale(it), true, '見出しが変わったのに古いと判定しない');
+  it.title = 'A社'; it.date = '2026-12-11';
+  assert.strictEqual(C.aiSumStale(it), true, '日付が変わったのに古いと判定しない');
+});
+t('照合の印を持たない既存の要約は、更新を経たものだけ古いとみなす', () => {
+  assert.strictEqual(C.aiSumStale({ title:'A', date:'d', aiSummary:['x'], updated:true }), true);
+  assert.strictEqual(C.aiSumStale({ title:'A', date:'d', aiSummary:['x'] }), false);
+  assert.strictEqual(C.aiSumStale({ title:'A', date:'d', updated:true }), false, '要約が無いものは対象外');
+});
+t('[形の確認] 同じURLで見出し・日付を更新するとき旧要約を捨てる', () => {
+  const src = fs.readFileSync(path.join(__dirname, 'crawler.js'), 'utf8');
+  assert.ok(/prev\.updated = true;[\s\S]{0,400}\n\s*dropAiSummary\(prev\); delete prev\.aiSumSkip; delete prev\.aiSumSkipV;/.test(src),
+    '同一URLの更新処理で旧要約と要約スキップの印を捨てていません');
+  assert.ok(/it\.date < prev\.date\)\{[\s\S]{0,500}\n\s*prev\.date = it\.date;[\s\S]{0,200}\n\s*dropAiSummary\(prev\); delete prev\.aiSumSkip; delete prev\.aiSumSkipV;/.test(src),
+    '日付の下方修正で旧要約を捨てていません');
+});
+
+async function aiSumTests() {
+  const savedFetch = global.fetch;
+  // 本文取得（GET）は空の200、AI生成（POST）は失敗させて掃除だけを見る。GETを例外にすると curl に落ちて外へ出る
+  global.fetch = async (u, o) => { if (o && o.method === 'POST') throw new Error('offline'); return { ok:true, status:200, text: async () => '' }; };
+  try {
+    // 生成上限（20件）を超える数の項目を前に置き、誤要約を最後尾に置く
+    const items = [];
+    for (let i = 0; i < 30; i++) items.push({ title:'通常の件' + i, date:'2026-12-1' + (i % 10), url:'https://example.test/a/' + i + '.html', lawrefs:[{label:'金融商品取引法'}] });
+    items.push({ title:'[東証]新規上場の承認（TOKYO PRO Market）：（株）ランドピア', date:'2026-12-11',
+      url:'https://www.jpx.co.jp/equities/products/tpm/issues/index.html', updated:true, aiSummary:['（株）PRO HOLDINGSがコード594Aで…'], aiSumV:3 });
+    items.push({ title:'別の更新', date:'2026-12-01', url:'https://example.test/z.html', aiSummary:['旧'], aiSumV:3, aiSumFor:'前の見出し|2026-06-01' });
+    // 更新の印が無い一覧ページ（＝古い要約の判定では捨てられない）。一覧判定だけで外れることを見る
+    items.push({ title:'[東証]新規上場の承認（グロース市場）：（株）例', date:'2026-11-18',
+      url:'https://www.jpx.co.jp/listing/stocks/new/index.html', aiSummary:['別会社の要約'], aiSumV:3 });
+    // 更新を経ていない正しい既存の要約は残し、いまの見出し・日付を結びつける
+    items.push({ title:'正しい既存', date:'2026-11-01', url:'https://example.test/ok.html', aiSummary:['正'], aiSumV:3 });
+    // 古い要約を捨てたら、同じ版のスキップの印も解く
+    items.push({ title:'新しい見出し', date:'2026-12-02', url:'https://example.test/sk.html', aiSummary:['旧'], aiSumV:3,
+      aiSumFor:'古い見出し|2026-06-01', aiSumSkip:'code-mismatch', aiSumSkipV:3 });
+    // 一覧でなくなったURLに残る一覧扱いの印は解く
+    items.push({ title:'個別記事', date:'2026-12-03', url:'https://example.test/was-list.html', aiSumSkip:'rotating-list', aiSumSkipV:3 });
+    await C.aiSummarize(items);
+    const lp = items[30], z = items[31], nw = items[32], ok = items[33], sk = items[34], wl = items[35];
+    try {
+      assert.ok(!lp.aiSummary, 'ランドピアの誤要約が残っています');
+      assert.strictEqual(lp.title, '[東証]新規上場の承認（TOKYO PRO Market）：（株）ランドピア');
+      assert.strictEqual(lp.date, '2026-12-11');
+      assert.strictEqual(lp.url, 'https://www.jpx.co.jp/equities/products/tpm/issues/index.html');
+      assert.ok(!z.aiSummary, '見出しが変わった旧要約が残っています');
+      assert.ok(!nw.aiSummary, '更新の印が無い一覧ページの要約が残っています');
+      assert.strictEqual(nw.aiSumSkip, 'rotating-list');
+      assert.deepStrictEqual(ok.aiSummary, ['正'], '正しい既存の要約まで捨てています');
+      assert.strictEqual(ok.aiSumFor, '正しい既存|2026-11-01', '既存の要約に見出し・日付を結びつけていません');
+      assert.ok(!sk.aiSummary && !sk.aiSumSkip, '古い要約を捨てたのにスキップの印が残っています');
+      assert.ok(!('aiSumV' in lp) && !('aiSumFor' in lp) && !('aiSumV' in z) && !('aiSumFor' in z) && !('aiSumSkipV' in sk),
+        '要約に付随する印（aiSumV・aiSumFor・aiSumSkipV）が残っています');
+      assert.ok(!('aiSumSkip' in wl) && !('aiSumSkipV' in wl), '一覧でなくなったのに一覧扱いの印が残っています');
+      pass++; console.log('  OK   誤要約の削除は生成上限（20件）と別に全件へ効く／見出し・日付・URLは残す');
+    } catch (e) { fail++; console.log(`  FAIL 誤要約の削除は生成上限と別に全件へ効く\n         ${e.message}`); }
+  } finally { global.fetch = savedFetch; }
+  // 新しく作った要約には、作ったときの見出し・日付を結びつける
+  global.fetch = async (u, o) => (o && o.method === 'POST')
+    ? { ok:true, status:200, json: async () => ({ lines:['（株）ランドピアの上場承認'] }) }
+    : { ok:true, status:200, text: async () => '' };
+  try {
+    const it = { title:'新しい件', date:'2026-12-14', url:'https://example.test/new.html', lawrefs:[{label:'金融商品取引法'}] };
+    await C.aiSummarize([it]);
+    try {
+      assert.deepStrictEqual(it.aiSummary, ['（株）ランドピアの上場承認']);
+      assert.strictEqual(it.aiSumFor, '新しい件|2026-12-14', '新しく作った要約に見出し・日付を結びつけていません');
+      pass++; console.log('  OK   新しく作った要約に見出し・日付を結びつける');
+    } catch (e) { fail++; console.log(`  FAIL 新しく作った要約に見出し・日付を結びつける\n         ${e.message}`); }
+  } finally { global.fetch = savedFetch; }
+}
+
+asyncTests().then(aiSumTests).catch(e => {
   // ハーネス自体が落ちたら、黙って成功扱いにしない
   fail++; console.log(`  FAIL 非同期テストのハーネスが落ちました\n         ${e && e.stack || e}`);
 }).then(() => {
