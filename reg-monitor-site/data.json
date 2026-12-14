@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-14T03:49:03.417Z",
+  "generatedAt": "2026-12-14T05:19:51.215Z",
   "items": [
+    {
+      "agency": "日本取引所グループ",
+      "title": "[東証]新規上場日の初値決定前の気配運用について：スマートニュース（株）",
+      "url": "https://www.jpx.co.jp/news/1031/20261214_01.html",
+      "date": "2026-12-14",
+      "region": "japan",
+      "detectedAt": "2026-12-14T05:19:51.215Z",
+      "enriched": "2026-12-14T05:19:57.276Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "スマートニュース（株）（コード676A）の新規上場日（12月15日）における初値決定前の気配運用として、板中心値段1,400円から開始し、上限値幅3,220円（更新幅70円・10分間隔）、下限値幅1,050円（通常幅・3分間隔）で気配更新を実施。",
+        "取引参加者は同日の売買において成行呼値を禁止し、注文受付価格を350円以上5,600円以下の範囲で発注すること。初値決定まで制限値幅は適用されず、初値決定後に初値を基準値段として制限値幅が適用される。",
+        "本気配運用は東証の新規上場銘柄の初値決定前プロセスを定める売買管理基準に基づくもので、同日立会開始時に適用開始。東証株式部売買監理グループ（03-3666-0141）が問合せ窓口。"
+      ],
+      "aiSumV": 3
+    },
     {
       "agency": "日本銀行",
       "title": "営業毎旬報告（12月10日現在）",
@@ -24575,6 +24591,12 @@
     ],
     "429M60000002007": [
       {
+        "title": "ビットコイン、ネオクラウド懸念和らぐ 今週はG20和平協議に注目【楽天ウォレットDaily Report】",
+        "url": "https://news.yahoo.co.jp/articles/b9a10f321feec59d869784ce356c97081f412a09",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "中国10年債利回りが過去最低に──本土の銀行、香港で金のトークン化に乗り出す【価格分析】",
         "url": "https://news.yahoo.co.jp/articles/f9bb78384c40e906194a36b21f2504b7a23dc3be",
         "source": "Yahoo",
@@ -24601,18 +24623,18 @@
       {
         "title": "トランプ・メディア株、上場来安値を再び更新──ビットコインの急落が財務を圧迫",
         "url": "https://news.yahoo.co.jp/articles/053b00089d0caa201f876ca9647f014adca6ffff",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "テザー、エセナラボへの戦略的投資を計画、DeFiでUSDTなどの流通拡大へ",
-        "url": "https://news.yahoo.co.jp/articles/da1d8466648b3220eae3bfa9b689302aa3dd5eb8",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-16": [
       {
+        "title": "ビットコイン、ネオクラウド懸念和らぐ 今週はG20和平協議に注目【楽天ウォレットDaily Report】",
+        "url": "https://news.yahoo.co.jp/articles/b9a10f321feec59d869784ce356c97081f412a09",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "中国10年債利回りが過去最低に──本土の銀行、香港で金のトークン化に乗り出す【価格分析】",
         "url": "https://news.yahoo.co.jp/articles/f9bb78384c40e906194a36b21f2504b7a23dc3be",
         "source": "Yahoo",
@@ -24639,12 +24661,6 @@
       {
         "title": "トランプ・メディア株、上場来安値を再び更新──ビットコインの急落が財務を圧迫",
         "url": "https://news.yahoo.co.jp/articles/053b00089d0caa201f876ca9647f014adca6ffff",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "テザー、エセナラボへの戦略的投資を計画、DeFiでUSDTなどの流通拡大へ",
-        "url": "https://news.yahoo.co.jp/articles/da1d8466648b3220eae3bfa9b689302aa3dd5eb8",
         "source": "Yahoo",
         "date": ""
       }
