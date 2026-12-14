@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-14T05:19:51.215Z",
+  "generatedAt": "2026-12-14T07:04:55.334Z",
   "items": [
+    {
+      "agency": "日本取引所グループ",
+      "title": "[東証]プライム市場からスタンダード市場への変更：ダブル・スコープ（株）",
+      "url": "https://www.jpx.co.jp/listing/stocks/transfers/index.html",
+      "date": "2026-12-14",
+      "detectedAt": "2026-12-14T07:04:55.334Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "（株）クスリのアオキホールディングス（証券コード3549）は2026年6月19日付でプライム市場からスタンダード市場への市場区分変更を実施する。",
+        "同社はプライム市場の上場適格性要件を満たさなくなったため、スタンダード市場への変更対象となり、投資家は市場区分変更に伴う流動性や開示基準の変化に留意する必要がある。",
+        "市場区分変更は有価証券上場規程施行規則に基づき実施され、変更日2026年6月19日からスタンダード市場の適用基準が適用される。"
+      ],
+      "aiSumV": 3,
+      "updated": true,
+      "enriched": "2026-12-14T07:05:25.233Z"
+    },
+    {
+      "agency": "金融庁",
+      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年12月４日）：金融庁",
+      "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261204-1.html",
+      "date": "2026-12-14",
+      "region": "japan",
+      "detectedAt": "2026-12-14T07:04:55.334Z",
+      "enriched": "2026-12-14T07:05:25.233Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "令和９年度予算編成の基本方針に基づき、「強い経済」実現と「財政の持続可能性」確保の両立を方針とし、補正予算依存からの脱却・基金返納など従来実施されなかった施策に取り組む。",
+        "個人向け国債プラスが11月から開始され商品性見直しが年末に向けて進行中で、多様な資金形成ニーズ対応と若年層を含む幅広い購入者層確保を期待する目標。",
+        "JT傘下のロシア現地法人が大統領令により暫定管理下に置かれた事案について、財務大臣は株主官庁の立場で抗議し、茂木外務大臣が対応に当たる。"
+      ],
+      "aiSumV": 3
+    },
     {
       "agency": "日本取引所グループ",
       "title": "[東証]新規上場日の初値決定前の気配運用について：スマートニュース（株）",
@@ -3064,22 +3096,6 @@
         "カウンターパーティ信用リスク及びLCRに係る基準の技術的改訂について市中協議を実施することに合意。協議文書は2026年11月後半に公表予定。"
       ],
       "aiSumV": 3
-    },
-    {
-      "agency": "日本取引所グループ",
-      "title": "[東証]スタンダード市場からプライム市場への変更：（株）ベルテクスコーポレーション",
-      "url": "https://www.jpx.co.jp/listing/stocks/transfers/index.html",
-      "date": "2026-11-24",
-      "detectedAt": "2026-11-24T07:47:07.996Z",
-      "enrichV": 2,
-      "aiSummary": [
-        "（株）クスリのアオキホールディングス（証券コード3549）は2026年6月19日付でプライム市場からスタンダード市場への市場区分変更を実施する。",
-        "同社はプライム市場の上場適格性要件を満たさなくなったため、スタンダード市場への変更対象となり、投資家は市場区分変更に伴う流動性や開示基準の変化に留意する必要がある。",
-        "市場区分変更は有価証券上場規程施行規則に基づき実施され、変更日2026年6月19日からスタンダード市場の適用基準が適用される。"
-      ],
-      "aiSumV": 3,
-      "updated": true,
-      "enriched": "2026-11-24T07:47:14.030Z"
     },
     {
       "agency": "日本銀行",
@@ -24783,6 +24799,18 @@
     ],
     "505M60000002048": [
       {
+        "title": "松屋銀座でステーブルコイン決済の実証開始、USDCとJPYC対応。JCB・デジガレ・CPSと実施",
+        "url": "https://news.yahoo.co.jp/articles/2d3e3cc294d7c78d26d622b13433524e4bc1dc96",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "松屋銀座でステーブルコイン決済の実証実験 USDC・JPYC対応",
+        "url": "https://news.yahoo.co.jp/articles/5641507c38cf70178733e44a076f34974b57a24f",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "ステーブルコイン約104億ドル、米制裁下の露企業に＝英紙",
         "url": "https://news.yahoo.co.jp/articles/0fd9d6844dcf185271ff529bff652f371894370b",
         "source": "Yahoo",
@@ -24803,24 +24831,24 @@
       {
         "title": "コインチェック、USDC決済サービス「Coincheck Pay」提供開始。第1弾は京都寺社の賽銭受付に",
         "url": "https://news.yahoo.co.jp/articles/b5f7f46b37a38c7ecbe7a93c2fa8dcd0a6887aba",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "カードのポイントを円建てステーブルコインに交換できるように──暗号資産ステーブルコインの受け取り方",
-        "url": "https://news.yahoo.co.jp/articles/45c41936b94828d07cb7ea7eca0076f8c9dc28be",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "アプラス、ポイント交換先に円建てステーブルコイン「JPYSC」を追加",
-        "url": "https://news.yahoo.co.jp/articles/8cef15f4f4d6576db5debeb596e0599b711c0678",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-17": [
       {
+        "title": "松屋銀座でステーブルコイン決済の実証開始、USDCとJPYC対応。JCB・デジガレ・CPSと実施",
+        "url": "https://news.yahoo.co.jp/articles/2d3e3cc294d7c78d26d622b13433524e4bc1dc96",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "松屋銀座でステーブルコイン決済の実証実験 USDC・JPYC対応",
+        "url": "https://news.yahoo.co.jp/articles/5641507c38cf70178733e44a076f34974b57a24f",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "ステーブルコイン約104億ドル、米制裁下の露企業に＝英紙",
         "url": "https://news.yahoo.co.jp/articles/0fd9d6844dcf185271ff529bff652f371894370b",
         "source": "Yahoo",
@@ -24841,18 +24869,6 @@
       {
         "title": "コインチェック、USDC決済サービス「Coincheck Pay」提供開始。第1弾は京都寺社の賽銭受付に",
         "url": "https://news.yahoo.co.jp/articles/b5f7f46b37a38c7ecbe7a93c2fa8dcd0a6887aba",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "カードのポイントを円建てステーブルコインに交換できるように──暗号資産ステーブルコインの受け取り方",
-        "url": "https://news.yahoo.co.jp/articles/45c41936b94828d07cb7ea7eca0076f8c9dc28be",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "アプラス、ポイント交換先に円建てステーブルコイン「JPYSC」を追加",
-        "url": "https://news.yahoo.co.jp/articles/8cef15f4f4d6576db5debeb596e0599b711c0678",
         "source": "Yahoo",
         "date": ""
       }
@@ -25453,6 +25469,12 @@
     ],
     "415AC0000000057": [
       {
+        "title": "楽天証券情報流出で集団提訴へ 来年2月にも、損害賠償請求",
+        "url": "https://news.yahoo.co.jp/articles/818f4ca628baa5e00cf0ecc79567e763dbb33ae4",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "個人情報ダダ漏れ時代の「集団訴訟」超入門",
         "url": "https://news.yahoo.co.jp/articles/674d1132fd1436ecf331005d2f8986770c34d4b4",
         "source": "Yahoo",
@@ -25479,18 +25501,18 @@
       {
         "title": "1:12古い運転免許証を警備部門に引き渡し 長崎県警が県議会で経緯説明 個人情報は消去へ",
         "url": "https://news.yahoo.co.jp/articles/7a29ca7b87ddcd2fb3bceef278209b2779cec0d3",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "「カルテ」情報流出の影響拡大、２億件超す可能性",
-        "url": "https://news.yahoo.co.jp/articles/13030b17b93cd235718f35abc05f179215af5da3",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "415CO0000000507": [
       {
+        "title": "楽天証券情報流出で集団提訴へ 来年2月にも、損害賠償請求",
+        "url": "https://news.yahoo.co.jp/articles/818f4ca628baa5e00cf0ecc79567e763dbb33ae4",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "個人情報ダダ漏れ時代の「集団訴訟」超入門",
         "url": "https://news.yahoo.co.jp/articles/674d1132fd1436ecf331005d2f8986770c34d4b4",
         "source": "Yahoo",
@@ -25517,18 +25539,18 @@
       {
         "title": "1:12古い運転免許証を警備部門に引き渡し 長崎県警が県議会で経緯説明 個人情報は消去へ",
         "url": "https://news.yahoo.co.jp/articles/7a29ca7b87ddcd2fb3bceef278209b2779cec0d3",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "「カルテ」情報流出の影響拡大、２億件超す可能性",
-        "url": "https://news.yahoo.co.jp/articles/13030b17b93cd235718f35abc05f179215af5da3",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "428M60020000003": [
       {
+        "title": "楽天証券情報流出で集団提訴へ 来年2月にも、損害賠償請求",
+        "url": "https://news.yahoo.co.jp/articles/818f4ca628baa5e00cf0ecc79567e763dbb33ae4",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "個人情報ダダ漏れ時代の「集団訴訟」超入門",
         "url": "https://news.yahoo.co.jp/articles/674d1132fd1436ecf331005d2f8986770c34d4b4",
         "source": "Yahoo",
@@ -25555,12 +25577,6 @@
       {
         "title": "1:12古い運転免許証を警備部門に引き渡し 長崎県警が県議会で経緯説明 個人情報は消去へ",
         "url": "https://news.yahoo.co.jp/articles/7a29ca7b87ddcd2fb3bceef278209b2779cec0d3",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "「カルテ」情報流出の影響拡大、２億件超す可能性",
-        "url": "https://news.yahoo.co.jp/articles/13030b17b93cd235718f35abc05f179215af5da3",
         "source": "Yahoo",
         "date": ""
       }
