@@ -1,6 +1,70 @@
 {
-  "generatedAt": "2026-12-14T07:04:55.334Z",
+  "generatedAt": "2026-12-14T08:35:36.149Z",
   "items": [
+    {
+      "agency": "金融庁",
+      "title": "金融審議会「ディスクロージャーワーキング・グループ」（第８回）の開催の公表",
+      "url": "https://www.fsa.go.jp/news/r8/singi/20261221.html",
+      "date": "2026-12-14",
+      "region": "japan",
+      "detectedAt": "2026-12-14T08:35:36.149Z",
+      "enriched": "2026-12-14T08:36:05.336Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "金融審議会ディスクロージャーワーキング・グループ第８回が令和８年12月21日9時30分から中央合同庁舎第７号館で開催され、ヒアリングと討議が議事に含まれる。",
+        "会議は一般傍聴席を設けず、YouTube配信により視聴可能であり、企画市場局企業開示課が所管している。",
+        "議事録は会議後に金融庁ウェブサイトにて公表される予定であり、配信画面・内容の他サイトへの転載および著作権法範囲超過の複製は禁止される。"
+      ],
+      "aiSumV": 3
+    },
+    {
+      "agency": "金融庁",
+      "title": "金融経済教育イベント「ワニーサと学ぶ 未来のためのお金の教室 in宮崎」の開催の公表",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261214/20261214.html",
+      "date": "2026-12-14",
+      "region": "japan",
+      "detectedAt": "2026-12-14T08:35:36.149Z",
+      "enriched": "2026-12-14T08:36:05.336Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "金融庁は2027年1月23日にイオンモール宮崎でワニーサキャラクターを活用した金融経済教育イベントを開催し、ステージショー・ミニ講義・ワークショップを実施する。",
+        "家族向けの金融経済教育イベント実施にあたり、協力企業はコンテンツ提供またはブース出展を通じて金融概念理解を支援し、過度な商品宣伝は禁止される。",
+        "協力企業の選考基準は統合報告書・有価証券報告書等で確認できるCSR実績を有すること、および地域の子どもが身近に感じる地域代表企業であることとされている。"
+      ],
+      "aiSumV": 3
+    },
+    {
+      "agency": "日本銀行",
+      "title": "日本銀行が保有する国債の銘柄別残高",
+      "url": "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+      "date": "2026-12-14",
+      "region": "japan",
+      "detectedAt": "2026-12-14T08:35:36.149Z",
+      "enriched": "2026-12-14T08:36:05.336Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "日本銀行が保有する国債の銘柄別残高をExcel形式で公表。残高データは日々更新され、保有する国債銘柄ごとの金額・割合などが記録される。",
+        "日本銀行および国債の取引・保有状況を把握する必要がある市場参加者・金融機関が、公表データを参照して国債市場の流動性・中央銀行のポジション等を分析。",
+        "公開情報として継続的に提供される。日本銀行の金融調節・国債管理政策の透明性確保に関連。"
+      ],
+      "aiSumV": 3
+    },
+    {
+      "agency": "JVCEA",
+      "title": "新規取扱銘柄のお知らせ",
+      "url": "https://jvcea.or.jp/information/statistics-reports/20261214-001/",
+      "date": "2026-12-14",
+      "region": "japan",
+      "detectedAt": "2026-12-14T08:35:36.149Z",
+      "enriched": "2026-12-14T08:36:05.336Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "JVCEA会員が2026年12月14日より、ユーエスディーエス（USDS）及びサピエン（SAPIEN）の2銘柄の暗号資産の取扱いを開始した。",
+        "会員は新規取扱銘柄につき暗号資産概要説明書を確認し、取扱開始日から適切に顧客に情報提供する必要がある。",
+        "新規銘柄の取扱開始日は2026年12月14日であり、JVCEAの統計情報・取扱銘柄関連カテゴリーで公表されている。"
+      ],
+      "aiSumV": 3
+    },
     {
       "agency": "日本取引所グループ",
       "title": "[東証]プライム市場からスタンダード市場への変更：ダブル・スコープ（株）",
@@ -24799,6 +24863,24 @@
     ],
     "505M60000002048": [
       {
+        "title": "SBI、韓国Kbankとステーブルコイン送金・決済で基本合意。JPYSC活用検証へ",
+        "url": "https://news.yahoo.co.jp/articles/de7588647280cbb7eb78772760ef50991c6aff53",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "SBIホールディングスとKbank、円建てステーブルコインJPYSCで日韓間の送金を検証へ",
+        "url": "https://news.yahoo.co.jp/articles/f572c60fc05a90b29b7f6e2bc615e80732400c32",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "高額品の売場でもスマホで支払い、訪日客向けに来年2月まで──暗号資産ステーブルコインで払える百貨店",
+        "url": "https://news.yahoo.co.jp/articles/f7d7793b8ff33254e2886207879ec0d69f6b144b",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "松屋銀座でステーブルコイン決済の実証開始、USDCとJPYC対応。JCB・デジガレ・CPSと実施",
         "url": "https://news.yahoo.co.jp/articles/2d3e3cc294d7c78d26d622b13433524e4bc1dc96",
         "source": "Yahoo",
@@ -24813,30 +24895,30 @@
       {
         "title": "ステーブルコイン約104億ドル、米制裁下の露企業に＝英紙",
         "url": "https://news.yahoo.co.jp/articles/0fd9d6844dcf185271ff529bff652f371894370b",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "訪日客は米ドル建て、国内客は円建てで払う実証、1月から通天閣で──暗号資産ステーブルコインの使い方",
-        "url": "https://news.yahoo.co.jp/articles/bec4aa5332d4406d7e1a576e96dd45d23c49b153",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "コインチェック、USDC決済を開始──京都の寺院で賽銭に",
-        "url": "https://news.yahoo.co.jp/articles/2e42f336a54a189662fb5403e04bd414807ca309",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "コインチェック、USDC決済サービス「Coincheck Pay」提供開始。第1弾は京都寺社の賽銭受付に",
-        "url": "https://news.yahoo.co.jp/articles/b5f7f46b37a38c7ecbe7a93c2fa8dcd0a6887aba",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-17": [
       {
+        "title": "SBI、韓国Kbankとステーブルコイン送金・決済で基本合意。JPYSC活用検証へ",
+        "url": "https://news.yahoo.co.jp/articles/de7588647280cbb7eb78772760ef50991c6aff53",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "SBIホールディングスとKbank、円建てステーブルコインJPYSCで日韓間の送金を検証へ",
+        "url": "https://news.yahoo.co.jp/articles/f572c60fc05a90b29b7f6e2bc615e80732400c32",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "高額品の売場でもスマホで支払い、訪日客向けに来年2月まで──暗号資産ステーブルコインで払える百貨店",
+        "url": "https://news.yahoo.co.jp/articles/f7d7793b8ff33254e2886207879ec0d69f6b144b",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "松屋銀座でステーブルコイン決済の実証開始、USDCとJPYC対応。JCB・デジガレ・CPSと実施",
         "url": "https://news.yahoo.co.jp/articles/2d3e3cc294d7c78d26d622b13433524e4bc1dc96",
         "source": "Yahoo",
@@ -24851,24 +24933,6 @@
       {
         "title": "ステーブルコイン約104億ドル、米制裁下の露企業に＝英紙",
         "url": "https://news.yahoo.co.jp/articles/0fd9d6844dcf185271ff529bff652f371894370b",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "訪日客は米ドル建て、国内客は円建てで払う実証、1月から通天閣で──暗号資産ステーブルコインの使い方",
-        "url": "https://news.yahoo.co.jp/articles/bec4aa5332d4406d7e1a576e96dd45d23c49b153",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "コインチェック、USDC決済を開始──京都の寺院で賽銭に",
-        "url": "https://news.yahoo.co.jp/articles/2e42f336a54a189662fb5403e04bd414807ca309",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "コインチェック、USDC決済サービス「Coincheck Pay」提供開始。第1弾は京都寺社の賽銭受付に",
-        "url": "https://news.yahoo.co.jp/articles/b5f7f46b37a38c7ecbe7a93c2fa8dcd0a6887aba",
         "source": "Yahoo",
         "date": ""
       }
@@ -25469,6 +25533,18 @@
     ],
     "415AC0000000057": [
       {
+        "title": "外国人の免許更新時の個人情報、薬物や窃盗捜査でも不正流用か",
+        "url": "https://news.yahoo.co.jp/articles/177797b130e140a6ca04c9603f80f34d1a7f1f17",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "ヨドバシカメラに不正アクセス、顧客のメールアドレス約1043万件が流出 外部連携システムが標的に",
+        "url": "https://news.yahoo.co.jp/articles/d55be368a43a978bc437b40b8af48ec3a29cc229",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "楽天証券情報流出で集団提訴へ 来年2月にも、損害賠償請求",
         "url": "https://news.yahoo.co.jp/articles/818f4ca628baa5e00cf0ecc79567e763dbb33ae4",
         "source": "Yahoo",
@@ -25489,24 +25565,24 @@
       {
         "title": "情報漏洩の公表で顧客が知りたいことは何か？広報技術でなく、ガバナンスの問題",
         "url": "https://news.yahoo.co.jp/articles/40ce618c2e09dce4f922015db4f142f3ad639fef",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "3:55回収免許証の不正流用 大分県警本部長が謝罪、実態調査へ 弁護士「個人情報保護法違反の可能性高い」",
-        "url": "https://news.yahoo.co.jp/articles/a56f2559f4ca5511189ebea57279cb24e2f14622",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "1:12古い運転免許証を警備部門に引き渡し 長崎県警が県議会で経緯説明 個人情報は消去へ",
-        "url": "https://news.yahoo.co.jp/articles/7a29ca7b87ddcd2fb3bceef278209b2779cec0d3",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "415CO0000000507": [
       {
+        "title": "外国人の免許更新時の個人情報、薬物や窃盗捜査でも不正流用か",
+        "url": "https://news.yahoo.co.jp/articles/177797b130e140a6ca04c9603f80f34d1a7f1f17",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "ヨドバシカメラに不正アクセス、顧客のメールアドレス約1043万件が流出 外部連携システムが標的に",
+        "url": "https://news.yahoo.co.jp/articles/d55be368a43a978bc437b40b8af48ec3a29cc229",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "楽天証券情報流出で集団提訴へ 来年2月にも、損害賠償請求",
         "url": "https://news.yahoo.co.jp/articles/818f4ca628baa5e00cf0ecc79567e763dbb33ae4",
         "source": "Yahoo",
@@ -25527,24 +25603,24 @@
       {
         "title": "情報漏洩の公表で顧客が知りたいことは何か？広報技術でなく、ガバナンスの問題",
         "url": "https://news.yahoo.co.jp/articles/40ce618c2e09dce4f922015db4f142f3ad639fef",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "3:55回収免許証の不正流用 大分県警本部長が謝罪、実態調査へ 弁護士「個人情報保護法違反の可能性高い」",
-        "url": "https://news.yahoo.co.jp/articles/a56f2559f4ca5511189ebea57279cb24e2f14622",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "1:12古い運転免許証を警備部門に引き渡し 長崎県警が県議会で経緯説明 個人情報は消去へ",
-        "url": "https://news.yahoo.co.jp/articles/7a29ca7b87ddcd2fb3bceef278209b2779cec0d3",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "428M60020000003": [
       {
+        "title": "外国人の免許更新時の個人情報、薬物や窃盗捜査でも不正流用か",
+        "url": "https://news.yahoo.co.jp/articles/177797b130e140a6ca04c9603f80f34d1a7f1f17",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "ヨドバシカメラに不正アクセス、顧客のメールアドレス約1043万件が流出 外部連携システムが標的に",
+        "url": "https://news.yahoo.co.jp/articles/d55be368a43a978bc437b40b8af48ec3a29cc229",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "楽天証券情報流出で集団提訴へ 来年2月にも、損害賠償請求",
         "url": "https://news.yahoo.co.jp/articles/818f4ca628baa5e00cf0ecc79567e763dbb33ae4",
         "source": "Yahoo",
@@ -25565,18 +25641,6 @@
       {
         "title": "情報漏洩の公表で顧客が知りたいことは何か？広報技術でなく、ガバナンスの問題",
         "url": "https://news.yahoo.co.jp/articles/40ce618c2e09dce4f922015db4f142f3ad639fef",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "3:55回収免許証の不正流用 大分県警本部長が謝罪、実態調査へ 弁護士「個人情報保護法違反の可能性高い」",
-        "url": "https://news.yahoo.co.jp/articles/a56f2559f4ca5511189ebea57279cb24e2f14622",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "1:12古い運転免許証を警備部門に引き渡し 長崎県警が県議会で経緯説明 個人情報は消去へ",
-        "url": "https://news.yahoo.co.jp/articles/7a29ca7b87ddcd2fb3bceef278209b2779cec0d3",
         "source": "Yahoo",
         "date": ""
       }
