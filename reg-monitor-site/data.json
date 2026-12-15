@@ -1,6 +1,40 @@
 {
-  "generatedAt": "2026-12-15T04:08:15.900Z",
+  "generatedAt": "2026-12-15T05:38:55.912Z",
   "items": [
+    {
+      "agency": "日本公認会計士協会",
+      "title": "【重要】協会ウェブサイトのメンテナンスに伴う閲覧制限の実施について",
+      "url": "https://jicpa.or.jp/news/information/2026/20261215cjh.html",
+      "date": "2026-12-15",
+      "region": "japan",
+      "detectedAt": "2026-12-15T05:38:55.912Z",
+      "enriched": "2026-12-15T05:39:24.113Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "本文が存在しない（403エラーのため）ため、具体的な内容の抽出ができません。協会ウェブサイトのメンテナンス実施に伴う閲覧制限に関する情報は本文に記載されていません。",
+        "詳細な対応が必要な場合は、日本公認会計士協会に直接問い合わせて、メンテナンス期間・対象ページ・復旧予定時刻等の具体情報を確認してください。",
+        "2026年12月15日の公表日時点で本文が利用できないため、メンテナンス期間の開始日時・終了予定日時・影響対象等の詳細情報は不明です。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "【重要】協会ウェブサイトのメンテナンスに伴う閲覧制限の実施について|2026-12-15"
+    },
+    {
+      "agency": "日本公認会計士協会",
+      "title": "代表者等住所非表示措置の対象拡大について",
+      "url": "https://jicpa.or.jp/news/information/2026/20261215xvb.html",
+      "date": "2026-12-15",
+      "region": "japan",
+      "detectedAt": "2026-12-15T05:38:55.912Z",
+      "enriched": "2026-12-15T05:39:24.113Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "本文が取得できず、タイトル・関連法令情報のみでは具体的な改正内容（対象者の拡大範囲・適用開始日・必要な手続）が判断不可能",
+        "日本公認会計士協会による通知であり公認会計士等の登録制度に関わる可能性が高いが、本文なしでは対象拡大の具体内容を特定できない",
+        "詳細な本文公表物の確認が必要であり、現時点では具体的な実務対応を記述できない"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "代表者等住所非表示措置の対象拡大について|2026-12-15"
+    },
     {
       "agency": "日本証券業協会",
       "title": "2025年度感謝状受領の様子（今井内閣府副大臣からの感謝状の受領）",
@@ -25858,12 +25892,6 @@
         "date": ""
       },
       {
-        "title": "「オルツ」粉飾決算事件 金融商品取引法違反の罪に問われた前社長に懲役2年6か月の実刑判決 東京地裁",
-        "url": "https://news.yahoo.co.jp/articles/719d4563c0f61730788923ea704ad5f8d2514e77",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "オルツ粉飾、元CFOに実刑判決 金融商品取引法違反、東京地裁",
         "url": "https://news.yahoo.co.jp/articles/02e42f5cb0dd4e570b8a1c76e9c3583520e00567",
         "source": "Yahoo",
@@ -25878,6 +25906,12 @@
       {
         "title": "「オルツ」元最高財務責任者に実刑判決 人工知能開発を手がけ、東証グロースに上場していた「オルツ」の粉飾決算事件で、金融商品取引法違反罪に問われた元最高財務責任者の日置友輔被告（36）に東京地裁は8",
         "url": "https://news.yahoo.co.jp/articles/f4dd6c12667492fb013d3e707a39e6de7d3ba93d",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "メタバース投資で36億円集めたか 金商法違反容疑で7人逮捕 福岡県警など",
+        "url": "https://news.yahoo.co.jp/articles/2ff9ef49f508270dbc149eed44e7e0a4cd0e15d3",
         "source": "Yahoo",
         "date": ""
       }
@@ -25896,12 +25930,6 @@
         "date": ""
       },
       {
-        "title": "「オルツ」粉飾決算事件 金融商品取引法違反の罪に問われた前社長に懲役2年6か月の実刑判決 東京地裁",
-        "url": "https://news.yahoo.co.jp/articles/719d4563c0f61730788923ea704ad5f8d2514e77",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "オルツ粉飾、元CFOに実刑判決 金融商品取引法違反、東京地裁",
         "url": "https://news.yahoo.co.jp/articles/02e42f5cb0dd4e570b8a1c76e9c3583520e00567",
         "source": "Yahoo",
@@ -25916,6 +25944,12 @@
       {
         "title": "「オルツ」元最高財務責任者に実刑判決 人工知能開発を手がけ、東証グロースに上場していた「オルツ」の粉飾決算事件で、金融商品取引法違反罪に問われた元最高財務責任者の日置友輔被告（36）に東京地裁は8",
         "url": "https://news.yahoo.co.jp/articles/f4dd6c12667492fb013d3e707a39e6de7d3ba93d",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "メタバース投資で36億円集めたか 金商法違反容疑で7人逮捕 福岡県警など",
+        "url": "https://news.yahoo.co.jp/articles/2ff9ef49f508270dbc149eed44e7e0a4cd0e15d3",
         "source": "Yahoo",
         "date": ""
       }
@@ -25934,12 +25968,6 @@
         "date": ""
       },
       {
-        "title": "「オルツ」粉飾決算事件 金融商品取引法違反の罪に問われた前社長に懲役2年6か月の実刑判決 東京地裁",
-        "url": "https://news.yahoo.co.jp/articles/719d4563c0f61730788923ea704ad5f8d2514e77",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "オルツ粉飾、元CFOに実刑判決 金融商品取引法違反、東京地裁",
         "url": "https://news.yahoo.co.jp/articles/02e42f5cb0dd4e570b8a1c76e9c3583520e00567",
         "source": "Yahoo",
@@ -25954,6 +25982,12 @@
       {
         "title": "「オルツ」元最高財務責任者に実刑判決 人工知能開発を手がけ、東証グロースに上場していた「オルツ」の粉飾決算事件で、金融商品取引法違反罪に問われた元最高財務責任者の日置友輔被告（36）に東京地裁は8",
         "url": "https://news.yahoo.co.jp/articles/f4dd6c12667492fb013d3e707a39e6de7d3ba93d",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "メタバース投資で36億円集めたか 金商法違反容疑で7人逮捕 福岡県警など",
+        "url": "https://news.yahoo.co.jp/articles/2ff9ef49f508270dbc149eed44e7e0a4cd0e15d3",
         "source": "Yahoo",
         "date": ""
       }
@@ -25972,12 +26006,6 @@
         "date": ""
       },
       {
-        "title": "「オルツ」粉飾決算事件 金融商品取引法違反の罪に問われた前社長に懲役2年6か月の実刑判決 東京地裁",
-        "url": "https://news.yahoo.co.jp/articles/719d4563c0f61730788923ea704ad5f8d2514e77",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "オルツ粉飾、元CFOに実刑判決 金融商品取引法違反、東京地裁",
         "url": "https://news.yahoo.co.jp/articles/02e42f5cb0dd4e570b8a1c76e9c3583520e00567",
         "source": "Yahoo",
@@ -25992,6 +26020,12 @@
       {
         "title": "「オルツ」元最高財務責任者に実刑判決 人工知能開発を手がけ、東証グロースに上場していた「オルツ」の粉飾決算事件で、金融商品取引法違反罪に問われた元最高財務責任者の日置友輔被告（36）に東京地裁は8",
         "url": "https://news.yahoo.co.jp/articles/f4dd6c12667492fb013d3e707a39e6de7d3ba93d",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "メタバース投資で36億円集めたか 金商法違反容疑で7人逮捕 福岡県警など",
+        "url": "https://news.yahoo.co.jp/articles/2ff9ef49f508270dbc149eed44e7e0a4cd0e15d3",
         "source": "Yahoo",
         "date": ""
       }
@@ -26266,6 +26300,12 @@
     ],
     "505M60000002048": [
       {
+        "title": "クラーケン、BTC担保のUSDC借入サービス開始。「Kraken Pro」で提供",
+        "url": "https://news.yahoo.co.jp/articles/41c098140093ea2ae6bcfe4b6db6df000a02f825",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "デジタルガレージ、JCB、キャナルペイメントサービス、松屋が連携 松屋銀座でステーブルコイン決済の実証実験",
         "url": "https://news.yahoo.co.jp/articles/355ad1b40918707176ce8ca3dffdb7065da558ce",
         "source": "Yahoo",
@@ -26292,18 +26332,18 @@
       {
         "title": "松屋銀座でステーブルコイン決済の実証開始、USDCとJPYC対応。JCB・デジガレ・CPSと実施",
         "url": "https://news.yahoo.co.jp/articles/2d3e3cc294d7c78d26d622b13433524e4bc1dc96",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "松屋銀座でステーブルコイン決済の実証実験 USDC・JPYC対応",
-        "url": "https://news.yahoo.co.jp/articles/5641507c38cf70178733e44a076f34974b57a24f",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-17": [
       {
+        "title": "クラーケン、BTC担保のUSDC借入サービス開始。「Kraken Pro」で提供",
+        "url": "https://news.yahoo.co.jp/articles/41c098140093ea2ae6bcfe4b6db6df000a02f825",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "デジタルガレージ、JCB、キャナルペイメントサービス、松屋が連携 松屋銀座でステーブルコイン決済の実証実験",
         "url": "https://news.yahoo.co.jp/articles/355ad1b40918707176ce8ca3dffdb7065da558ce",
         "source": "Yahoo",
@@ -26330,12 +26370,6 @@
       {
         "title": "松屋銀座でステーブルコイン決済の実証開始、USDCとJPYC対応。JCB・デジガレ・CPSと実施",
         "url": "https://news.yahoo.co.jp/articles/2d3e3cc294d7c78d26d622b13433524e4bc1dc96",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "松屋銀座でステーブルコイン決済の実証実験 USDC・JPYC対応",
-        "url": "https://news.yahoo.co.jp/articles/5641507c38cf70178733e44a076f34974b57a24f",
         "source": "Yahoo",
         "date": ""
       }
