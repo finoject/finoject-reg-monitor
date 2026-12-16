@@ -1,6 +1,23 @@
 {
-  "generatedAt": "2026-12-16T01:40:43.739Z",
+  "generatedAt": "2026-12-16T03:09:37.668Z",
   "items": [
+    {
+      "agency": "日本銀行",
+      "title": "本店見学案内担当者の募集について",
+      "url": "https://www.boj.or.jp/about/recruit/rec261216a.htm",
+      "date": "2026-12-16",
+      "region": "japan",
+      "detectedAt": "2026-12-16T03:09:37.668Z",
+      "enriched": "2026-12-16T03:10:08.163Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "日本銀行情報サービス局が本店見学案内担当者（有期限職員）を募集。採用日から1年間、短大以上卒業者対象、本館見学者（1回20名程度）を解説付きで案内。",
+        "応募者は別紙応募用紙に記入し、書留郵便で情報サービス局パブリックコミュニケーション課内山宛に「個別事務委嘱応募」と朱記明記して送付、書類選考後随時面接実施。",
+        "時給1,395円、週5日（月～金）8時50分～16時50分勤務、賞与年2回（10月以降採用は初年度中支給なし）、各種保険加入、採用者決定次第募集終了。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "本店見学案内担当者の募集について|2026-12-16"
+    },
     {
       "agency": "日本取引所グループ",
       "title": "[東証]監理銘柄（確認中）の指定：（株）インテリジェント ウェイブ",
@@ -27393,6 +27410,12 @@
     ],
     "415AC0000000057": [
       {
+        "title": "相次ぐサイバー攻撃による情報流出",
+        "url": "https://news.yahoo.co.jp/articles/02e32b6bca1654123a7ce4af40a24f3011ed1d9b",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "韓国・個人情報流出の届け出、10カ月で1000件突破",
         "url": "https://news.yahoo.co.jp/articles/9e4d12cf029ab797a133e40c77563242e0bbfa68",
         "source": "Yahoo",
@@ -27419,18 +27442,18 @@
       {
         "title": "委託先へのサイバー攻撃で個人情報漏えい急増 企業の管理責任は？ 専門家は「丸投げ」に警鐘",
         "url": "https://news.yahoo.co.jp/articles/2febaf6f7259f75e2bd6ac070e967cc02648d049",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "外国人の免許更新時の個人情報、薬物や窃盗捜査でも不正利用か",
-        "url": "https://news.yahoo.co.jp/articles/177797b130e140a6ca04c9603f80f34d1a7f1f17",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "415CO0000000507": [
       {
+        "title": "相次ぐサイバー攻撃による情報流出",
+        "url": "https://news.yahoo.co.jp/articles/02e32b6bca1654123a7ce4af40a24f3011ed1d9b",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "韓国・個人情報流出の届け出、10カ月で1000件突破",
         "url": "https://news.yahoo.co.jp/articles/9e4d12cf029ab797a133e40c77563242e0bbfa68",
         "source": "Yahoo",
@@ -27457,18 +27480,18 @@
       {
         "title": "委託先へのサイバー攻撃で個人情報漏えい急増 企業の管理責任は？ 専門家は「丸投げ」に警鐘",
         "url": "https://news.yahoo.co.jp/articles/2febaf6f7259f75e2bd6ac070e967cc02648d049",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "外国人の免許更新時の個人情報、薬物や窃盗捜査でも不正利用か",
-        "url": "https://news.yahoo.co.jp/articles/177797b130e140a6ca04c9603f80f34d1a7f1f17",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "428M60020000003": [
       {
+        "title": "相次ぐサイバー攻撃による情報流出",
+        "url": "https://news.yahoo.co.jp/articles/02e32b6bca1654123a7ce4af40a24f3011ed1d9b",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "韓国・個人情報流出の届け出、10カ月で1000件突破",
         "url": "https://news.yahoo.co.jp/articles/9e4d12cf029ab797a133e40c77563242e0bbfa68",
         "source": "Yahoo",
@@ -27495,12 +27518,6 @@
       {
         "title": "委託先へのサイバー攻撃で個人情報漏えい急増 企業の管理責任は？ 専門家は「丸投げ」に警鐘",
         "url": "https://news.yahoo.co.jp/articles/2febaf6f7259f75e2bd6ac070e967cc02648d049",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "外国人の免許更新時の個人情報、薬物や窃盗捜査でも不正利用か",
-        "url": "https://news.yahoo.co.jp/articles/177797b130e140a6ca04c9603f80f34d1a7f1f17",
         "source": "Yahoo",
         "date": ""
       }
