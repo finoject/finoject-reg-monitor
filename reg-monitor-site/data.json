@@ -1,6 +1,40 @@
 {
-  "generatedAt": "2026-12-17T08:31:38.557Z",
+  "generatedAt": "2026-12-17T10:05:09.612Z",
   "items": [
+    {
+      "agency": "日本取引所グループ",
+      "title": "[東証]新規上場日の基準値段等：iFreeETF 日本債券インデックス（DBI総合）（コード718A）",
+      "url": "https://www.jpx.co.jp/news/1030/20261217-02.html",
+      "date": "2026-12-17",
+      "region": "japan",
+      "detectedAt": "2026-12-17T10:05:09.612Z",
+      "enriched": "2026-12-17T10:05:37.166Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "iFreeETF日本債券インデックス（DBI総合）が2026年12月18日に東証に新規上場し、コード718A、売買単位1口、基準値段1,989円で取引開始。",
+        "取引参加者及び投資家は同ETFについて基準値段1,989円を参考に、呼値制限値幅400円の範囲内での売買注文を執行。",
+        "上場日は2026年12月18日、東京証券取引所が公表・管理する上場有価証券として、以降通常の上場株式同様に取引所規則が適用される。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "[東証]新規上場日の基準値段等：iFreeETF 日本債券インデックス（DBI総合）（コード718A）|2026-12-17"
+    },
+    {
+      "agency": "日本取引所グループ",
+      "title": "[東証]新規上場日の基準値段等：AmovaETF 日経商社株トップ10（コード717A）",
+      "url": "https://www.jpx.co.jp/news/1030/20261217-03.html",
+      "date": "2026-12-17",
+      "region": "japan",
+      "detectedAt": "2026-12-17T10:05:09.612Z",
+      "enriched": "2026-12-17T10:05:37.166Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "AmovaETF日経商社株トップ10（コード717A）が2026年12月18日に東証に新規上場予定で、基準値段1,515円、売買単位1口、呼値の制限値幅400円に設定された。",
+        "取引参加者及び投資家は同ETFの基準値段・売買単位・制限値幅を確認のうえ、12月18日の上場以降の取引に対応する必要がある。",
+        "2026年12月18日の新規上場に向けて、東京証券取引所が基準値段等を公表（東証株式部）。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "[東証]新規上場日の基準値段等：AmovaETF 日経商社株トップ10（コード717A）|2026-12-17"
+    },
     {
       "agency": "日本取引所グループ",
       "title": "[東証]グロース市場からプライム市場への変更：（株）ＢｕｙＳｅｌｌ Ｔｅｃｈｎｏｌｏｇｉｅｓ",
@@ -26776,6 +26810,12 @@
     ],
     "421AC0000000059": [
       {
+        "title": "【独自】3メガ銀のステーブルコイン取引業登録、金融庁が容認へ──銀行で初",
+        "url": "https://news.yahoo.co.jp/articles/d59a95b13cb6bb9d934512e5e6cc7e04d6079b92",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "金融庁、信託型ステーブルコインの一部にトラベルルール適用へ。施行規則案を公表",
         "url": "https://news.yahoo.co.jp/articles/da8b090ef6668eac73dc9d001c73278b208ccdb3",
         "source": "Yahoo",
@@ -26802,18 +26842,18 @@
       {
         "title": "日本円ステーブルコインJPYC、償還上限1回100万円に変更",
         "url": "https://news.yahoo.co.jp/articles/33a2916408dae89dddecba53c119e5f0214d3fa3",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "メタマスク、ステーブルコイン決済カードを日本で提供開始。マスターカード加盟店でmUSD利用可能に",
-        "url": "https://news.yahoo.co.jp/articles/b186ca1b6bf4abd2e8e6a628cfab9e44790f7ddd",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "422CO0000000019": [
       {
+        "title": "【独自】3メガ銀のステーブルコイン取引業登録、金融庁が容認へ──銀行で初",
+        "url": "https://news.yahoo.co.jp/articles/d59a95b13cb6bb9d934512e5e6cc7e04d6079b92",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "金融庁、信託型ステーブルコインの一部にトラベルルール適用へ。施行規則案を公表",
         "url": "https://news.yahoo.co.jp/articles/da8b090ef6668eac73dc9d001c73278b208ccdb3",
         "source": "Yahoo",
@@ -26840,12 +26880,6 @@
       {
         "title": "日本円ステーブルコインJPYC、償還上限1回100万円に変更",
         "url": "https://news.yahoo.co.jp/articles/33a2916408dae89dddecba53c119e5f0214d3fa3",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "メタマスク、ステーブルコイン決済カードを日本で提供開始。マスターカード加盟店でmUSD利用可能に",
-        "url": "https://news.yahoo.co.jp/articles/b186ca1b6bf4abd2e8e6a628cfab9e44790f7ddd",
         "source": "Yahoo",
         "date": ""
       }
@@ -26928,6 +26962,12 @@
     ],
     "422M60000002004": [
       {
+        "title": "【独自】3メガ銀のステーブルコイン取引業登録、金融庁が容認へ──銀行で初",
+        "url": "https://news.yahoo.co.jp/articles/d59a95b13cb6bb9d934512e5e6cc7e04d6079b92",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "国や自治体の給付をデジタルで配るには、今の制度に2つの壁──ステーブルコイン給付とJPYCの上限",
         "url": "https://news.yahoo.co.jp/articles/3a5aaf6e807667e02bebef329902b946bc582a5c",
         "source": "Yahoo",
@@ -26954,18 +26994,18 @@
       {
         "title": "ステーブルコインの「1件100万円」上限、JPYCが見直し要望。全銀協は緩和に慎重",
         "url": "https://news.yahoo.co.jp/articles/9a9bab3bb142b1d7480fbcbe6f14de66eeb5c00e",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ステーブルコインの「100万円上限」、JPYCと全国銀行協会で見解分かれる",
-        "url": "https://news.yahoo.co.jp/articles/73940c395759be609c623c800c620ef660717711",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-14": [
       {
+        "title": "【独自】3メガ銀のステーブルコイン取引業登録、金融庁が容認へ──銀行で初",
+        "url": "https://news.yahoo.co.jp/articles/d59a95b13cb6bb9d934512e5e6cc7e04d6079b92",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "国や自治体の給付をデジタルで配るには、今の制度に2つの壁──ステーブルコイン給付とJPYCの上限",
         "url": "https://news.yahoo.co.jp/articles/3a5aaf6e807667e02bebef329902b946bc582a5c",
         "source": "Yahoo",
@@ -26992,12 +27032,6 @@
       {
         "title": "ステーブルコインの「1件100万円」上限、JPYCが見直し要望。全銀協は緩和に慎重",
         "url": "https://news.yahoo.co.jp/articles/9a9bab3bb142b1d7480fbcbe6f14de66eeb5c00e",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ステーブルコインの「100万円上限」、JPYCと全国銀行協会で見解分かれる",
-        "url": "https://news.yahoo.co.jp/articles/73940c395759be609c623c800c620ef660717711",
         "source": "Yahoo",
         "date": ""
       }
@@ -27044,6 +27078,12 @@
     ],
     "505M60000002048": [
       {
+        "title": "【独自】3メガ銀のステーブルコイン取引業登録、金融庁が容認へ──銀行で初",
+        "url": "https://news.yahoo.co.jp/articles/d59a95b13cb6bb9d934512e5e6cc7e04d6079b92",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "HashPort Wallet、ソラナ対応開始。SOLステーキングやUSDCレンディングも",
         "url": "https://news.yahoo.co.jp/articles/784bd02f78be0e4d0b813aade8706b53a2c2e3d2",
         "source": "Yahoo",
@@ -27070,18 +27110,18 @@
       {
         "title": "クラーケン、BTC担保のUSDC借入サービス開始。「Kraken Pro」で提供",
         "url": "https://news.yahoo.co.jp/articles/41c098140093ea2ae6bcfe4b6db6df000a02f825",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "デジタルガレージ、JCB、キャナルペイメントサービス、松屋が連携 松屋銀座でステーブルコイン決済の実証実験",
-        "url": "https://news.yahoo.co.jp/articles/355ad1b40918707176ce8ca3dffdb7065da558ce",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-17": [
       {
+        "title": "【独自】3メガ銀のステーブルコイン取引業登録、金融庁が容認へ──銀行で初",
+        "url": "https://news.yahoo.co.jp/articles/d59a95b13cb6bb9d934512e5e6cc7e04d6079b92",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "HashPort Wallet、ソラナ対応開始。SOLステーキングやUSDCレンディングも",
         "url": "https://news.yahoo.co.jp/articles/784bd02f78be0e4d0b813aade8706b53a2c2e3d2",
         "source": "Yahoo",
@@ -27108,12 +27148,6 @@
       {
         "title": "クラーケン、BTC担保のUSDC借入サービス開始。「Kraken Pro」で提供",
         "url": "https://news.yahoo.co.jp/articles/41c098140093ea2ae6bcfe4b6db6df000a02f825",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "デジタルガレージ、JCB、キャナルペイメントサービス、松屋が連携 松屋銀座でステーブルコイン決済の実証実験",
-        "url": "https://news.yahoo.co.jp/articles/355ad1b40918707176ce8ca3dffdb7065da558ce",
         "source": "Yahoo",
         "date": ""
       }
