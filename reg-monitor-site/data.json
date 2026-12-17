@@ -1,6 +1,52 @@
 {
-  "generatedAt": "2026-12-17T06:58:21.233Z",
+  "generatedAt": "2026-12-17T08:31:38.557Z",
   "items": [
+    {
+      "agency": "日本取引所グループ",
+      "title": "[東証]グロース市場からプライム市場への変更：（株）ＢｕｙＳｅｌｌ Ｔｅｃｈｎｏｌｏｇｉｅｓ",
+      "url": "https://www.jpx.co.jp/listing/stocks/transfers/index.html",
+      "date": "2026-12-17",
+      "detectedAt": "2026-12-17T08:31:38.557Z",
+      "enrichV": 2,
+      "updated": true,
+      "enriched": "2026-12-17T08:32:09.103Z",
+      "aiSumSkip": "rotating-list",
+      "aiSumSkipV": 3
+    },
+    {
+      "agency": "日本銀行",
+      "title": "実質輸出入の動向",
+      "url": "https://www.boj.or.jp/research/research_data/reri/index.htm",
+      "date": "2026-12-17",
+      "detectedAt": "2026-12-17T08:31:38.557Z",
+      "enrichV": 2,
+      "updated": true,
+      "enriched": "2026-12-17T08:32:09.103Z",
+      "aiSummary": [
+        "日本銀行調査統計局は実質輸出入データと地域別・財別実質輸出を作成・公表しており、2026年4月分計数以降は財務省「貿易統計（速報）」公表日翌営業日16:00を公表予定とする。",
+        "利用者は実質輸出入データが使用統計の改定・基準変更・年間補正による事後改定、経済情勢分析上の必要による作成方法変更を受ける点に留意し、引用・転載時は出所明記が必須である。",
+        "実質輸出は米国・EU・アジア等地域別およ中間財・自動車関連・情報関連・資本財等財別で月次・四半期ベースで公表され、2026年11月のデータでは米国・自動車関連が前月比マイナスとなっている。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "実質輸出入の動向|2026-12-17"
+    },
+    {
+      "agency": "日本取引所グループ",
+      "title": "[東証]改善状況報告書の公衆の縦覧：（株）イーエムネットジャパン",
+      "url": "https://www.jpx.co.jp/news/1023/20261217-11.html",
+      "date": "2026-12-17",
+      "region": "japan",
+      "detectedAt": "2026-12-17T08:31:38.557Z",
+      "enriched": "2026-12-17T08:32:09.104Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "株式会社イーエムネットジャパン（グロース市場上場）は、不適切な会計処理と適時開示体制の不備に対する改善状況報告書を2026年12月17日に提出し、実施状況と運用状況を記載",
+        "東京証券取引所が同社に対し改善措置報告書の提出を2026年5月19日に求め、改善状況報告書提出から6ヶ月経過後の改善実施状況の報告が必須要件",
+        "改善状況報告書は有価証券上場規程第505条第4項に基づき、2026年12月18日から2031年6月16日まで公衆縦覧に供される"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "[東証]改善状況報告書の公衆の縦覧：（株）イーエムネットジャパン|2026-12-17"
+    },
     {
       "agency": "日本取引所グループ",
       "title": "日宣（6543）",
@@ -267,18 +313,6 @@
       ],
       "aiSumV": 3,
       "aiSumFor": "[東証]上場廃止等の決定：（株）リビングハウス|2026-12-16"
-    },
-    {
-      "agency": "日本取引所グループ",
-      "title": "[東証]プライム市場からスタンダード市場への変更：（株）ピックルスホールディングス",
-      "url": "https://www.jpx.co.jp/listing/stocks/transfers/index.html",
-      "date": "2026-12-16",
-      "detectedAt": "2026-12-16T07:47:42.930Z",
-      "enrichV": 2,
-      "updated": true,
-      "enriched": "2026-12-16T07:48:16.043Z",
-      "aiSumSkip": "rotating-list",
-      "aiSumSkipV": 3
     },
     {
       "agency": "日本証券業協会",
@@ -4768,23 +4802,6 @@
       ],
       "aiSumV": 3,
       "aiSumFor": "事業者支援の促進及び金融の円滑化の公表|2026-11-19"
-    },
-    {
-      "agency": "日本銀行",
-      "title": "実質輸出入の動向",
-      "url": "https://www.boj.or.jp/research/research_data/reri/index.htm",
-      "date": "2026-11-19",
-      "detectedAt": "2026-11-19T08:30:32.614Z",
-      "enrichV": 2,
-      "updated": true,
-      "enriched": "2026-11-19T08:30:38.687Z",
-      "aiSummary": [
-        "日本銀行調査統計局は、実質輸出入データと地域別・財別の実質輸出データを2026年4月分計数以降、原則として財務省「貿易統計（速報）」公表日翌営業日の16:00に定期公表する。",
-        "利用者は、これらデータが作成統計の改定・基準変更・年間補正による事後改定、および経済分析上の必要に応じた作成方法変更の可能性があることに注意して、引用・転載時に出所を明記する必要がある。",
-        "2026年10月の実質輸出は前月比4.1%増で、米国向け3.7%増、自動車関連10.1%増、資本財5.0%増などが寄与した。"
-      ],
-      "aiSumV": 3,
-      "aiSumFor": "実質輸出入の動向|2026-11-19"
     },
     {
       "agency": "日本取引所グループ",
@@ -27027,6 +27044,12 @@
     ],
     "505M60000002048": [
       {
+        "title": "HashPort Wallet、ソラナ対応開始。SOLステーキングやUSDCレンディングも",
+        "url": "https://news.yahoo.co.jp/articles/784bd02f78be0e4d0b813aade8706b53a2c2e3d2",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "銀行の預金を貿易や海外投資の支払いに、米社と2027年の商用化を目指す──トークン化預金DCJPY",
         "url": "https://news.yahoo.co.jp/articles/c3f96be34c3db55abbb3c72ec86b3b930c83b110",
         "source": "Yahoo",
@@ -27053,18 +27076,18 @@
       {
         "title": "デジタルガレージ、JCB、キャナルペイメントサービス、松屋が連携 松屋銀座でステーブルコイン決済の実証実験",
         "url": "https://news.yahoo.co.jp/articles/355ad1b40918707176ce8ca3dffdb7065da558ce",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "SBI、韓国Kbankとステーブルコイン送金・決済で基本合意。JPYSC活用検証へ",
-        "url": "https://news.yahoo.co.jp/articles/de7588647280cbb7eb78772760ef50991c6aff53",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-17": [
       {
+        "title": "HashPort Wallet、ソラナ対応開始。SOLステーキングやUSDCレンディングも",
+        "url": "https://news.yahoo.co.jp/articles/784bd02f78be0e4d0b813aade8706b53a2c2e3d2",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "銀行の預金を貿易や海外投資の支払いに、米社と2027年の商用化を目指す──トークン化預金DCJPY",
         "url": "https://news.yahoo.co.jp/articles/c3f96be34c3db55abbb3c72ec86b3b930c83b110",
         "source": "Yahoo",
@@ -27091,12 +27114,6 @@
       {
         "title": "デジタルガレージ、JCB、キャナルペイメントサービス、松屋が連携 松屋銀座でステーブルコイン決済の実証実験",
         "url": "https://news.yahoo.co.jp/articles/355ad1b40918707176ce8ca3dffdb7065da558ce",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "SBI、韓国Kbankとステーブルコイン送金・決済で基本合意。JPYSC活用検証へ",
-        "url": "https://news.yahoo.co.jp/articles/de7588647280cbb7eb78772760ef50991c6aff53",
         "source": "Yahoo",
         "date": ""
       }
