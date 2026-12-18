@@ -1,6 +1,23 @@
 {
-  "generatedAt": "2026-12-18T07:09:52.819Z",
+  "generatedAt": "2026-12-18T08:47:06.295Z",
   "items": [
+    {
+      "agency": "日本銀行",
+      "title": "総裁記者会見（12月18日）動画の配信開始",
+      "url": "https://www.boj.or.jp/about/release/sousaidouga.htm",
+      "date": "2026-12-18",
+      "detectedAt": "2026-12-18T08:47:06.295Z",
+      "enrichV": 2,
+      "updated": true,
+      "enriched": "2026-12-18T08:47:10.941Z",
+      "aiSummary": [
+        "日本銀行の総裁定例記者会見を日本銀行動画チャンネル（YouTube）で動画配信している。",
+        "国民及び市場参加者は日本銀行公式YouTubeチャンネルにアクセスして総裁記者会見の動画を視聴することが可能。",
+        "2026年12月18日より動画配信の新規開始または案内刷新であり、特定の法令根拠よりも情報公開・透明性強化の取組として実施。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "総裁記者会見（12月18日）動画の配信開始|2026-12-18"
+    },
     {
       "agency": "日本取引所グループ",
       "title": "[東証]グロース市場からスタンダード市場への変更：（株）ミクリード",
@@ -7559,23 +7576,6 @@
       ],
       "aiSumV": 3,
       "aiSumFor": "会員マイページの緊急メンテナンスに伴う各種手続について|2026-10-30"
-    },
-    {
-      "agency": "日本銀行",
-      "title": "総裁記者会見（10月30日）動画の配信開始",
-      "url": "https://www.boj.or.jp/about/release/sousaidouga.htm",
-      "date": "2026-10-30",
-      "detectedAt": "2026-10-30T08:03:16.626Z",
-      "enrichV": 2,
-      "updated": true,
-      "enriched": "2026-10-30T08:03:25.548Z",
-      "aiSummary": [
-        "日本銀行総裁の定例記者会見がYouTubeの公式動画チャンネルで動画配信されるようになった。",
-        "日本銀行が記者会見の動画をYouTubeチャンネルにおいて公開することで、一般への情報開示手段を拡充した。",
-        "2026年10月30日より日本銀行動画チャンネルで総裁定例記者会見の動画配信が開始された。"
-      ],
-      "aiSumV": 3,
-      "aiSumFor": "総裁記者会見（10月30日）動画の配信開始|2026-10-30"
     },
     {
       "agency": "日本証券業協会",
@@ -27057,6 +27057,12 @@
     ],
     "429M60000002007": [
       {
+        "title": "ビットコインに下押し圧力か、欧州の一部で取引口座終了へ",
+        "url": "https://news.yahoo.co.jp/articles/0fa26296b157b1ccfb89f90b0872d7788de142a6",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "ビットコイン、AI半導体株に連れ高も4.6万ドルに跳ね返される【楽天ウォレットDaily Report】",
         "url": "https://news.yahoo.co.jp/articles/579c2787100b85cdb571488f527b494d437413a3",
         "source": "Yahoo",
@@ -27083,18 +27089,18 @@
       {
         "title": "ビットコイン4.4万ドル前後、ドル高続き米株反発への追随は限定的",
         "url": "https://news.yahoo.co.jp/articles/cebb1d2733ee42a795d83a069364a72f6ec53b52",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ビットコインが3日間で約27％急落！ AIの進化で浮き彫りになった重大リスクと、私がビットコインに投資しない理由",
-        "url": "https://news.yahoo.co.jp/articles/7285a5bcdbc1dd5334d23066a090b26d365f04a1",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-16": [
       {
+        "title": "ビットコインに下押し圧力か、欧州の一部で取引口座終了へ",
+        "url": "https://news.yahoo.co.jp/articles/0fa26296b157b1ccfb89f90b0872d7788de142a6",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "ビットコイン、AI半導体株に連れ高も4.6万ドルに跳ね返される【楽天ウォレットDaily Report】",
         "url": "https://news.yahoo.co.jp/articles/579c2787100b85cdb571488f527b494d437413a3",
         "source": "Yahoo",
@@ -27121,12 +27127,6 @@
       {
         "title": "ビットコイン4.4万ドル前後、ドル高続き米株反発への追随は限定的",
         "url": "https://news.yahoo.co.jp/articles/cebb1d2733ee42a795d83a069364a72f6ec53b52",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ビットコインが3日間で約27％急落！ AIの進化で浮き彫りになった重大リスクと、私がビットコインに投資しない理由",
-        "url": "https://news.yahoo.co.jp/articles/7285a5bcdbc1dd5334d23066a090b26d365f04a1",
         "source": "Yahoo",
         "date": ""
       }
@@ -27907,7 +27907,7 @@
     ],
     "415AC0000000057": [
       {
-        "title": "パーク24・西川社長の会見で語られなかった「指導」の全容――直後に個情委が公表 漏洩は経営判断の不備か",
+        "title": "パーク24・西川社長の会見になかった「指導」の全容――直後に個情委が公表したこと 漏洩は経営判断の不備か",
         "url": "https://news.yahoo.co.jp/articles/e6d2fb7cd61425b5d1018272eb6e8d9446cf5bbf",
         "source": "Yahoo",
         "date": ""
@@ -27945,7 +27945,7 @@
     ],
     "415CO0000000507": [
       {
-        "title": "パーク24・西川社長の会見で語られなかった「指導」の全容――直後に個情委が公表 漏洩は経営判断の不備か",
+        "title": "パーク24・西川社長の会見になかった「指導」の全容――直後に個情委が公表したこと 漏洩は経営判断の不備か",
         "url": "https://news.yahoo.co.jp/articles/e6d2fb7cd61425b5d1018272eb6e8d9446cf5bbf",
         "source": "Yahoo",
         "date": ""
@@ -27983,7 +27983,7 @@
     ],
     "428M60020000003": [
       {
-        "title": "パーク24・西川社長の会見で語られなかった「指導」の全容――直後に個情委が公表 漏洩は経営判断の不備か",
+        "title": "パーク24・西川社長の会見になかった「指導」の全容――直後に個情委が公表したこと 漏洩は経営判断の不備か",
         "url": "https://news.yahoo.co.jp/articles/e6d2fb7cd61425b5d1018272eb6e8d9446cf5bbf",
         "source": "Yahoo",
         "date": ""
