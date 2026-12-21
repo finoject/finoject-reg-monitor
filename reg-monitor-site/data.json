@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-21T21:57:26.787Z",
+  "generatedAt": "2026-12-21T23:33:35.494Z",
   "items": [
+    {
+      "agency": "日本取引所グループ",
+      "title": "東急リアル・エステート投資法人（8957）",
+      "url": "https://www.jpx.co.jp/markets/equities/suspended/index.html",
+      "date": "2026-12-22",
+      "detectedAt": "2026-12-21T23:33:35.494Z",
+      "enrichV": 2,
+      "updated": true,
+      "enriched": "2026-12-21T23:34:08.018Z",
+      "aiSumSkip": "rotating-list",
+      "aiSumSkipV": 3
+    },
     {
       "agency": "金融庁",
       "title": "金融経済教育イベント「ワニーサと学ぶ 未来のためのお金の教室 in宮崎」の開催の更新",
@@ -414,18 +426,6 @@
       "agency": "日本取引所グループ",
       "title": "[東証]グロース市場からスタンダード市場への変更：（株）ミクリード",
       "url": "https://www.jpx.co.jp/listing/stocks/transfers/index.html",
-      "date": "2026-12-18",
-      "detectedAt": "2026-12-18T07:09:52.819Z",
-      "enrichV": 2,
-      "updated": true,
-      "enriched": "2026-12-18T07:10:22.463Z",
-      "aiSumSkip": "rotating-list",
-      "aiSumSkipV": 3
-    },
-    {
-      "agency": "日本取引所グループ",
-      "title": "アイテル（444A）",
-      "url": "https://www.jpx.co.jp/markets/equities/suspended/index.html",
       "date": "2026-12-18",
       "detectedAt": "2026-12-18T07:09:52.819Z",
       "enrichV": 2,
@@ -27313,6 +27313,12 @@
     ],
     "429M60000002007": [
       {
+        "title": "大手証券が機関投資家向けの取引を2027年中に開始目指す、ETF解禁に備え──大和証券の暗号資産参入",
+        "url": "https://news.yahoo.co.jp/articles/8f0642c2655a3f9a380a163baf4e269f61b89336",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "インタビュー：暗号資産取引、27年中に機関投資家向け開始へ ＥＴＦ解禁見据え＝大和証Ｇ社長",
         "url": "https://news.yahoo.co.jp/articles/72454ecaaf1abe23fcb7c9d53b8c66db5156657d",
         "source": "Yahoo",
@@ -27339,18 +27345,18 @@
       {
         "title": "ビットコインに下押し圧力か、欧州の一部で取引口座終了へ",
         "url": "https://news.yahoo.co.jp/articles/0fa26296b157b1ccfb89f90b0872d7788de142a6",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ビットコイン、AI半導体株に連れ高も4.6万ドルに跳ね返される【楽天ウォレットDaily Report】",
-        "url": "https://news.yahoo.co.jp/articles/579c2787100b85cdb571488f527b494d437413a3",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-16": [
       {
+        "title": "大手証券が機関投資家向けの取引を2027年中に開始目指す、ETF解禁に備え──大和証券の暗号資産参入",
+        "url": "https://news.yahoo.co.jp/articles/8f0642c2655a3f9a380a163baf4e269f61b89336",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "インタビュー：暗号資産取引、27年中に機関投資家向け開始へ ＥＴＦ解禁見据え＝大和証Ｇ社長",
         "url": "https://news.yahoo.co.jp/articles/72454ecaaf1abe23fcb7c9d53b8c66db5156657d",
         "source": "Yahoo",
@@ -27377,12 +27383,6 @@
       {
         "title": "ビットコインに下押し圧力か、欧州の一部で取引口座終了へ",
         "url": "https://news.yahoo.co.jp/articles/0fa26296b157b1ccfb89f90b0872d7788de142a6",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ビットコイン、AI半導体株に連れ高も4.6万ドルに跳ね返される【楽天ウォレットDaily Report】",
-        "url": "https://news.yahoo.co.jp/articles/579c2787100b85cdb571488f527b494d437413a3",
         "source": "Yahoo",
         "date": ""
       }
@@ -28149,6 +28149,12 @@
     ],
     "415AC0000000057": [
       {
+        "title": "三井住友信託銀行で最大377万件に漏えいの恐れ 確定拠出年金の加入者が今夜までに知っておきたいこと",
+        "url": "https://news.yahoo.co.jp/expert/articles/03d2e9aa3949499488912ec153af7473d0625db3",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "6:35情報流出の「見舞金」いくらが妥当か ドコモは1000円分で楽天証券2000円 受け取り後の追加請求は困難との見解も",
         "url": "https://news.yahoo.co.jp/articles/6fc5ffe11aa01e8bff0ab70d770f30095b987b4e",
         "source": "Yahoo",
@@ -28175,18 +28181,18 @@
       {
         "title": "《ピーチ航空》解約した外部サービスから顧客情報「最大約944万件」漏洩！委託先のミスでも自社の責任になる？",
         "url": "https://news.yahoo.co.jp/articles/e910d7d746df64db139e17e712c813e78b7290c2",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "タイムズカー情報漏えい、行政指導に運営会社が異議 具体的な相違点は説明せず",
-        "url": "https://news.yahoo.co.jp/articles/f4d6911b5620da5590ad55384713bd1a1c4c1181",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "415CO0000000507": [
       {
+        "title": "三井住友信託銀行で最大377万件に漏えいの恐れ 確定拠出年金の加入者が今夜までに知っておきたいこと",
+        "url": "https://news.yahoo.co.jp/expert/articles/03d2e9aa3949499488912ec153af7473d0625db3",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "6:35情報流出の「見舞金」いくらが妥当か ドコモは1000円分で楽天証券2000円 受け取り後の追加請求は困難との見解も",
         "url": "https://news.yahoo.co.jp/articles/6fc5ffe11aa01e8bff0ab70d770f30095b987b4e",
         "source": "Yahoo",
@@ -28213,18 +28219,18 @@
       {
         "title": "《ピーチ航空》解約した外部サービスから顧客情報「最大約944万件」漏洩！委託先のミスでも自社の責任になる？",
         "url": "https://news.yahoo.co.jp/articles/e910d7d746df64db139e17e712c813e78b7290c2",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "タイムズカー情報漏えい、行政指導に運営会社が異議 具体的な相違点は説明せず",
-        "url": "https://news.yahoo.co.jp/articles/f4d6911b5620da5590ad55384713bd1a1c4c1181",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "428M60020000003": [
       {
+        "title": "三井住友信託銀行で最大377万件に漏えいの恐れ 確定拠出年金の加入者が今夜までに知っておきたいこと",
+        "url": "https://news.yahoo.co.jp/expert/articles/03d2e9aa3949499488912ec153af7473d0625db3",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "6:35情報流出の「見舞金」いくらが妥当か ドコモは1000円分で楽天証券2000円 受け取り後の追加請求は困難との見解も",
         "url": "https://news.yahoo.co.jp/articles/6fc5ffe11aa01e8bff0ab70d770f30095b987b4e",
         "source": "Yahoo",
@@ -28251,12 +28257,6 @@
       {
         "title": "《ピーチ航空》解約した外部サービスから顧客情報「最大約944万件」漏洩！委託先のミスでも自社の責任になる？",
         "url": "https://news.yahoo.co.jp/articles/e910d7d746df64db139e17e712c813e78b7290c2",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "タイムズカー情報漏えい、行政指導に運営会社が異議 具体的な相違点は説明せず",
-        "url": "https://news.yahoo.co.jp/articles/f4d6911b5620da5590ad55384713bd1a1c4c1181",
         "source": "Yahoo",
         "date": ""
       }
