@@ -1,6 +1,23 @@
 {
-  "generatedAt": "2026-12-21T04:22:19.344Z",
+  "generatedAt": "2026-12-21T05:56:54.117Z",
   "items": [
+    {
+      "agency": "日本銀行",
+      "title": "【記者会見】植田総裁（12月18日分）",
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261221a.pdf",
+      "date": "2026-12-21",
+      "region": "japan",
+      "detectedAt": "2026-12-21T05:56:54.117Z",
+      "enriched": "2026-12-21T05:56:59.055Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "日本銀行は2026年12月18日の金融政策決定会合で、無担保コールレート・オーバーナイト物の誘導目標を1.25％程度から1.5％程度に引き上げることを決定し、併せて補完当座預金制度の適用利率及び基準貸付利率の変更も決定した。",
+        "金融機関及び市場参加者は、政策金利引き上げ後も金融環境は緩和的に維持されることを認識し、基調的な物価上昇率が2％程度で安定することを見極めながら、今後の金融市場調節方針の変更に備えるべき状況にある。",
+        "今後の金融政策運営は2026年12月時点から経済・物価・金融情勢に応じて引き続き政策金利を引き上げ金融緩和度合いを調整していく方針であり、調整のタイミングやペースは中東情勢、AI動向、為替変動など複数要因を点検して検討される。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "【記者会見】植田総裁（12月18日分）|2026-12-21"
+    },
     {
       "agency": "日本証券業協会",
       "title": "「金融商品取引所上場銘柄のPTSにおける売買状況等」を更新しました。",
@@ -27436,6 +27453,12 @@
     ],
     "505M60000002048": [
       {
+        "title": "韓国カカオペイ、ウォン連動ステーブルコイン構想で米コインベースと提携",
+        "url": "https://news.yahoo.co.jp/articles/ff219e9a9763f138ebc80d0c1d5a6be90af444a3",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "ハッシュポートとデータチェーン、プライバシー保護型ステーブルコイン決済実証の第1段階完了。実店舗検証へ",
         "url": "https://news.yahoo.co.jp/articles/2d2115b5292e558c0c3e1684958af26fa3dc4c36",
         "source": "Yahoo",
@@ -27462,18 +27485,18 @@
       {
         "title": "お店の売上を外部から隠して決済できる仕組み、実店舗での実証へ ステーブルコイン決済で2社が検証",
         "url": "https://news.yahoo.co.jp/articles/0bae31858abe47748a6734ec90ee0f936dea3272",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "DCP、オープンアセッツと提携。トークン化預金「DCJPY」の海外展開へ",
-        "url": "https://news.yahoo.co.jp/articles/65503134c98aa21e5c3f8f16abe94a6090254c57",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-17": [
       {
+        "title": "韓国カカオペイ、ウォン連動ステーブルコイン構想で米コインベースと提携",
+        "url": "https://news.yahoo.co.jp/articles/ff219e9a9763f138ebc80d0c1d5a6be90af444a3",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "ハッシュポートとデータチェーン、プライバシー保護型ステーブルコイン決済実証の第1段階完了。実店舗検証へ",
         "url": "https://news.yahoo.co.jp/articles/2d2115b5292e558c0c3e1684958af26fa3dc4c36",
         "source": "Yahoo",
@@ -27500,12 +27523,6 @@
       {
         "title": "お店の売上を外部から隠して決済できる仕組み、実店舗での実証へ ステーブルコイン決済で2社が検証",
         "url": "https://news.yahoo.co.jp/articles/0bae31858abe47748a6734ec90ee0f936dea3272",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "DCP、オープンアセッツと提携。トークン化預金「DCJPY」の海外展開へ",
-        "url": "https://news.yahoo.co.jp/articles/65503134c98aa21e5c3f8f16abe94a6090254c57",
         "source": "Yahoo",
         "date": ""
       }
@@ -28080,6 +28097,12 @@
     ],
     "415AC0000000057": [
       {
+        "title": "企業が〝情報漏えいの被害〟を知る経路は3つしかない AIが見つけても「何が漏れたか」はログ次第となる",
+        "url": "https://news.yahoo.co.jp/expert/articles/91ebfd505b3bd31567a4fdce2b100262c3825613",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "個人情報保護法ガイドライン改正案のポイント、ログ保存は何カ月必要？常時監視とは",
         "url": "https://news.yahoo.co.jp/articles/394dfa1b6668fe2e3bf727b5a8b5dc1461ed77d0",
         "source": "Yahoo",
@@ -28106,18 +28129,18 @@
       {
         "title": "パーク24・西川社長の会見になかった「指導」の全容――直後に個情委が公表したこと 漏洩は経営判断の不備か",
         "url": "https://news.yahoo.co.jp/articles/e6d2fb7cd61425b5d1018272eb6e8d9446cf5bbf",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "タイムズカー会員情報漏えいのパーク２４、個人情報保護法に基づく行政指導「そのままの受け入れ困難」",
-        "url": "https://news.yahoo.co.jp/articles/70c58eb3630e6cdbbef2a6ad754b9df5a5caf93f",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "415CO0000000507": [
       {
+        "title": "企業が〝情報漏えいの被害〟を知る経路は3つしかない AIが見つけても「何が漏れたか」はログ次第となる",
+        "url": "https://news.yahoo.co.jp/expert/articles/91ebfd505b3bd31567a4fdce2b100262c3825613",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "個人情報保護法ガイドライン改正案のポイント、ログ保存は何カ月必要？常時監視とは",
         "url": "https://news.yahoo.co.jp/articles/394dfa1b6668fe2e3bf727b5a8b5dc1461ed77d0",
         "source": "Yahoo",
@@ -28144,18 +28167,18 @@
       {
         "title": "パーク24・西川社長の会見になかった「指導」の全容――直後に個情委が公表したこと 漏洩は経営判断の不備か",
         "url": "https://news.yahoo.co.jp/articles/e6d2fb7cd61425b5d1018272eb6e8d9446cf5bbf",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "タイムズカー会員情報漏えいのパーク２４、個人情報保護法に基づく行政指導「そのままの受け入れ困難」",
-        "url": "https://news.yahoo.co.jp/articles/70c58eb3630e6cdbbef2a6ad754b9df5a5caf93f",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "428M60020000003": [
       {
+        "title": "企業が〝情報漏えいの被害〟を知る経路は3つしかない AIが見つけても「何が漏れたか」はログ次第となる",
+        "url": "https://news.yahoo.co.jp/expert/articles/91ebfd505b3bd31567a4fdce2b100262c3825613",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "個人情報保護法ガイドライン改正案のポイント、ログ保存は何カ月必要？常時監視とは",
         "url": "https://news.yahoo.co.jp/articles/394dfa1b6668fe2e3bf727b5a8b5dc1461ed77d0",
         "source": "Yahoo",
@@ -28182,12 +28205,6 @@
       {
         "title": "パーク24・西川社長の会見になかった「指導」の全容――直後に個情委が公表したこと 漏洩は経営判断の不備か",
         "url": "https://news.yahoo.co.jp/articles/e6d2fb7cd61425b5d1018272eb6e8d9446cf5bbf",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "タイムズカー会員情報漏えいのパーク２４、個人情報保護法に基づく行政指導「そのままの受け入れ困難」",
-        "url": "https://news.yahoo.co.jp/articles/70c58eb3630e6cdbbef2a6ad754b9df5a5caf93f",
         "source": "Yahoo",
         "date": ""
       }
