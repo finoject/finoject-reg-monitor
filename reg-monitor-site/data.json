@@ -1,6 +1,23 @@
 {
-  "generatedAt": "2026-12-22T01:10:03.250Z",
+  "generatedAt": "2026-12-22T02:23:00.032Z",
   "items": [
+    {
+      "agency": "日本公認会計士協会",
+      "title": "年末年始における協会ウェブサイトの計画停止のお知らせ",
+      "url": "https://jicpa.or.jp/news/information/2026/20261222jje.html",
+      "date": "2026-12-22",
+      "region": "japan",
+      "detectedAt": "2026-12-22T02:23:00.032Z",
+      "enriched": "2026-12-22T02:23:30.194Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "本文が技術的エラーにより取得できないため、公表物の具体的内容を抽出することができません。",
+        "日本公認会計士協会のウェブサイト計画停止に関する実務対応を確認するには、協会に直接問合せするか、別途配付される通知を参照してください。",
+        "タイトルのみから推測すると年末年始期間のシステムメンテナンスに伴う計画停止が予定されているものと考えられます。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "年末年始における協会ウェブサイトの計画停止のお知らせ|2026-12-22"
+    },
     {
       "agency": "日本銀行",
       "title": "営業毎旬報告（12月20日現在）",
@@ -27143,14 +27160,14 @@
         "date": ""
       },
       {
-        "title": "オルツ前社長に実刑 AI会社粉飾決算 東京地裁 人工知能（AI）開発会社「オルツ」（東京都港区、上場廃止）の粉飾決算事件で、金融商品取引法違反（有価証券報告書の虚偽記載など）罪に問われた前社長日置友輔被告（",
-        "url": "https://news.yahoo.co.jp/articles/b404f71ea2f47eec790a28eb9adee15811eefefb",
+        "title": "「オルツ」元最高財務責任者に実刑判決 人工知能開発を手がけ、東証グロースに上場していた「オルツ」の粉飾決算事件で、金融商品取引法違反罪に問われた元最高財務責任者の日置友輔被告（36）に東京地裁は8",
+        "url": "https://news.yahoo.co.jp/articles/f4dd6c12667492fb013d3e707a39e6de7d3ba93d",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "「オルツ」元最高財務責任者に実刑判決 人工知能開発を手がけ、東証グロースに上場していた「オルツ」の粉飾決算事件で、金融商品取引法違反罪に問われた元最高財務責任者の日置友輔被告（36）に東京地裁は8",
-        "url": "https://news.yahoo.co.jp/articles/f4dd6c12667492fb013d3e707a39e6de7d3ba93d",
+        "title": "日産ケリー被告有罪確定へ ゴーン元会長報酬過少記載 日産自動車元会長カルロス・ゴーン被告（72）＝金融商品取引法違反罪などで起訴＝の役員報酬を過少記載したとして、元代表取締役グレゴリー・ケリー被告（",
+        "url": "https://news.yahoo.co.jp/articles/7b234d18e9bc77201adbdd3e9a125a0dea1015fc",
         "source": "Yahoo",
         "date": ""
       }
@@ -27181,14 +27198,14 @@
         "date": ""
       },
       {
-        "title": "オルツ前社長に実刑 AI会社粉飾決算 東京地裁 人工知能（AI）開発会社「オルツ」（東京都港区、上場廃止）の粉飾決算事件で、金融商品取引法違反（有価証券報告書の虚偽記載など）罪に問われた前社長日置友輔被告（",
-        "url": "https://news.yahoo.co.jp/articles/b404f71ea2f47eec790a28eb9adee15811eefefb",
+        "title": "「オルツ」元最高財務責任者に実刑判決 人工知能開発を手がけ、東証グロースに上場していた「オルツ」の粉飾決算事件で、金融商品取引法違反罪に問われた元最高財務責任者の日置友輔被告（36）に東京地裁は8",
+        "url": "https://news.yahoo.co.jp/articles/f4dd6c12667492fb013d3e707a39e6de7d3ba93d",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "「オルツ」元最高財務責任者に実刑判決 人工知能開発を手がけ、東証グロースに上場していた「オルツ」の粉飾決算事件で、金融商品取引法違反罪に問われた元最高財務責任者の日置友輔被告（36）に東京地裁は8",
-        "url": "https://news.yahoo.co.jp/articles/f4dd6c12667492fb013d3e707a39e6de7d3ba93d",
+        "title": "日産ケリー被告有罪確定へ ゴーン元会長報酬過少記載 日産自動車元会長カルロス・ゴーン被告（72）＝金融商品取引法違反罪などで起訴＝の役員報酬を過少記載したとして、元代表取締役グレゴリー・ケリー被告（",
+        "url": "https://news.yahoo.co.jp/articles/7b234d18e9bc77201adbdd3e9a125a0dea1015fc",
         "source": "Yahoo",
         "date": ""
       }
@@ -27219,14 +27236,14 @@
         "date": ""
       },
       {
-        "title": "オルツ前社長に実刑 AI会社粉飾決算 東京地裁 人工知能（AI）開発会社「オルツ」（東京都港区、上場廃止）の粉飾決算事件で、金融商品取引法違反（有価証券報告書の虚偽記載など）罪に問われた前社長日置友輔被告（",
-        "url": "https://news.yahoo.co.jp/articles/b404f71ea2f47eec790a28eb9adee15811eefefb",
+        "title": "「オルツ」元最高財務責任者に実刑判決 人工知能開発を手がけ、東証グロースに上場していた「オルツ」の粉飾決算事件で、金融商品取引法違反罪に問われた元最高財務責任者の日置友輔被告（36）に東京地裁は8",
+        "url": "https://news.yahoo.co.jp/articles/f4dd6c12667492fb013d3e707a39e6de7d3ba93d",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "「オルツ」元最高財務責任者に実刑判決 人工知能開発を手がけ、東証グロースに上場していた「オルツ」の粉飾決算事件で、金融商品取引法違反罪に問われた元最高財務責任者の日置友輔被告（36）に東京地裁は8",
-        "url": "https://news.yahoo.co.jp/articles/f4dd6c12667492fb013d3e707a39e6de7d3ba93d",
+        "title": "日産ケリー被告有罪確定へ ゴーン元会長報酬過少記載 日産自動車元会長カルロス・ゴーン被告（72）＝金融商品取引法違反罪などで起訴＝の役員報酬を過少記載したとして、元代表取締役グレゴリー・ケリー被告（",
+        "url": "https://news.yahoo.co.jp/articles/7b234d18e9bc77201adbdd3e9a125a0dea1015fc",
         "source": "Yahoo",
         "date": ""
       }
@@ -27257,14 +27274,14 @@
         "date": ""
       },
       {
-        "title": "オルツ前社長に実刑 AI会社粉飾決算 東京地裁 人工知能（AI）開発会社「オルツ」（東京都港区、上場廃止）の粉飾決算事件で、金融商品取引法違反（有価証券報告書の虚偽記載など）罪に問われた前社長日置友輔被告（",
-        "url": "https://news.yahoo.co.jp/articles/b404f71ea2f47eec790a28eb9adee15811eefefb",
+        "title": "「オルツ」元最高財務責任者に実刑判決 人工知能開発を手がけ、東証グロースに上場していた「オルツ」の粉飾決算事件で、金融商品取引法違反罪に問われた元最高財務責任者の日置友輔被告（36）に東京地裁は8",
+        "url": "https://news.yahoo.co.jp/articles/f4dd6c12667492fb013d3e707a39e6de7d3ba93d",
         "source": "Yahoo",
         "date": ""
       },
       {
-        "title": "「オルツ」元最高財務責任者に実刑判決 人工知能開発を手がけ、東証グロースに上場していた「オルツ」の粉飾決算事件で、金融商品取引法違反罪に問われた元最高財務責任者の日置友輔被告（36）に東京地裁は8",
-        "url": "https://news.yahoo.co.jp/articles/f4dd6c12667492fb013d3e707a39e6de7d3ba93d",
+        "title": "日産ケリー被告有罪確定へ ゴーン元会長報酬過少記載 日産自動車元会長カルロス・ゴーン被告（72）＝金融商品取引法違反罪などで起訴＝の役員報酬を過少記載したとして、元代表取締役グレゴリー・ケリー被告（",
+        "url": "https://news.yahoo.co.jp/articles/7b234d18e9bc77201adbdd3e9a125a0dea1015fc",
         "source": "Yahoo",
         "date": ""
       }
@@ -27347,6 +27364,12 @@
     ],
     "429M60000002007": [
       {
+        "title": "破綻するビットコイン、1年で価値半減 暗号解読の脅威で揺らぐ根本設計",
+        "url": "https://news.yahoo.co.jp/articles/eb2f23b2f549b9bd7ec866fad5adf9baf23a98e8",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "大手証券が機関投資家向けの取引を2027年中に開始目指す、ETF解禁に備え──大和証券の暗号資産参入",
         "url": "https://news.yahoo.co.jp/articles/8f0642c2655a3f9a380a163baf4e269f61b89336",
         "source": "Yahoo",
@@ -27373,18 +27396,18 @@
       {
         "title": "バイナンスは暗号資産でNISAを目指す? 転換期の日本戦略",
         "url": "https://news.yahoo.co.jp/articles/d9f44fb9d1e626248b72a7da962dab573dd1b288",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ビットコインに下押し圧力か、欧州の一部で取引口座終了へ",
-        "url": "https://news.yahoo.co.jp/articles/0fa26296b157b1ccfb89f90b0872d7788de142a6",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-16": [
       {
+        "title": "破綻するビットコイン、1年で価値半減 暗号解読の脅威で揺らぐ根本設計",
+        "url": "https://news.yahoo.co.jp/articles/eb2f23b2f549b9bd7ec866fad5adf9baf23a98e8",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "大手証券が機関投資家向けの取引を2027年中に開始目指す、ETF解禁に備え──大和証券の暗号資産参入",
         "url": "https://news.yahoo.co.jp/articles/8f0642c2655a3f9a380a163baf4e269f61b89336",
         "source": "Yahoo",
@@ -27411,12 +27434,6 @@
       {
         "title": "バイナンスは暗号資産でNISAを目指す? 転換期の日本戦略",
         "url": "https://news.yahoo.co.jp/articles/d9f44fb9d1e626248b72a7da962dab573dd1b288",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ビットコインに下押し圧力か、欧州の一部で取引口座終了へ",
-        "url": "https://news.yahoo.co.jp/articles/0fa26296b157b1ccfb89f90b0872d7788de142a6",
         "source": "Yahoo",
         "date": ""
       }
