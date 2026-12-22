@@ -1,6 +1,6 @@
 // Chaindetective 週次グローバル規制・AML動向ブリーフィング
 //
-// 毎週金曜17:07 JSTにGitHub Actionsから実行し、
+// 定例は収集のみ（--dry-run）。Actions は手動予備。
 //   ① 海外の当局（SOURCES）＋国内(data.json)から対象週（金〜木）の暗号資産/AML関連の公表を集め
 //   ② Cloudflare Worker の /ai（task=briefing）でChaindetective向けの構造化レポートを書かせ
 //   ③ Slack #金融規制情報 へ投稿する
@@ -310,13 +310,16 @@ function collectDomestic(from, to) {
 // ---------- レポート生成・投稿 ----------
 
 async function buildReport(payload) {
-  // Worker側に BRIEFING_TOKEN を設定して叩かれ放題を防ぐ場合は、同じ値をここにも渡す
-  // （両方とも未設定なら従来どおり通る）。
   const headers = { 'content-type': 'application/json' };
-  if (process.env.BRIEFING_TOKEN) headers['x-briefing-token'] = process.env.BRIEFING_TOKEN;
+  if (process.env.GITHUB_ACTIONS === 'true') {
+    const {getToken,endpoint}=require('./briefing-auth');
+    if (AI_BASE !== endpoint+'/ai') throw Error('unexpected briefing endpoint');
+    headers['x-briefing-token']=await getToken();
+  } else if (process.env.BRIEFING_TOKEN) headers['x-briefing-token']=process.env.BRIEFING_TOKEN;
   const res = await fetch(AI_BASE, {
     method: 'POST',
     headers,
+    redirect: 'error',
     body: JSON.stringify({ task: 'briefing', payload }),
     signal: AbortSignal.timeout(120000),
   });

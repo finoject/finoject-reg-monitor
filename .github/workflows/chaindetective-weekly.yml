@@ -36,6 +36,11 @@ on:
   # 必ずクラウドのルーティン側を止めてからにすること。
   workflow_dispatch:
     inputs:
+      auth_only:
+        description: '認証だけ検証する（収集・AI生成・Slack投稿なし）'
+        required: false
+        default: false
+        type: boolean
       week_end:
         description: '対象週の終端（金曜・YYYY-MM-DD）。空なら直近の金曜'
         required: false
@@ -47,6 +52,7 @@ on:
         type: boolean
 
 permissions:
+  id-token: write
   contents: read   # 何もコミットしない。読むだけ。
 
 concurrency:
@@ -55,6 +61,7 @@ concurrency:
 
 jobs:
   briefing:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -64,13 +71,15 @@ jobs:
         with:
           node-version: '20'
 
+      - name: Worker認証のみ確認
+        if: inputs.auth_only
+        run: node reg-monitor/briefing-auth.js
+
       - name: 収集 → レポート生成 → Slack投稿
+        if: ${{ !inputs.auth_only }}
         working-directory: reg-monitor
         env:
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
-          # Worker側に BRIEFING_TOKEN を設定して /ai を保護する場合のみ、同名secretをここにも登録する。
-          # 両方未設定でも動く（Worker側が未設定なら検査しない）。
-          BRIEFING_TOKEN: ${{ secrets.BRIEFING_TOKEN }}
           # 入力はシェルに直接展開せず環境変数経由で渡す（スクリプトインジェクション回避）
           WEEK_END: ${{ inputs.week_end }}
           DRY_RUN: ${{ inputs.dry_run }}
