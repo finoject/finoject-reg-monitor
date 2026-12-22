@@ -1,6 +1,40 @@
 {
-  "generatedAt": "2026-12-21T23:33:35.494Z",
+  "generatedAt": "2026-12-22T01:10:03.250Z",
   "items": [
+    {
+      "agency": "日本銀行",
+      "title": "営業毎旬報告（12月20日現在）",
+      "url": "https://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261220.htm",
+      "date": "2026-12-22",
+      "region": "japan",
+      "detectedAt": "2026-12-22T01:10:03.250Z",
+      "enriched": "2026-12-22T01:10:33.726Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "日本銀行の2026年12月20日現在の総資産は624兆1,948億5,635万3千円で、国債507兆4,745億4,666万1千円、外国為替12兆2,211億8,078万7千円、貸付金64兆4,319億円等で構成される。",
+        "負債側では発行銀行券116兆2,184億9,219万2千円、当座預金388兆9,557億1,737万1千円が主要な構成要素であり、金融機関等への資金供給オペレーションにより貸出支援基金31兆6,802億円が実行されている。",
+        "気候変動対応・被災地支援等の資金供給オペレーションによる貸付金32兆7,517億円が貸付金64兆4,319億円に含まれており、金融市場調節および政策支援の実績が反映されている。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "営業毎旬報告（12月20日現在）|2026-12-22"
+    },
+    {
+      "agency": "日本証券業協会",
+      "title": "【ご注意ください！】本協会を装った偽電話等にご注意ください",
+      "url": "https://www.jsda.or.jp/about/hatten/inv_alerts/alearts05/index.html",
+      "date": "2026-12-22",
+      "region": "japan",
+      "detectedAt": "2026-12-22T01:10:03.250Z",
+      "enriched": "2026-12-22T01:10:33.726Z",
+      "enrichV": 2,
+      "aiSummary": [
+        "SNS・SMS上で証券会社や日本証券業協会を装う偽アカウント・偽広告が増加しており、LINEグループ誘導、暗号資産投資詐欺、個人情報不正取得が行われている。",
+        "投資者は怪しい勧誘や入金要求を受けた場合、直ちにやり取りを中断し、偽アカウントをブロック・報告し、金融庁や警察等相談窓口に連絡すること。",
+        "日本証券業協会は一般向けにメール送付やLINEグループ参加促進をしない。公式URL（https://www.jsda.or.jp/）確認とメール内リンク未クリックを徹底し、個人情報入力を求められた場合は詐欺と判断すること。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "【ご注意ください！】本協会を装った偽電話等にご注意ください|2026-12-22"
+    },
     {
       "agency": "日本取引所グループ",
       "title": "東急リアル・エステート投資法人（8957）",
@@ -28149,6 +28183,12 @@
     ],
     "415AC0000000057": [
       {
+        "title": "陸自「現地情報隊」が示す問題 識者「個人情報保護法に抵触の疑い」",
+        "url": "https://news.yahoo.co.jp/articles/c8e240d7b3a108d12ac45b7016ef1686ab26f932",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "三井住友信託銀行で最大377万件に漏えいの恐れ 確定拠出年金の加入者が今夜までに知っておきたいこと",
         "url": "https://news.yahoo.co.jp/expert/articles/03d2e9aa3949499488912ec153af7473d0625db3",
         "source": "Yahoo",
@@ -28175,18 +28215,18 @@
       {
         "title": "個人情報は「500円」では済まない？ 企業のお見舞金が映す20年の変化とデータ管理の難題",
         "url": "https://news.yahoo.co.jp/articles/3f11d0578df461348f9c0f5e824e06a3590a777b",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "《ピーチ航空》解約した外部サービスから顧客情報「最大約944万件」漏洩！委託先のミスでも自社の責任になる？",
-        "url": "https://news.yahoo.co.jp/articles/e910d7d746df64db139e17e712c813e78b7290c2",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "415CO0000000507": [
       {
+        "title": "陸自「現地情報隊」が示す問題 識者「個人情報保護法に抵触の疑い」",
+        "url": "https://news.yahoo.co.jp/articles/c8e240d7b3a108d12ac45b7016ef1686ab26f932",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "三井住友信託銀行で最大377万件に漏えいの恐れ 確定拠出年金の加入者が今夜までに知っておきたいこと",
         "url": "https://news.yahoo.co.jp/expert/articles/03d2e9aa3949499488912ec153af7473d0625db3",
         "source": "Yahoo",
@@ -28213,18 +28253,18 @@
       {
         "title": "個人情報は「500円」では済まない？ 企業のお見舞金が映す20年の変化とデータ管理の難題",
         "url": "https://news.yahoo.co.jp/articles/3f11d0578df461348f9c0f5e824e06a3590a777b",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "《ピーチ航空》解約した外部サービスから顧客情報「最大約944万件」漏洩！委託先のミスでも自社の責任になる？",
-        "url": "https://news.yahoo.co.jp/articles/e910d7d746df64db139e17e712c813e78b7290c2",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "428M60020000003": [
       {
+        "title": "陸自「現地情報隊」が示す問題 識者「個人情報保護法に抵触の疑い」",
+        "url": "https://news.yahoo.co.jp/articles/c8e240d7b3a108d12ac45b7016ef1686ab26f932",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "三井住友信託銀行で最大377万件に漏えいの恐れ 確定拠出年金の加入者が今夜までに知っておきたいこと",
         "url": "https://news.yahoo.co.jp/expert/articles/03d2e9aa3949499488912ec153af7473d0625db3",
         "source": "Yahoo",
@@ -28251,12 +28291,6 @@
       {
         "title": "個人情報は「500円」では済まない？ 企業のお見舞金が映す20年の変化とデータ管理の難題",
         "url": "https://news.yahoo.co.jp/articles/3f11d0578df461348f9c0f5e824e06a3590a777b",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "《ピーチ航空》解約した外部サービスから顧客情報「最大約944万件」漏洩！委託先のミスでも自社の責任になる？",
-        "url": "https://news.yahoo.co.jp/articles/e910d7d746df64db139e17e712c813e78b7290c2",
         "source": "Yahoo",
         "date": ""
       }
