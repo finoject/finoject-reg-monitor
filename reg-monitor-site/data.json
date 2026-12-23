@@ -28849,7 +28849,125 @@
         "source": "Yahoo",
         "date": ""
       }
-    ]
+    ],
+    "fsa-aml": [
+      {
+        "title": "免許証をスマホでパシャッ！の本人確認、銀行やPayPayがやめるワケ",
+        "url": "https://news.yahoo.co.jp/articles/11d14839926d7743bb72269c3b6c6d2c1ecb9281",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "海外口座の決済実態を把握へ 金融庁、脱税やマネロンの恐れ",
+        "url": "https://news.yahoo.co.jp/articles/83d0dfdd57220b521acd26ae7d5fbbb857915a98",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "突然の逮捕 暗号資産での特殊詐欺 犯罪収益75万で有罪判決 罰金・追徴金700万円 男性の後悔",
+        "url": "https://news.yahoo.co.jp/expert/articles/99740e56b40e304bc7daddb20cd9fc7cc134d263",
+        "source": "Yahoo",
+        "date": ""
+      }
+    ],
+    "fsa-aml-faq": [
+      {
+        "title": "免許証をスマホでパシャッ！の本人確認、銀行やPayPayがやめるワケ",
+        "url": "https://news.yahoo.co.jp/articles/11d14839926d7743bb72269c3b6c6d2c1ecb9281",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "海外口座の決済実態を把握へ 金融庁、脱税やマネロンの恐れ",
+        "url": "https://news.yahoo.co.jp/articles/83d0dfdd57220b521acd26ae7d5fbbb857915a98",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "突然の逮捕 暗号資産での特殊詐欺 犯罪収益75万で有罪判決 罰金・追徴金700万円 男性の後悔",
+        "url": "https://news.yahoo.co.jp/expert/articles/99740e56b40e304bc7daddb20cd9fc7cc134d263",
+        "source": "Yahoo",
+        "date": ""
+      }
+    ],
+    "fsa-cyber": [
+      {
+        "title": "金利上昇の終焉で問われる金融機関、AIセキュリティ、などの課題に対応",
+        "url": "https://news.yahoo.co.jp/articles/1c7f064ae6aab60ea65897ad49c00e1d1a8d1464",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "金融機関にサイバー対策強化要請、官民会議が報告書 経営主導で計画を",
+        "url": "https://news.yahoo.co.jp/articles/05cc8f9e34b149f78d7e480c5b34124ff992444d",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "3:39身代金約80億円の要求も 上場企業の個人情報漏えい延べ3.5億件 2026年は情報セキュリティの転換点になるか",
+        "url": "https://news.yahoo.co.jp/articles/d0ce191721a011e16564728f8357e93c94a20b73",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "「AIの悪用が広がるほど儲かる株」は本当か？ サイバー株急騰の裏で専門家が教える“テーマ株の降り方”(藤村哲也 投資助言業)",
+        "url": "https://news.yahoo.co.jp/articles/217344576424351268dc51314ae1f2b0ecf9cfa3",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "クオリティア、「Active！gate SS」のTLS確認機能を琉球銀行が採用 同行の事務統括部に所属するシステム企画室では、金融庁が金融機関に向けて発表した「金融分野におけるサイバーセキュリティに関するガイドライン」に則って、対策を強",
+        "url": "https://news.yahoo.co.jp/articles/678b32b6ceae4f07bbda0c988c1b612c3497c362",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "フロンティアAI時代のサイバー攻撃に、脆弱性対応から復旧体制整備まで一貫支援「サイバーセキュリティ強化ソリューション」を提供開始（株式会社ベリサーブ）",
+        "url": "https://news.yahoo.co.jp/articles/9cddc06e43354ba7f0cfa61b6eacf746f063fea7",
+        "source": "Yahoo",
+        "date": ""
+      }
+    ],
+    "fsa-kantoku-shintaku": [],
+    "fsa-privacy": [
+      {
+        "title": "陸自「現地情報隊」が示す問題 識者「個人情報保護法に抵触の疑い」",
+        "url": "https://news.yahoo.co.jp/articles/c8e240d7b3a108d12ac45b7016ef1686ab26f932",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "三井住友信託銀行で最大377万件に漏えいの恐れ 確定拠出年金の加入者が今夜までに知っておきたいこと",
+        "url": "https://news.yahoo.co.jp/expert/articles/03d2e9aa3949499488912ec153af7473d0625db3",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "6:35情報流出の「見舞金」いくらが妥当か ドコモは1000円分で楽天証券2000円 受け取り後の追加請求は困難との見解も",
+        "url": "https://news.yahoo.co.jp/articles/6fc5ffe11aa01e8bff0ab70d770f30095b987b4e",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "企業が〝情報漏えいの被害〟を知る経路は3つしかない AIが見つけても「何が漏れたか」はログ次第となる",
+        "url": "https://news.yahoo.co.jp/expert/articles/91ebfd505b3bd31567a4fdce2b100262c3825613",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "個人情報保護法ガイドライン改正案のポイント、ログ保存は何カ月必要？常時監視とは",
+        "url": "https://news.yahoo.co.jp/articles/394dfa1b6668fe2e3bf727b5a8b5dc1461ed77d0",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "個人情報は「500円」では済まない？ 企業のお見舞金が映す20年の変化とデータ管理の難題",
+        "url": "https://news.yahoo.co.jp/articles/3f11d0578df461348f9c0f5e824e06a3590a777b",
+        "source": "Yahoo",
+        "date": ""
+      }
+    ],
+    "fsa-kantoku-kinsa": []
   },
   "dietbills": {}
 }
