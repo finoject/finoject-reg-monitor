@@ -1210,7 +1210,14 @@ async function deckOnly(){
     if (articles.length || news.ok) (store.lawnews ??= {})[id] = articles.filter(n => !isForeignNews(n.title) && !isNewsNoise(n.title));
   }
   if (bills.ok) store.dietbills = bills.data;
-  fs.writeFileSync(OUT, JSON.stringify(store, null, 2));
+  const tmp = `${OUT}.${process.pid}.tmp`;
+  try {
+    fs.writeFileSync(tmp, JSON.stringify(store, null, 2), 'utf8');
+    fs.renameSync(tmp, OUT);
+  } catch(e) {
+    try { fs.unlinkSync(tmp); } catch {}
+    throw e;
+  }
 }
 if (require.main === module) {
   if (process.argv.includes('--deck-only')) deckOnly().finally(closeBrowser);
