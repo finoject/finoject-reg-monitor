@@ -827,7 +827,7 @@ async function fetchDietBills(){
 // 見出しだけで判る分は常に算出。worthFetchingな新規itemは本文/PDFまで読んで精度を上げる。
 // 1回の巡回での本文取得数は上限を設け（クロール負荷の抑制）、未処理分は次回以降に回す。
 const MAX_FETCH_PER_RUN = 40;
-const ENRICH_VERSION = 2;   // 法令照合ロジックを更新したら +1。既存itemも一度だけ再enrichして修正を反映（2026-06-19: 日本語内空白の正規化）
+const ENRICH_VERSION = 3;   // 法令照合ロジックを更新したら +1。既存itemも一度だけ再enrichして修正を反映（2026-06-19: 日本語内空白の正規化）
 const BODY_CACHE = new Map();   // この巡回中に取得した本文を url→text でキャッシュ（enrichとaiSummarizeで二重取得を避ける）
 async function enrichItems(items){
   let fetched = 0, fromBody = 0;
@@ -1197,6 +1197,12 @@ async function main(){
 // 本番を壊してもテストが通る（実際に RSS日付の3件がその状態だった）。
 async function deckOnly(){
   const store = JSON.parse(fs.readFileSync(OUT, 'utf8'));
+  for(const item of store.items){
+    if(item.region==='overseas')continue;
+    for(const ref of buildLawrefs(item.title)){
+      if(!item.lawrefs?.some(r=>r.id===ref.id)) (item.lawrefs??=[]).push(ref);
+    }
+  }
   const news = await fetchLawNews();
   const bills = await fetchDietBills();
   if (!news.ok && !bills.ok) throw Error('Deck取得失敗');
