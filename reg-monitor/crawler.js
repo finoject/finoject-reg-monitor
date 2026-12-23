@@ -1195,7 +1195,21 @@ async function main(){
 // require されたときは main() を走らせない。回帰テストが本物の関数を叩けるようにするため。
 // これが無いと、テスト側が同じ処理を書き写して検証することになり、
 // 本番を壊してもテストが通る（実際に RSS日付の3件がその状態だった）。
-if (require.main === module) main();
+async function deckOnly(){
+  const store = JSON.parse(fs.readFileSync(OUT, 'utf8'));
+  const news = await fetchLawNews();
+  const bills = await fetchDietBills();
+  if (!news.ok && !bills.ok) throw Error('Deck取得失敗');
+  for (const [id, articles] of Object.entries(news.data)){
+    if (articles.length || news.ok) (store.lawnews ??= {})[id] = articles.filter(n => !isForeignNews(n.title) && !isNewsNoise(n.title));
+  }
+  if (bills.ok) store.dietbills = bills.data;
+  fs.writeFileSync(OUT, JSON.stringify(store, null, 2));
+}
+if (require.main === module) {
+  if (process.argv.includes('--deck-only')) deckOnly().finally(closeBrowser);
+  else main();
+}
 
 // RETRY_WAITS_MS はテストが待ち時間を詰めるために公開する（配列の中身を差し替えて使う）。
 // 本番で書き換えないこと。

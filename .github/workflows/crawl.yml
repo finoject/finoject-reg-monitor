@@ -8,6 +8,12 @@ on:
     - cron: '37 * * * *'   # 毎時37分 = JST 毎時37分（1日24回）
   workflow_dispatch:          # 手動実行も可能
 
+    inputs:
+      deck_only:
+        description: 'Deckの関連ニュースと法律案のみ更新（新着巡回・Slack投稿なし）'
+        type: boolean
+        default: false
+
 permissions:
   contents: write   # data.json をリポジトリに追記コミットするため
   pages: write
@@ -40,9 +46,15 @@ jobs:
 
       - name: 巡回（6機関の新着を取得し data.json を更新／新規分をSlackへ）
         working-directory: reg-monitor
+        if: inputs.deck_only != true
         env:
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
         run: node crawler.js
+
+      - name: Deckの関連ニュース・議案のみ更新
+        if: inputs.deck_only == true
+        working-directory: reg-monitor
+        run: node crawler.js --deck-only
 
       - name: 差分データをコミット（蓄積を永続化）
         run: |
