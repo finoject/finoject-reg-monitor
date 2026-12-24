@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:49:59.237Z",
+  "generatedAt": "2026-12-24T22:26:12.652Z",
   "items": [
     {
       "agency": "金融庁",
@@ -28226,6 +28226,12 @@
     ],
     "fsa-cyber": [
       {
+        "title": "金融庁AIサイバー対策の「7つの重点領域」、金融機関がまず着手すべきこと 金融庁が2026年12月15日に公表した「AI時代における金融機関等のサイバーセキュリティ対策の高度化」レポートは、中長期的な高度化に向けた7つの",
+        "url": "https://news.yahoo.co.jp/articles/8a0d10022c6ff84228c7c3ab0e739cc2559ea5e7",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "攻撃と防御の時間差をどう埋めるか--OpenAI「Daybreak」と官民・現場の戦略 OpenAI Japanが12月に都内で開催したサイバーセキュリティイベント「Intelligence at Work：Cyber Tokyo 2",
         "url": "https://news.yahoo.co.jp/articles/9ee295edb16b8120026182328c84f1293fd4735e",
         "source": "Yahoo",
@@ -28254,12 +28260,6 @@
         "url": "https://news.yahoo.co.jp/articles/217344576424351268dc51314ae1f2b0ecf9cfa3",
         "source": "Yahoo",
         "date": ""
-      },
-      {
-        "title": "クオリティア、「Active！gate SS」のTLS確認機能を琉球銀行が採用 同行の事務統括部に所属するシステム企画室では、金融庁が金融機関に向けて発表した「金融分野におけるサイバーセキュリティに関するガイドライン」に則って、対策を強",
-        "url": "https://news.yahoo.co.jp/articles/678b32b6ceae4f07bbda0c988c1b612c3497c362",
-        "source": "Yahoo",
-        "date": ""
       }
     ],
     "fsa-kantoku-shintaku": [],
@@ -28267,6 +28267,12 @@
     "318AC0000000043": [],
     "fsa-privacy": [
       {
+        "title": "運転免許情報の不正流用、福島県警も 警備と組織犯罪対策部門へ横流し 失効免許証情報は、警察内部でも捜査への必要性などが認められなければ、個人情報保護法で共有が禁止されている。 警察庁によると、警備、組対両部門で確認さ",
+        "url": "https://news.yahoo.co.jp/articles/89ee53ec60e26b8831afa3e21fd9849c8fb57b95",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "0:44青森県 個人情報記載の書類を紛失 対象者に謝罪",
         "url": "https://news.yahoo.co.jp/articles/f68422f5d2d161f99eaf0667e0f8797b6d8cc79d",
         "source": "Yahoo",
@@ -28293,18 +28299,18 @@
       {
         "title": "1:04徳島県警でも「古い免許証」の個人情報を不正流用 「交通部門」から「警備部門」へ横流し【徳島】",
         "url": "https://news.yahoo.co.jp/articles/dbda31fb51a77ed654dcb92fe463ed71a8378d95",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "1:01警察の免許証流用問題、全国33の都道府県警に拡大 沖縄県内でも免許更新時の個人情報を流用",
-        "url": "https://news.yahoo.co.jp/articles/639238b65374c3561d34cdaea762f8227f3dbdb7",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "415AC0000000057": [
       {
+        "title": "運転免許情報の不正流用、福島県警も 警備と組織犯罪対策部門へ横流し 失効免許証情報は、警察内部でも捜査への必要性などが認められなければ、個人情報保護法で共有が禁止されている。 警察庁によると、警備、組対両部門で確認さ",
+        "url": "https://news.yahoo.co.jp/articles/89ee53ec60e26b8831afa3e21fd9849c8fb57b95",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "0:44青森県 個人情報記載の書類を紛失 対象者に謝罪",
         "url": "https://news.yahoo.co.jp/articles/f68422f5d2d161f99eaf0667e0f8797b6d8cc79d",
         "source": "Yahoo",
@@ -28331,18 +28337,18 @@
       {
         "title": "1:04徳島県警でも「古い免許証」の個人情報を不正流用 「交通部門」から「警備部門」へ横流し【徳島】",
         "url": "https://news.yahoo.co.jp/articles/dbda31fb51a77ed654dcb92fe463ed71a8378d95",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "1:01警察の免許証流用問題、全国33の都道府県警に拡大 沖縄県内でも免許更新時の個人情報を流用",
-        "url": "https://news.yahoo.co.jp/articles/639238b65374c3561d34cdaea762f8227f3dbdb7",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "415CO0000000507": [
       {
+        "title": "運転免許情報の不正流用、福島県警も 警備と組織犯罪対策部門へ横流し 失効免許証情報は、警察内部でも捜査への必要性などが認められなければ、個人情報保護法で共有が禁止されている。 警察庁によると、警備、組対両部門で確認さ",
+        "url": "https://news.yahoo.co.jp/articles/89ee53ec60e26b8831afa3e21fd9849c8fb57b95",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "0:44青森県 個人情報記載の書類を紛失 対象者に謝罪",
         "url": "https://news.yahoo.co.jp/articles/f68422f5d2d161f99eaf0667e0f8797b6d8cc79d",
         "source": "Yahoo",
@@ -28369,18 +28375,18 @@
       {
         "title": "1:04徳島県警でも「古い免許証」の個人情報を不正流用 「交通部門」から「警備部門」へ横流し【徳島】",
         "url": "https://news.yahoo.co.jp/articles/dbda31fb51a77ed654dcb92fe463ed71a8378d95",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "1:01警察の免許証流用問題、全国33の都道府県警に拡大 沖縄県内でも免許更新時の個人情報を流用",
-        "url": "https://news.yahoo.co.jp/articles/639238b65374c3561d34cdaea762f8227f3dbdb7",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "428M60020000003": [
       {
+        "title": "運転免許情報の不正流用、福島県警も 警備と組織犯罪対策部門へ横流し 失効免許証情報は、警察内部でも捜査への必要性などが認められなければ、個人情報保護法で共有が禁止されている。 警察庁によると、警備、組対両部門で確認さ",
+        "url": "https://news.yahoo.co.jp/articles/89ee53ec60e26b8831afa3e21fd9849c8fb57b95",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "0:44青森県 個人情報記載の書類を紛失 対象者に謝罪",
         "url": "https://news.yahoo.co.jp/articles/f68422f5d2d161f99eaf0667e0f8797b6d8cc79d",
         "source": "Yahoo",
@@ -28407,12 +28413,6 @@
       {
         "title": "1:04徳島県警でも「古い免許証」の個人情報を不正流用 「交通部門」から「警備部門」へ横流し【徳島】",
         "url": "https://news.yahoo.co.jp/articles/dbda31fb51a77ed654dcb92fe463ed71a8378d95",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "1:01警察の免許証流用問題、全国33の都道府県警に拡大 沖縄県内でも免許更新時の個人情報を流用",
-        "url": "https://news.yahoo.co.jp/articles/639238b65374c3561d34cdaea762f8227f3dbdb7",
         "source": "Yahoo",
         "date": ""
       }
@@ -28856,6 +28856,12 @@
     ],
     "429M60000002007": [
       {
+        "title": "暗号解読リスクに揺れるビットコイン。専門家4社が示す、2027年の価格予測（海外）",
+        "url": "https://news.yahoo.co.jp/articles/705e05e44397ceefddd6ac494ef66af718f132eb",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "ビットコイン、Anthropicレビューで急騰後もみ合い 米中休戦で安堵【楽天ウォレットDaily Report】",
         "url": "https://news.yahoo.co.jp/articles/f354bbb0696d9573a60595e66f812e2911b80de3",
         "source": "Yahoo",
@@ -28882,18 +28888,18 @@
       {
         "title": "【2027年相場展望】ドル安・金利低下シナリオ、急落の暗号資産の回復はいつか？ ―マネックス証券アナリストが提言",
         "url": "https://news.yahoo.co.jp/articles/3af20f6f809c8d0a1ebbbb2daeec6ed3a2ddf174",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "破綻するビットコイン、1年で価値半減 暗号解読の脅威で揺らぐ根本設計",
-        "url": "https://news.yahoo.co.jp/articles/eb2f23b2f549b9bd7ec866fad5adf9baf23a98e8",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-16": [
       {
+        "title": "暗号解読リスクに揺れるビットコイン。専門家4社が示す、2027年の価格予測（海外）",
+        "url": "https://news.yahoo.co.jp/articles/705e05e44397ceefddd6ac494ef66af718f132eb",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "ビットコイン、Anthropicレビューで急騰後もみ合い 米中休戦で安堵【楽天ウォレットDaily Report】",
         "url": "https://news.yahoo.co.jp/articles/f354bbb0696d9573a60595e66f812e2911b80de3",
         "source": "Yahoo",
@@ -28920,12 +28926,6 @@
       {
         "title": "【2027年相場展望】ドル安・金利低下シナリオ、急落の暗号資産の回復はいつか？ ―マネックス証券アナリストが提言",
         "url": "https://news.yahoo.co.jp/articles/3af20f6f809c8d0a1ebbbb2daeec6ed3a2ddf174",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "破綻するビットコイン、1年で価値半減 暗号解読の脅威で揺らぐ根本設計",
-        "url": "https://news.yahoo.co.jp/articles/eb2f23b2f549b9bd7ec866fad5adf9baf23a98e8",
         "source": "Yahoo",
         "date": ""
       }
