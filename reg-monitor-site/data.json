@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-23T23:30:43.967Z",
+  "generatedAt": "2026-12-24T01:04:31.460Z",
   "items": [
+    {
+      "agency": "日本銀行",
+      "title": "【挨拶】神山理事「踊り場から階段へ」（第12回中央銀行デジタル通貨に関する連絡協議会）",
+      "url": "https://www.boj.or.jp/about/press/koen_2026/ko261224b.htm",
+      "date": "2026-12-24",
+      "region": "japan",
+      "detectedAt": "2026-12-24T01:04:31.460Z",
+      "enriched": "2026-12-24T01:04:37.069Z",
+      "enrichV": 3
+    },
+    {
+      "agency": "日本銀行",
+      "title": "企業向けサービス価格指数（11月）",
+      "url": "https://www.boj.or.jp/statistics/pi/cspi_release/sppi2611.pdf",
+      "date": "2026-12-24",
+      "region": "japan",
+      "detectedAt": "2026-12-24T01:04:31.460Z",
+      "enriched": "2026-12-24T01:04:37.069Z",
+      "enrichV": 3
+    },
     {
       "agency": "日本取引所グループ",
       "title": "[東証]メディシノバ・インク 株式（コード4875）の基準値段の変更について",
