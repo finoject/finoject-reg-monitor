@@ -1,6 +1,6 @@
 {
   "source": "https://jicpa.or.jp/feed/sp_topics.xml",
-  "fetchedAt": "2026-12-24T07:22:07Z",
+  "fetchedAt": "2026-12-24T09:22:02Z",
   "items": 43,
   "bytes": 20167,
   "note": "母艦が取得した控え。GitHub ActionsからはJICPAが403を返すため、ランナーはこれを読む"
