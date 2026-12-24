@@ -1,6 +1,108 @@
 {
-  "generatedAt": "2026-12-24T05:24:41.152Z",
+  "generatedAt": "2026-12-24T07:11:05.725Z",
   "items": [
+    {
+      "agency": "日本証券業協会",
+      "title": "株券等貸借取引状況（週間）",
+      "url": "https://www.jsda.or.jp/shiryoshitsu/toukei/kabu-taiw/index.html",
+      "date": "2026-12-24",
+      "detectedAt": "2026-12-24T07:11:05.725Z",
+      "updated": true,
+      "enrichV": 3,
+      "enriched": "2026-12-24T07:11:35.899Z"
+    },
+    {
+      "agency": "日本取引所グループ",
+      "title": "[東証]新規上場の承認（グロース市場）：GMOサイバーセキュリティ byイエラエ（株）",
+      "url": "https://www.jpx.co.jp/listing/stocks/new/index.html",
+      "date": "2026-12-24",
+      "detectedAt": "2026-12-24T07:11:05.725Z",
+      "enrichV": 3,
+      "updated": true,
+      "enriched": "2026-12-24T07:11:35.899Z",
+      "aiSumSkip": "rotating-list",
+      "aiSumSkipV": 3
+    },
+    {
+      "agency": "日本銀行",
+      "title": "「債券市場参加者会合」第25回議事要旨等（2026年12月7、8日）",
+      "url": "https://www.boj.or.jp/paym/bond/mbond_list/mbond261224.pdf",
+      "date": "2026-12-24",
+      "region": "japan",
+      "detectedAt": "2026-12-24T07:11:05.725Z",
+      "enriched": "2026-12-24T07:11:35.900Z",
+      "enrichV": 3
+    },
+    {
+      "agency": "日本銀行",
+      "title": "DLT連携サンドボックスの取組み状況～中銀マネーのオンチェーン対応に向けた論点整理と検討状況～",
+      "url": "https://www.boj.or.jp/paym/digital/dig261224a1.pdf",
+      "date": "2026-12-24",
+      "region": "japan",
+      "detectedAt": "2026-12-24T07:11:05.725Z",
+      "enriched": "2026-12-24T07:11:35.900Z",
+      "enrichV": 3
+    },
+    {
+      "agency": "日本銀行",
+      "title": "事務局説明資料（2）（第12回中央銀行デジタル通貨に関する連絡協議会）",
+      "url": "https://www.boj.or.jp/paym/digital/dig261224a.pdf",
+      "date": "2026-12-24",
+      "region": "japan",
+      "detectedAt": "2026-12-24T07:11:05.725Z",
+      "enriched": "2026-12-24T07:11:35.900Z",
+      "enrichV": 3
+    },
+    {
+      "agency": "日本銀行",
+      "title": "事務局説明資料（1）（第12回中央銀行デジタル通貨に関する連絡協議会）",
+      "url": "https://www.boj.or.jp/paym/digital/dig261224b.pdf",
+      "date": "2026-12-24",
+      "region": "japan",
+      "detectedAt": "2026-12-24T07:11:05.725Z",
+      "enriched": "2026-12-24T07:11:35.900Z",
+      "enrichV": 3
+    },
+    {
+      "agency": "日本銀行",
+      "title": "（日銀レビュー）進化する決済システムと中央銀行の役割",
+      "url": "https://www.boj.or.jp/research/wps_rev/rev_2026/rev26j15.htm",
+      "date": "2026-12-24",
+      "region": "japan",
+      "detectedAt": "2026-12-24T07:11:05.725Z",
+      "enriched": "2026-12-24T07:11:35.900Z",
+      "enrichV": 3
+    },
+    {
+      "agency": "日本取引所グループ",
+      "title": "[東証]制限値幅の拡大：1銘柄",
+      "url": "https://www.jpx.co.jp/news/1030/20261224-02.html",
+      "date": "2026-12-24",
+      "region": "japan",
+      "detectedAt": "2026-12-24T07:11:05.725Z",
+      "enriched": "2026-12-24T07:11:35.900Z",
+      "enrichV": 3
+    },
+    {
+      "agency": "日本取引所グループ",
+      "title": "[TOCOM]電力先物取引の2027年度に取引を開始する各限月のスケジュール及び取引単位等について",
+      "url": "https://www.jpx.co.jp/news/2020/20261224-01.html",
+      "date": "2026-12-24",
+      "region": "japan",
+      "detectedAt": "2026-12-24T07:11:05.725Z",
+      "enriched": "2026-12-24T07:11:35.900Z",
+      "enrichV": 3
+    },
+    {
+      "agency": "日本公認会計士協会",
+      "title": "【サステナビリティ開示インタビュー企画】Novonesis",
+      "url": "https://jicpa.or.jp/news/information/2026/20261224dfe.html",
+      "date": "2026-12-24",
+      "region": "japan",
+      "detectedAt": "2026-12-24T07:11:05.725Z",
+      "enriched": "2026-12-24T07:11:35.900Z",
+      "enrichV": 3
+    },
     {
       "agency": "日本銀行",
       "title": "【講演】植田総裁「AIと日本経済」（日本経済団体連合会審議員会）",
@@ -1326,23 +1428,6 @@
       ],
       "aiSumV": 3,
       "aiSumFor": "[東証]改善状況報告書の公衆の縦覧：（株）イーエムネットジャパン|2026-12-17"
-    },
-    {
-      "agency": "日本証券業協会",
-      "title": "株券等貸借取引状況（週間）",
-      "url": "https://www.jsda.or.jp/shiryoshitsu/toukei/kabu-taiw/index.html",
-      "date": "2026-12-17",
-      "detectedAt": "2026-12-17T06:58:21.233Z",
-      "updated": true,
-      "enrichV": 3,
-      "enriched": "2026-12-23T02:54:18.929Z",
-      "aiSummary": [
-        "日本証券業協会は、年末・年始の株券等貸借取引状況表等の公表日程を変更し、2026年12月21日～25日報告分を2027年1月4日午後3時30分に、同年12月28日～30日報告分を1月7日午後3時30分に公表する。",
-        "会員は通常の木曜日公表スケジュールが年末・年始期間に変更されることを把握し、当該公表日時に統計データを確認すること。",
-        "金融商品取引所の決済機構を利用する制度貸借取引は本統計の対象外であり、会員が行う店頭貸借取引のみが対象。"
-      ],
-      "aiSumV": 3,
-      "aiSumFor": "株券等貸借取引状況（週間）|2026-12-17"
     },
     {
       "agency": "日本取引所グループ",
@@ -6046,18 +6131,6 @@
       ],
       "aiSumV": 3,
       "aiSumFor": "金融安定理事会による本会合議事要旨の公表について|2026-11-18"
-    },
-    {
-      "agency": "日本取引所グループ",
-      "title": "[東証]新規上場の承認（グロース市場）：（株）GROWTH VERSE",
-      "url": "https://www.jpx.co.jp/listing/stocks/new/index.html",
-      "date": "2026-11-18",
-      "detectedAt": "2026-11-18T07:56:19.637Z",
-      "enrichV": 3,
-      "updated": true,
-      "enriched": "2026-12-23T02:54:42.349Z",
-      "aiSumSkip": "rotating-list",
-      "aiSumSkipV": 3
     },
     {
       "agency": "日本取引所グループ",
@@ -28160,6 +28233,12 @@
     "318AC0000000043": [],
     "fsa-privacy": [
       {
+        "title": "免許流用、警察庁が関連部署を業務指導 失効した旧運転免許証の不正流用問題で、警察庁は24日、都道府県警などに個人情報保護法の周知といった必要な教養を怠ったなどとして同庁の警備、組織犯罪対策、",
+        "url": "https://news.yahoo.co.jp/articles/7c1d63109cddbe921040eb8091f74dd49510207d",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "韓国・産業人力公団で8万人超の個人情報流出",
         "url": "https://news.yahoo.co.jp/articles/7a18148d622b0edf8c2a7faf34e4bd7374af267e",
         "source": "Yahoo",
@@ -28186,18 +28265,18 @@
       {
         "title": "三井住友信託銀行で最大377万件に漏えいの恐れ 確定拠出年金の加入者が今夜までに知っておきたいこと",
         "url": "https://news.yahoo.co.jp/expert/articles/03d2e9aa3949499488912ec153af7473d0625db3",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "6:35情報流出の「見舞金」いくらが妥当か ドコモは1000円分で楽天証券2000円 受け取り後の追加請求は困難との見解も",
-        "url": "https://news.yahoo.co.jp/articles/6fc5ffe11aa01e8bff0ab70d770f30095b987b4e",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "415AC0000000057": [
       {
+        "title": "免許流用、警察庁が関連部署を業務指導 失効した旧運転免許証の不正流用問題で、警察庁は24日、都道府県警などに個人情報保護法の周知といった必要な教養を怠ったなどとして同庁の警備、組織犯罪対策、",
+        "url": "https://news.yahoo.co.jp/articles/7c1d63109cddbe921040eb8091f74dd49510207d",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "韓国・産業人力公団で8万人超の個人情報流出",
         "url": "https://news.yahoo.co.jp/articles/7a18148d622b0edf8c2a7faf34e4bd7374af267e",
         "source": "Yahoo",
@@ -28224,18 +28303,18 @@
       {
         "title": "三井住友信託銀行で最大377万件に漏えいの恐れ 確定拠出年金の加入者が今夜までに知っておきたいこと",
         "url": "https://news.yahoo.co.jp/expert/articles/03d2e9aa3949499488912ec153af7473d0625db3",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "6:35情報流出の「見舞金」いくらが妥当か ドコモは1000円分で楽天証券2000円 受け取り後の追加請求は困難との見解も",
-        "url": "https://news.yahoo.co.jp/articles/6fc5ffe11aa01e8bff0ab70d770f30095b987b4e",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "415CO0000000507": [
       {
+        "title": "免許流用、警察庁が関連部署を業務指導 失効した旧運転免許証の不正流用問題で、警察庁は24日、都道府県警などに個人情報保護法の周知といった必要な教養を怠ったなどとして同庁の警備、組織犯罪対策、",
+        "url": "https://news.yahoo.co.jp/articles/7c1d63109cddbe921040eb8091f74dd49510207d",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "韓国・産業人力公団で8万人超の個人情報流出",
         "url": "https://news.yahoo.co.jp/articles/7a18148d622b0edf8c2a7faf34e4bd7374af267e",
         "source": "Yahoo",
@@ -28262,18 +28341,18 @@
       {
         "title": "三井住友信託銀行で最大377万件に漏えいの恐れ 確定拠出年金の加入者が今夜までに知っておきたいこと",
         "url": "https://news.yahoo.co.jp/expert/articles/03d2e9aa3949499488912ec153af7473d0625db3",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "6:35情報流出の「見舞金」いくらが妥当か ドコモは1000円分で楽天証券2000円 受け取り後の追加請求は困難との見解も",
-        "url": "https://news.yahoo.co.jp/articles/6fc5ffe11aa01e8bff0ab70d770f30095b987b4e",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "428M60020000003": [
       {
+        "title": "免許流用、警察庁が関連部署を業務指導 失効した旧運転免許証の不正流用問題で、警察庁は24日、都道府県警などに個人情報保護法の周知といった必要な教養を怠ったなどとして同庁の警備、組織犯罪対策、",
+        "url": "https://news.yahoo.co.jp/articles/7c1d63109cddbe921040eb8091f74dd49510207d",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "韓国・産業人力公団で8万人超の個人情報流出",
         "url": "https://news.yahoo.co.jp/articles/7a18148d622b0edf8c2a7faf34e4bd7374af267e",
         "source": "Yahoo",
@@ -28300,12 +28379,6 @@
       {
         "title": "三井住友信託銀行で最大377万件に漏えいの恐れ 確定拠出年金の加入者が今夜までに知っておきたいこと",
         "url": "https://news.yahoo.co.jp/expert/articles/03d2e9aa3949499488912ec153af7473d0625db3",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "6:35情報流出の「見舞金」いくらが妥当か ドコモは1000円分で楽天証券2000円 受け取り後の追加請求は困難との見解も",
-        "url": "https://news.yahoo.co.jp/articles/6fc5ffe11aa01e8bff0ab70d770f30095b987b4e",
         "source": "Yahoo",
         "date": ""
       }
@@ -28779,6 +28852,12 @@
     ],
     "429M60000002007": [
       {
+        "title": "ビットコイン、Anthropicレビューで急騰後もみ合い 米中休戦で安堵【楽天ウォレットDaily Report】",
+        "url": "https://news.yahoo.co.jp/articles/f354bbb0696d9573a60595e66f812e2911b80de3",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "東京金融取引所ら3社、暗号資産デリバティブの共同検討でMOU締結",
         "url": "https://news.yahoo.co.jp/articles/7307ca7faa1285798c23d85fa5ca36bcd44507bb",
         "source": "Yahoo",
@@ -28805,18 +28884,18 @@
       {
         "title": "破綻するビットコイン、1年で価値半減 暗号解読の脅威で揺らぐ根本設計",
         "url": "https://news.yahoo.co.jp/articles/eb2f23b2f549b9bd7ec866fad5adf9baf23a98e8",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "大手証券が機関投資家向けの取引を2027年中に開始目指す、ETF解禁に備え──大和証券の暗号資産参入",
-        "url": "https://news.yahoo.co.jp/articles/8f0642c2655a3f9a380a163baf4e269f61b89336",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-16": [
       {
+        "title": "ビットコイン、Anthropicレビューで急騰後もみ合い 米中休戦で安堵【楽天ウォレットDaily Report】",
+        "url": "https://news.yahoo.co.jp/articles/f354bbb0696d9573a60595e66f812e2911b80de3",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "東京金融取引所ら3社、暗号資産デリバティブの共同検討でMOU締結",
         "url": "https://news.yahoo.co.jp/articles/7307ca7faa1285798c23d85fa5ca36bcd44507bb",
         "source": "Yahoo",
@@ -28843,12 +28922,6 @@
       {
         "title": "破綻するビットコイン、1年で価値半減 暗号解読の脅威で揺らぐ根本設計",
         "url": "https://news.yahoo.co.jp/articles/eb2f23b2f549b9bd7ec866fad5adf9baf23a98e8",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "大手証券が機関投資家向けの取引を2027年中に開始目指す、ETF解禁に備え──大和証券の暗号資産参入",
-        "url": "https://news.yahoo.co.jp/articles/8f0642c2655a3f9a380a163baf4e269f61b89336",
         "source": "Yahoo",
         "date": ""
       }
