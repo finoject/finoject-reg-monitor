@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-24T03:41:06.838Z",
+  "generatedAt": "2026-12-24T05:24:41.152Z",
   "items": [
+    {
+      "agency": "日本銀行",
+      "title": "【講演】植田総裁「AIと日本経済」（日本経済団体連合会審議員会）",
+      "url": "https://www.boj.or.jp/about/press/koen_2026/ko261224a.htm",
+      "date": "2026-12-24",
+      "region": "japan",
+      "detectedAt": "2026-12-24T05:24:41.152Z",
+      "enriched": "2026-12-24T05:25:11.092Z",
+      "enrichV": 3
+    },
     {
       "agency": "日本銀行",
       "title": "【挨拶】神山理事「踊り場から階段へ」（第12回中央銀行デジタル通貨に関する連絡協議会）",
@@ -28693,6 +28703,12 @@
     ],
     "421AC0000000059": [
       {
+        "title": "東京金融取引所ら3社、暗号資産デリバティブの共同検討でMOU締結",
+        "url": "https://news.yahoo.co.jp/articles/7307ca7faa1285798c23d85fa5ca36bcd44507bb",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "東京金融取引所など3社、暗号資産デリバティブの上場可能性を共同検討",
         "url": "https://news.yahoo.co.jp/articles/55756627e18c0132ce78da550dde2a270208ac93",
         "source": "Yahoo",
@@ -28719,18 +28735,18 @@
       {
         "title": "【独自】3メガ銀のステーブルコイン取引業登録、金融庁が容認へ──銀行で初",
         "url": "https://news.yahoo.co.jp/articles/d59a95b13cb6bb9d934512e5e6cc7e04d6079b92",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "金融庁、信託型ステーブルコインの一部にトラベルルール適用へ。施行規則案を公表",
-        "url": "https://news.yahoo.co.jp/articles/da8b090ef6668eac73dc9d001c73278b208ccdb3",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "422CO0000000019": [
       {
+        "title": "東京金融取引所ら3社、暗号資産デリバティブの共同検討でMOU締結",
+        "url": "https://news.yahoo.co.jp/articles/7307ca7faa1285798c23d85fa5ca36bcd44507bb",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "東京金融取引所など3社、暗号資産デリバティブの上場可能性を共同検討",
         "url": "https://news.yahoo.co.jp/articles/55756627e18c0132ce78da550dde2a270208ac93",
         "source": "Yahoo",
@@ -28759,15 +28775,15 @@
         "url": "https://news.yahoo.co.jp/articles/d59a95b13cb6bb9d934512e5e6cc7e04d6079b92",
         "source": "Yahoo",
         "date": ""
-      },
-      {
-        "title": "金融庁、信託型ステーブルコインの一部にトラベルルール適用へ。施行規則案を公表",
-        "url": "https://news.yahoo.co.jp/articles/da8b090ef6668eac73dc9d001c73278b208ccdb3",
-        "source": "Yahoo",
-        "date": ""
       }
     ],
     "429M60000002007": [
+      {
+        "title": "東京金融取引所ら3社、暗号資産デリバティブの共同検討でMOU締結",
+        "url": "https://news.yahoo.co.jp/articles/7307ca7faa1285798c23d85fa5ca36bcd44507bb",
+        "source": "Yahoo",
+        "date": ""
+      },
       {
         "title": "韓国与党、ウォン建てステーブルコインの「流通法」制定へ。来年初めの発議目指す",
         "url": "https://news.yahoo.co.jp/articles/8c1918d7fc70a97e2d009079632522827db1bc4e",
@@ -28795,18 +28811,18 @@
       {
         "title": "大手証券が機関投資家向けの取引を2027年中に開始目指す、ETF解禁に備え──大和証券の暗号資産参入",
         "url": "https://news.yahoo.co.jp/articles/8f0642c2655a3f9a380a163baf4e269f61b89336",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "インタビュー：暗号資産取引、27年中に機関投資家向け開始へ ＥＴＦ解禁見据え＝大和証Ｇ社長",
-        "url": "https://news.yahoo.co.jp/articles/72454ecaaf1abe23fcb7c9d53b8c66db5156657d",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-16": [
       {
+        "title": "東京金融取引所ら3社、暗号資産デリバティブの共同検討でMOU締結",
+        "url": "https://news.yahoo.co.jp/articles/7307ca7faa1285798c23d85fa5ca36bcd44507bb",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "韓国与党、ウォン建てステーブルコインの「流通法」制定へ。来年初めの発議目指す",
         "url": "https://news.yahoo.co.jp/articles/8c1918d7fc70a97e2d009079632522827db1bc4e",
         "source": "Yahoo",
@@ -28833,12 +28849,6 @@
       {
         "title": "大手証券が機関投資家向けの取引を2027年中に開始目指す、ETF解禁に備え──大和証券の暗号資産参入",
         "url": "https://news.yahoo.co.jp/articles/8f0642c2655a3f9a380a163baf4e269f61b89336",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "インタビュー：暗号資産取引、27年中に機関投資家向け開始へ ＥＴＦ解禁見据え＝大和証Ｇ社長",
-        "url": "https://news.yahoo.co.jp/articles/72454ecaaf1abe23fcb7c9d53b8c66db5156657d",
         "source": "Yahoo",
         "date": ""
       }
