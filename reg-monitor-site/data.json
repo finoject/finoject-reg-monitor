@@ -1,6 +1,76 @@
 {
-  "generatedAt": "2026-12-25T04:29:51.581Z",
+  "generatedAt": "2026-12-25T06:15:27.433Z",
   "items": [
+    {
+      "agency": "日本銀行",
+      "title": "広報誌「にちぎん」（2026年冬号掲載）",
+      "url": "https://www.boj.or.jp/about/koho_nichigin/index.htm",
+      "date": "2026-12-25",
+      "detectedAt": "2026-12-25T06:15:27.433Z",
+      "enrichV": 3,
+      "updated": true,
+      "enriched": "2026-12-25T06:15:57.677Z"
+    },
+    {
+      "agency": "金融庁",
+      "title": "令和８年度第２次補正予算（案）について公表しました。",
+      "url": "https://www.fsa.go.jp/common/budget/yosan/8youkyuu-5.html",
+      "date": "2026-12-25",
+      "region": "japan",
+      "detectedAt": "2026-12-25T06:15:27.433Z",
+      "enriched": "2026-12-25T06:15:57.678Z",
+      "enrichV": 3
+    },
+    {
+      "agency": "金融庁",
+      "title": "令和９年度予算、機構・定員（案）について公表しました。",
+      "url": "https://www.fsa.go.jp/common/budget/yosan/9youkyuu-4.html",
+      "date": "2026-12-25",
+      "region": "japan",
+      "detectedAt": "2026-12-25T06:15:27.433Z",
+      "enriched": "2026-12-25T06:15:57.678Z",
+      "enrichV": 3
+    },
+    {
+      "agency": "日本銀行",
+      "title": "（論文）企業物価指数・2025年基準改定の最終案",
+      "url": "https://www.boj.or.jp/research/brp/ron_2026/ron261225a.htm",
+      "date": "2026-12-25",
+      "region": "japan",
+      "detectedAt": "2026-12-25T06:15:27.433Z",
+      "enriched": "2026-12-25T06:15:57.678Z",
+      "enrichV": 3
+    },
+    {
+      "agency": "日本銀行",
+      "title": "【対談】曹洞宗僧侶 藤田一照氏 vs 氷見野良三副総裁（広報誌「にちぎん」No.88 2026年冬号）",
+      "url": "https://www.boj.or.jp/about/koho_nichigin/backnumber/88-5.htm",
+      "date": "2026-12-25",
+      "region": "japan",
+      "detectedAt": "2026-12-25T06:15:27.433Z",
+      "enriched": "2026-12-25T06:15:57.678Z",
+      "enrichV": 3
+    },
+    {
+      "agency": "日本銀行",
+      "title": "【地域の底力】北海道函館市（広報誌「にちぎん」No.88 2026年冬号）",
+      "url": "https://www.boj.or.jp/about/koho_nichigin/backnumber/88-4.htm",
+      "date": "2026-12-25",
+      "region": "japan",
+      "detectedAt": "2026-12-25T06:15:27.433Z",
+      "enriched": "2026-12-25T06:15:57.678Z",
+      "enrichV": 3
+    },
+    {
+      "agency": "日本銀行",
+      "title": "【インタビュー】特殊メイクアップアーティスト、株式会社メイクアップディメンションズ代表取締役 江川悦子氏（広報誌「にちぎん」No.88 2026年冬号）",
+      "url": "https://www.boj.or.jp/about/koho_nichigin/backnumber/88-3.htm",
+      "date": "2026-12-25",
+      "region": "japan",
+      "detectedAt": "2026-12-25T06:15:27.433Z",
+      "enriched": "2026-12-25T06:15:57.678Z",
+      "enrichV": 3
+    },
     {
       "agency": "日本公認会計士協会",
       "title": "倫理委員会（2026年11月24日）の議事要旨等の公表について",
@@ -12856,23 +12926,6 @@
       ],
       "aiSumV": 3,
       "aiSumFor": "「令和6年能登半島地震」に対する義援金の拠出について|2026-09-25"
-    },
-    {
-      "agency": "日本銀行",
-      "title": "広報誌「にちぎん」（2026年秋号掲載）",
-      "url": "https://www.boj.or.jp/about/koho_nichigin/index.htm",
-      "date": "2026-09-25",
-      "detectedAt": "2026-09-25T05:25:52.612Z",
-      "enrichV": 3,
-      "updated": true,
-      "enriched": "2026-12-23T02:55:01.023Z",
-      "aiSummary": [
-        "日本銀行が発刊する広報誌「にちぎん」87号（2026年秋号）は9月25日に公表され、中央銀行デジタル通貨パイロット実験の進捗報告書公表など金融政策の最新動向を掲載している。",
-        "全国の日本銀行本支店・貨幣博物館等での閲覧に加え、PDF形式での全文公開により、実務担当者を含む広く一般向けに日本銀行の政策・業務内容や経済社会の課題解説を提供している。",
-        "金融機関等の実務担当者は、掲載される「経済・物価情勢の展望」（2026年7月版）や「地域経済報告」等のレポートにより、日本銀行の政策スタンスと地域経済見通しを把握する参考資料として活用できる。"
-      ],
-      "aiSumV": 3,
-      "aiSumFor": "広報誌「にちぎん」（2026年秋号掲載）|2026-09-25"
     },
     {
       "agency": "日本銀行",
@@ -28948,6 +29001,12 @@
     ],
     "429M60000002007": [
       {
+        "title": "ブロックチェーンの耐量子対応、署名方式の移行だけでは不十分。金融庁研究会で有識者指摘",
+        "url": "https://news.yahoo.co.jp/articles/1fd337f5bad299f47376d860d186c3147a172c96",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "暗号解読リスクに揺れるビットコイン。専門家4社が示す、2027年の価格予測（海外）",
         "url": "https://news.yahoo.co.jp/articles/705e05e44397ceefddd6ac494ef66af718f132eb",
         "source": "Yahoo",
@@ -28974,18 +29033,18 @@
       {
         "title": "東京金融取引所など3社、暗号資産デリバティブの上場可能性を共同検討",
         "url": "https://news.yahoo.co.jp/articles/55756627e18c0132ce78da550dde2a270208ac93",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "【2027年相場展望】ドル安・金利低下シナリオ、急落の暗号資産の回復はいつか？ ―マネックス証券アナリストが提言",
-        "url": "https://news.yahoo.co.jp/articles/3af20f6f809c8d0a1ebbbb2daeec6ed3a2ddf174",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-16": [
       {
+        "title": "ブロックチェーンの耐量子対応、署名方式の移行だけでは不十分。金融庁研究会で有識者指摘",
+        "url": "https://news.yahoo.co.jp/articles/1fd337f5bad299f47376d860d186c3147a172c96",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "暗号解読リスクに揺れるビットコイン。専門家4社が示す、2027年の価格予測（海外）",
         "url": "https://news.yahoo.co.jp/articles/705e05e44397ceefddd6ac494ef66af718f132eb",
         "source": "Yahoo",
@@ -29012,12 +29071,6 @@
       {
         "title": "東京金融取引所など3社、暗号資産デリバティブの上場可能性を共同検討",
         "url": "https://news.yahoo.co.jp/articles/55756627e18c0132ce78da550dde2a270208ac93",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "【2027年相場展望】ドル安・金利低下シナリオ、急落の暗号資産の回復はいつか？ ―マネックス証券アナリストが提言",
-        "url": "https://news.yahoo.co.jp/articles/3af20f6f809c8d0a1ebbbb2daeec6ed3a2ddf174",
         "source": "Yahoo",
         "date": ""
       }
@@ -29140,6 +29193,18 @@
     ],
     "505M60000002048": [
       {
+        "title": "露スベルバンク、銀行アプリでビットコインとイーサリアムの売買開始。来年初にUSDTにも対応へ",
+        "url": "https://news.yahoo.co.jp/articles/3acdcd21c65ac198b5804e1aa455255e2101523d",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "バーチャルオフィスのワンストップビジネスセンター、月額利用料のJPYC払い導入へ。JPYC社と提携で",
+        "url": "https://news.yahoo.co.jp/articles/9dfc824c1da3e53e148a23c4abf57cee17a83397",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "ステーブルコインの紹介特典、円連動型の発行元が関与否定",
         "url": "https://news.yahoo.co.jp/articles/6cc17d7dc9ed2acd26f8bf5b77f8d45710e63b1d",
         "source": "Yahoo",
@@ -29160,24 +29225,24 @@
       {
         "title": "JPYC、シリーズB累計約66億円に。ペガサスから追加調達",
         "url": "https://news.yahoo.co.jp/articles/b781a85d6d4c2ea53633277f38fdbf1668f913f9",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "韓国与党、ウォン建てステーブルコインの「流通法」制定へ。来年初めの発議目指す",
-        "url": "https://news.yahoo.co.jp/articles/8c1918d7fc70a97e2d009079632522827db1bc4e",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "元バイナンス・ジャパン代表が新会社を設立、2027年中の発行を計画──信託型の円ステーブルコイン",
-        "url": "https://news.yahoo.co.jp/articles/e9efd52cf54446e899f1abec176035840301c86a",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-17": [
       {
+        "title": "露スベルバンク、銀行アプリでビットコインとイーサリアムの売買開始。来年初にUSDTにも対応へ",
+        "url": "https://news.yahoo.co.jp/articles/3acdcd21c65ac198b5804e1aa455255e2101523d",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "バーチャルオフィスのワンストップビジネスセンター、月額利用料のJPYC払い導入へ。JPYC社と提携で",
+        "url": "https://news.yahoo.co.jp/articles/9dfc824c1da3e53e148a23c4abf57cee17a83397",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "ステーブルコインの紹介特典、円連動型の発行元が関与否定",
         "url": "https://news.yahoo.co.jp/articles/6cc17d7dc9ed2acd26f8bf5b77f8d45710e63b1d",
         "source": "Yahoo",
@@ -29198,18 +29263,6 @@
       {
         "title": "JPYC、シリーズB累計約66億円に。ペガサスから追加調達",
         "url": "https://news.yahoo.co.jp/articles/b781a85d6d4c2ea53633277f38fdbf1668f913f9",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "韓国与党、ウォン建てステーブルコインの「流通法」制定へ。来年初めの発議目指す",
-        "url": "https://news.yahoo.co.jp/articles/8c1918d7fc70a97e2d009079632522827db1bc4e",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "元バイナンス・ジャパン代表が新会社を設立、2027年中の発行を計画──信託型の円ステーブルコイン",
-        "url": "https://news.yahoo.co.jp/articles/e9efd52cf54446e899f1abec176035840301c86a",
         "source": "Yahoo",
         "date": ""
       }
