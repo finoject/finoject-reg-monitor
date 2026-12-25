@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-25T06:15:27.433Z",
+  "generatedAt": "2026-12-25T06:55:34.713Z",
   "items": [
+    {
+      "agency": "日本取引所グループ",
+      "title": "ＯＯＫＡＢＥ ＧＬＡＳＳ（5886）",
+      "url": "https://www.jpx.co.jp/markets/equities/suspended/index.html",
+      "date": "2026-12-25",
+      "detectedAt": "2026-12-25T06:55:34.713Z",
+      "enrichV": 3,
+      "updated": true,
+      "enriched": "2026-12-25T06:56:05.328Z",
+      "aiSumSkip": "rotating-list",
+      "aiSumSkipV": 3
+    },
+    {
+      "agency": "日本証券業協会",
+      "title": "「特定投資家向け銘柄制度(J-Ships)の統計情報」を更新しました。",
+      "url": "https://www.jsda.or.jp/shiryoshitsu/toukei/j-ships/index.html",
+      "date": "2026-12-25",
+      "detectedAt": "2026-12-25T06:55:34.713Z",
+      "enrichV": 3,
+      "updated": true,
+      "enriched": "2026-12-25T06:56:05.328Z"
+    },
+    {
+      "agency": "日本取引所グループ",
+      "title": "[東証]上場廃止等の決定：OOKABE GLASS（株）",
+      "url": "https://www.jpx.co.jp/news/1021/20261225-18.html",
+      "date": "2026-12-25",
+      "region": "japan",
+      "detectedAt": "2026-12-25T06:55:34.713Z",
+      "enriched": "2026-12-25T06:56:05.329Z",
+      "enrichV": 3
+    },
     {
       "agency": "日本銀行",
       "title": "広報誌「にちぎん」（2026年冬号掲載）",
@@ -474,18 +506,6 @@
       ],
       "aiSumV": 3,
       "aiSumFor": "[東証]上場会社向けナビゲーションシステム等の一時的な閉鎖について|2026-12-23"
-    },
-    {
-      "agency": "日本取引所グループ",
-      "title": "セイワホールディングス （523A）",
-      "url": "https://www.jpx.co.jp/markets/equities/suspended/index.html",
-      "date": "2026-12-23",
-      "detectedAt": "2026-12-23T07:43:49.848Z",
-      "enrichV": 3,
-      "updated": true,
-      "enriched": "2026-12-23T07:44:17.694Z",
-      "aiSumSkip": "rotating-list",
-      "aiSumSkipV": 3
     },
     {
       "agency": "日本証券業協会",
@@ -5638,23 +5658,6 @@
       ],
       "aiSumV": 3,
       "aiSumFor": "[TOCOM]デジタルグリッド株式会社が東京商品取引所の電力先物取引市場における市場取引参加者資格を取得|2026-11-25"
-    },
-    {
-      "agency": "日本証券業協会",
-      "title": "「特定投資家向け銘柄制度(J-Ships)の統計情報」を更新しました。",
-      "url": "https://www.jsda.or.jp/shiryoshitsu/toukei/j-ships/index.html",
-      "date": "2026-11-25",
-      "detectedAt": "2026-11-25T06:49:23.118Z",
-      "enrichV": 3,
-      "updated": true,
-      "enriched": "2026-12-23T02:54:39.901Z",
-      "aiSummary": [
-        "日本証券業協会がJ-Ships（特定投資家向け銘柄制度）の統計情報を月次（翌月25日）・年次（翌年1月25日）で定期公表する。取扱協会員からの報告に基づき有価証券種別ごとに集計。",
-        "取扱協会員はJ-Ships利用取引の取扱状況を毎月本協会に報告し、価格（1円単位）・数量（株式は1株単位等）・金額（1円単位）の統計データ提供に協力する必要がある。",
-        "本統計は証券業協会ウェブサイトで公開される一般向け参考資料で、金融商品取引法等に基づく統計要件ではなく、定義は協会解説資料に準じる。"
-      ],
-      "aiSumV": 3,
-      "aiSumFor": "「特定投資家向け銘柄制度(J-Ships)の統計情報」を更新しました。|2026-11-25"
     },
     {
       "agency": "日本取引所グループ",
@@ -28925,6 +28928,12 @@
     ],
     "421AC0000000059": [
       {
+        "title": "SBIらの円建てステーブルコイン「JPYSC」、来年1/6から外部ウォレットとの入出庫に対応へ",
+        "url": "https://news.yahoo.co.jp/articles/96e350077fd9ce6126ba11d45213f3dbe5d48989",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "東京金融取引所ら3社、暗号資産デリバティブの共同検討でMOU締結",
         "url": "https://news.yahoo.co.jp/articles/7307ca7faa1285798c23d85fa5ca36bcd44507bb",
         "source": "Yahoo",
@@ -28951,18 +28960,18 @@
       {
         "title": "暗号資産の金商法移行は何を変えるのか──ETFや税制と一体で進む改革【NIKKEI・NADAデジタルアセットカンファレンス2026】",
         "url": "https://news.yahoo.co.jp/articles/ed533ae263e147a6ec67f6cef7a230cf90298081",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "【独自】3メガ銀のステーブルコイン取引業登録、金融庁が容認へ──銀行で初",
-        "url": "https://news.yahoo.co.jp/articles/d59a95b13cb6bb9d934512e5e6cc7e04d6079b92",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "422CO0000000019": [
       {
+        "title": "SBIらの円建てステーブルコイン「JPYSC」、来年1/6から外部ウォレットとの入出庫に対応へ",
+        "url": "https://news.yahoo.co.jp/articles/96e350077fd9ce6126ba11d45213f3dbe5d48989",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "東京金融取引所ら3社、暗号資産デリバティブの共同検討でMOU締結",
         "url": "https://news.yahoo.co.jp/articles/7307ca7faa1285798c23d85fa5ca36bcd44507bb",
         "source": "Yahoo",
@@ -28989,12 +28998,6 @@
       {
         "title": "暗号資産の金商法移行は何を変えるのか──ETFや税制と一体で進む改革【NIKKEI・NADAデジタルアセットカンファレンス2026】",
         "url": "https://news.yahoo.co.jp/articles/ed533ae263e147a6ec67f6cef7a230cf90298081",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "【独自】3メガ銀のステーブルコイン取引業登録、金融庁が容認へ──銀行で初",
-        "url": "https://news.yahoo.co.jp/articles/d59a95b13cb6bb9d934512e5e6cc7e04d6079b92",
         "source": "Yahoo",
         "date": ""
       }
@@ -29193,6 +29196,18 @@
     ],
     "505M60000002048": [
       {
+        "title": "口座の外へ送れるように、1回100万円の上限なく1月6日から開始──円建てステーブルコインJPYSC",
+        "url": "https://news.yahoo.co.jp/articles/2bf20f1f40d0b259f4fce5dc5bbe578d13ef41b7",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "SBIらの円建てステーブルコイン「JPYSC」、来年1/6から外部ウォレットとの入出庫に対応へ",
+        "url": "https://news.yahoo.co.jp/articles/96e350077fd9ce6126ba11d45213f3dbe5d48989",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "露スベルバンク、銀行アプリでビットコインとイーサリアムの売買開始。来年初にUSDTにも対応へ",
         "url": "https://news.yahoo.co.jp/articles/3acdcd21c65ac198b5804e1aa455255e2101523d",
         "source": "Yahoo",
@@ -29213,24 +29228,24 @@
       {
         "title": "ヴァンエック、ステーブルコイン準備資産向けトークン化MMF「VLTXX」提供開始",
         "url": "https://news.yahoo.co.jp/articles/1a5ce21e76a093cbc59a2173b2f38bd7c3b4c1eb",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "円連動のステーブルコイン発行元、資金調達は累計約66億円",
-        "url": "https://news.yahoo.co.jp/articles/38f6b866499198701a75d370d76aba92a5058b00",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "JPYC、シリーズB累計約66億円に。ペガサスから追加調達",
-        "url": "https://news.yahoo.co.jp/articles/b781a85d6d4c2ea53633277f38fdbf1668f913f9",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-17": [
       {
+        "title": "口座の外へ送れるように、1回100万円の上限なく1月6日から開始──円建てステーブルコインJPYSC",
+        "url": "https://news.yahoo.co.jp/articles/2bf20f1f40d0b259f4fce5dc5bbe578d13ef41b7",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "SBIらの円建てステーブルコイン「JPYSC」、来年1/6から外部ウォレットとの入出庫に対応へ",
+        "url": "https://news.yahoo.co.jp/articles/96e350077fd9ce6126ba11d45213f3dbe5d48989",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "露スベルバンク、銀行アプリでビットコインとイーサリアムの売買開始。来年初にUSDTにも対応へ",
         "url": "https://news.yahoo.co.jp/articles/3acdcd21c65ac198b5804e1aa455255e2101523d",
         "source": "Yahoo",
@@ -29251,18 +29266,6 @@
       {
         "title": "ヴァンエック、ステーブルコイン準備資産向けトークン化MMF「VLTXX」提供開始",
         "url": "https://news.yahoo.co.jp/articles/1a5ce21e76a093cbc59a2173b2f38bd7c3b4c1eb",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "円連動のステーブルコイン発行元、資金調達は累計約66億円",
-        "url": "https://news.yahoo.co.jp/articles/38f6b866499198701a75d370d76aba92a5058b00",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "JPYC、シリーズB累計約66億円に。ペガサスから追加調達",
-        "url": "https://news.yahoo.co.jp/articles/b781a85d6d4c2ea53633277f38fdbf1668f913f9",
         "source": "Yahoo",
         "date": ""
       }
