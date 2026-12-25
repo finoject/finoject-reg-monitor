@@ -1,6 +1,188 @@
 {
-  "generatedAt": "2026-12-25T06:55:34.713Z",
+  "generatedAt": "2026-12-25T08:37:03.192Z",
   "items": [
+    {
+      "agency": "日本取引所グループ",
+      "title": "[東証]新規上場の承認（スタンダード市場）：（株）ダイオーズ",
+      "url": "https://www.jpx.co.jp/listing/stocks/new/index.html",
+      "date": "2026-12-25",
+      "detectedAt": "2026-12-25T08:37:03.192Z",
+      "enrichV": 3,
+      "updated": true,
+      "enriched": "2026-12-25T08:37:32.801Z",
+      "aiSumSkip": "rotating-list",
+      "aiSumSkipV": 3
+    },
+    {
+      "agency": "日本取引所グループ",
+      "title": "[東証]プライム市場からスタンダード市場への変更：（株）マーキュリアホールディングス",
+      "url": "https://www.jpx.co.jp/listing/stocks/transfers/index.html",
+      "date": "2026-12-25",
+      "detectedAt": "2026-12-25T08:37:03.192Z",
+      "enrichV": 3,
+      "updated": true,
+      "enriched": "2026-12-25T08:37:32.801Z",
+      "aiSumSkip": "rotating-list",
+      "aiSumSkipV": 3
+    },
+    {
+      "agency": "日本銀行",
+      "title": "国債市場の流動性指標（11月）",
+      "url": "https://www.boj.or.jp/paym/bond/ryudo.pdf",
+      "date": "2026-12-25",
+      "detectedAt": "2026-12-25T08:37:03.192Z",
+      "enrichV": 3,
+      "updated": true,
+      "enriched": "2026-12-25T08:37:32.801Z"
+    },
+    {
+      "agency": "金融庁",
+      "title": "つみたて投資枠対象商品届出一覧及びつみたて投資枠対象商品の概要を更新しました。",
+      "url": "https://www.fsa.go.jp/policy/nisa2/products/index.html",
+      "date": "2026-12-25",
+      "region": "japan",
+      "detectedAt": "2026-12-25T08:37:03.192Z",
+      "enriched": "2026-12-25T08:37:32.802Z",
+      "enrichV": 3
+    },
+    {
+      "agency": "金融庁",
+      "title": "「金融庁の１年（2025事務年度版）」について公表しました。",
+      "url": "https://www.fsa.go.jp/common/paper/2025/index.html",
+      "date": "2026-12-25",
+      "region": "japan",
+      "detectedAt": "2026-12-25T08:37:03.192Z",
+      "enriched": "2026-12-25T08:37:32.802Z",
+      "enrichV": 3
+    },
+    {
+      "agency": "金融庁",
+      "title": "「財務諸表等の用語、様式及び作成方法に関する規則等の一部を改正する内閣府令」等の公布及びパブリックコメントの結果について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261225.html",
+      "date": "2026-12-25",
+      "region": "japan",
+      "detectedAt": "2026-12-25T08:37:03.192Z",
+      "lawrefs": [
+        {
+          "id": "421AC0000000059",
+          "art": "第2条",
+          "kind": "パブコメ",
+          "label": "資金決済に関する法律 第2条"
+        },
+        {
+          "id": "421AC0000000059",
+          "art": "第30条",
+          "kind": "パブコメ",
+          "label": "資金決済に関する法律 第30条"
+        }
+      ],
+      "enriched": "2026-12-25T08:37:33.440Z",
+      "enrichV": 3
+    },
+    {
+      "agency": "金融庁",
+      "title": "ファンドモニタリング調査（第３回）の結果概要について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/shouken/20261225/20261225.html",
+      "date": "2026-12-25",
+      "region": "japan",
+      "detectedAt": "2026-12-25T08:37:03.192Z",
+      "enriched": "2026-12-25T08:37:33.440Z",
+      "enrichV": 3
+    },
+    {
+      "agency": "金融庁",
+      "title": "「店頭FX業者の決済リスク管理強化に向けた規制導入」に係る規制の政策評価（RIA）について公表しました。",
+      "url": "https://www.fsa.go.jp/seisaku/r8ria.html#r8_02",
+      "date": "2026-12-25",
+      "region": "japan",
+      "detectedAt": "2026-12-25T08:37:03.192Z",
+      "enriched": "2026-12-25T08:37:33.440Z",
+      "enrichV": 3
+    },
+    {
+      "agency": "金融庁",
+      "title": "「地域の資金循環検討会」（第２回）資料の掲載について公表しました。",
+      "url": "https://www.fsa.go.jp/singi/shikin_junkan/index.html#c02_20261209",
+      "date": "2026-12-25",
+      "region": "japan",
+      "detectedAt": "2026-12-25T08:37:03.192Z",
+      "enriched": "2026-12-25T08:37:33.440Z",
+      "enrichV": 3
+    },
+    {
+      "agency": "金融庁",
+      "title": "G-SIB及びD-SIBの資本賦課水準の変更について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261225.html",
+      "date": "2026-12-25",
+      "region": "japan",
+      "detectedAt": "2026-12-25T08:37:03.192Z",
+      "enriched": "2026-12-25T08:37:33.440Z",
+      "enrichV": 3
+    },
+    {
+      "agency": "金融庁",
+      "title": "「非課税口座に受け入れることができる上場株式等の範囲に関する基準」の一部改正について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261225-2/20261225.html",
+      "date": "2026-12-25",
+      "region": "japan",
+      "detectedAt": "2026-12-25T08:37:03.192Z",
+      "lawrefs": [
+        {
+          "id": "418AC0000000108",
+          "art": "第3条",
+          "kind": "パブコメ",
+          "label": "信託法 第3条"
+        },
+        {
+          "id": "418AC0000000108",
+          "art": "第61条の5",
+          "kind": "パブコメ",
+          "label": "信託法 第61条の5"
+        }
+      ],
+      "enriched": "2026-12-25T08:37:34.400Z",
+      "enrichV": 3
+    },
+    {
+      "agency": "日本銀行",
+      "title": "長期国債買入れ（利回り・価格入札方式）の四半期予定（2027年1～3月）",
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+      "date": "2026-12-25",
+      "region": "japan",
+      "detectedAt": "2026-12-25T08:37:03.192Z",
+      "enriched": "2026-12-25T08:37:34.400Z",
+      "enrichV": 3
+    },
+    {
+      "agency": "日本取引所グループ",
+      "title": "[東証]監理銘柄（確認中）の指定：（株）不動テトラ",
+      "url": "https://www.jpx.co.jp/news/1023/20261225-11.html",
+      "date": "2026-12-25",
+      "region": "japan",
+      "detectedAt": "2026-12-25T08:37:03.192Z",
+      "enriched": "2026-12-25T08:37:34.400Z",
+      "enrichV": 3
+    },
+    {
+      "agency": "JVCEA",
+      "title": "大学と連携した詐欺被害防止の取り組みについて",
+      "url": "https://jvcea.or.jp/information/main-info/20261225-002/",
+      "date": "2026-12-25",
+      "region": "japan",
+      "detectedAt": "2026-12-25T08:37:03.192Z",
+      "enriched": "2026-12-25T08:37:34.400Z",
+      "enrichV": 3
+    },
+    {
+      "agency": "JVCEA",
+      "title": "取扱廃止銘柄のお知らせ",
+      "url": "https://jvcea.or.jp/information/statistics-reports/20261225-001/",
+      "date": "2026-12-25",
+      "region": "japan",
+      "detectedAt": "2026-12-25T08:37:03.192Z",
+      "enriched": "2026-12-25T08:37:34.400Z",
+      "enrichV": 3
+    },
     {
       "agency": "日本取引所グループ",
       "title": "ＯＯＫＡＢＥ ＧＬＡＳＳ（5886）",
@@ -306,18 +488,6 @@
       "updated": true,
       "enrichV": 3,
       "enriched": "2026-12-24T07:11:35.899Z"
-    },
-    {
-      "agency": "日本取引所グループ",
-      "title": "[東証]新規上場の承認（グロース市場）：GMOサイバーセキュリティ byイエラエ（株）",
-      "url": "https://www.jpx.co.jp/listing/stocks/new/index.html",
-      "date": "2026-12-24",
-      "detectedAt": "2026-12-24T07:11:05.725Z",
-      "enrichV": 3,
-      "updated": true,
-      "enriched": "2026-12-24T07:11:35.899Z",
-      "aiSumSkip": "rotating-list",
-      "aiSumSkipV": 3
     },
     {
       "agency": "日本銀行",
@@ -1420,18 +1590,6 @@
       ],
       "aiSumV": 3,
       "aiSumFor": "総裁記者会見（12月18日）動画の配信開始|2026-12-18"
-    },
-    {
-      "agency": "日本取引所グループ",
-      "title": "[東証]グロース市場からスタンダード市場への変更：（株）ミクリード",
-      "url": "https://www.jpx.co.jp/listing/stocks/transfers/index.html",
-      "date": "2026-12-18",
-      "detectedAt": "2026-12-18T07:09:52.819Z",
-      "enrichV": 3,
-      "updated": true,
-      "enriched": "2026-12-23T02:54:18.320Z",
-      "aiSumSkip": "rotating-list",
-      "aiSumSkipV": 3
     },
     {
       "agency": "日本証券業協会",
@@ -12066,23 +12224,6 @@
       ],
       "aiSumV": 3,
       "aiSumFor": "長期国債買入れ（利回り・価格入札方式）の四半期予定（2026年10～12月）|2026-09-30"
-    },
-    {
-      "agency": "日本銀行",
-      "title": "国債市場の流動性指標（8月）",
-      "url": "https://www.boj.or.jp/paym/bond/ryudo.pdf",
-      "date": "2026-09-30",
-      "detectedAt": "2026-09-30T07:06:22.330Z",
-      "enrichV": 3,
-      "updated": true,
-      "enriched": "2026-12-23T02:55:01.022Z",
-      "aiSummary": [
-        "日本銀行が2026年8月末時点の国債市場流動性指標を公表。長期国債先物市場・現物国債市場・SCレポ市場について、出来高・値幅・市場厚み・弾力性・希少性等の10図表で流動性を定量化。",
-        "市場参加者（ディーラー・投資家等）は日本銀行が提供する流動性指標により市場状況を把握し、取引戦略や在庫管理の判断材料に活用する必要がある。",
-        "本指標は継続的に毎月公表される監視ツールであり、特定の法令改正や新規制の導入ではなく、市場透明性向上を目的とした情報提供。照会先は日本銀行金融市場局総務課。"
-      ],
-      "aiSumV": 3,
-      "aiSumFor": "国債市場の流動性指標（8月）|2026-09-30"
     },
     {
       "agency": "日本銀行",
@@ -28569,6 +28710,12 @@
     "503M60000002035": [],
     "405M50000040014": [
       {
+        "title": "証券会社の平均年収トップ5｜1位大和証券は約1431万円、野村證券・松井証券が続く",
+        "url": "https://news.yahoo.co.jp/articles/46d94976b5967d05cd6ddcf397f3a8e70455b31b",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "1:20インサイダー取引の疑い 元外国弁護士ら2人を起訴 東京地検特捜部",
         "url": "https://news.yahoo.co.jp/articles/f7785a77964823238ebb368c1acd1c222e56bfd6",
         "source": "Yahoo",
@@ -28595,18 +28742,18 @@
       {
         "title": "元西村あさひ外国弁護士ら起訴 インサイダー取引 東京地検",
         "url": "https://news.yahoo.co.jp/articles/64cced67b05fabc6e824a12795821f554bd2cc01",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "元大手事務所の外国弁護士ら起訴 インサイダー罪、東京地検特捜部",
-        "url": "https://news.yahoo.co.jp/articles/f1d0cac95f8e9946076098ff0320f7052662d39d",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "348M50000040005": [
       {
+        "title": "証券会社の平均年収トップ5｜1位大和証券は約1431万円、野村證券・松井証券が続く",
+        "url": "https://news.yahoo.co.jp/articles/46d94976b5967d05cd6ddcf397f3a8e70455b31b",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "1:20インサイダー取引の疑い 元外国弁護士ら2人を起訴 東京地検特捜部",
         "url": "https://news.yahoo.co.jp/articles/f7785a77964823238ebb368c1acd1c222e56bfd6",
         "source": "Yahoo",
@@ -28633,18 +28780,18 @@
       {
         "title": "元西村あさひ外国弁護士ら起訴 インサイダー取引 東京地検",
         "url": "https://news.yahoo.co.jp/articles/64cced67b05fabc6e824a12795821f554bd2cc01",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "元大手事務所の外国弁護士ら起訴 インサイダー罪、東京地検特捜部",
-        "url": "https://news.yahoo.co.jp/articles/f1d0cac95f8e9946076098ff0320f7052662d39d",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "405M50000040022": [
       {
+        "title": "証券会社の平均年収トップ5｜1位大和証券は約1431万円、野村證券・松井証券が続く",
+        "url": "https://news.yahoo.co.jp/articles/46d94976b5967d05cd6ddcf397f3a8e70455b31b",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "1:20インサイダー取引の疑い 元外国弁護士ら2人を起訴 東京地検特捜部",
         "url": "https://news.yahoo.co.jp/articles/f7785a77964823238ebb368c1acd1c222e56bfd6",
         "source": "Yahoo",
@@ -28671,18 +28818,18 @@
       {
         "title": "元西村あさひ外国弁護士ら起訴 インサイダー取引 東京地検",
         "url": "https://news.yahoo.co.jp/articles/64cced67b05fabc6e824a12795821f554bd2cc01",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "元大手事務所の外国弁護士ら起訴 インサイダー罪、東京地検特捜部",
-        "url": "https://news.yahoo.co.jp/articles/f1d0cac95f8e9946076098ff0320f7052662d39d",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "323AC0000000025": [
       {
+        "title": "証券会社の平均年収トップ5｜1位大和証券は約1431万円、野村證券・松井証券が続く",
+        "url": "https://news.yahoo.co.jp/articles/46d94976b5967d05cd6ddcf397f3a8e70455b31b",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "1:20インサイダー取引の疑い 元外国弁護士ら2人を起訴 東京地検特捜部",
         "url": "https://news.yahoo.co.jp/articles/f7785a77964823238ebb368c1acd1c222e56bfd6",
         "source": "Yahoo",
@@ -28709,18 +28856,18 @@
       {
         "title": "元西村あさひ外国弁護士ら起訴 インサイダー取引 東京地検",
         "url": "https://news.yahoo.co.jp/articles/64cced67b05fabc6e824a12795821f554bd2cc01",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "元大手事務所の外国弁護士ら起訴 インサイダー罪、東京地検特捜部",
-        "url": "https://news.yahoo.co.jp/articles/f1d0cac95f8e9946076098ff0320f7052662d39d",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "340CO0000000321": [
       {
+        "title": "証券会社の平均年収トップ5｜1位大和証券は約1431万円、野村證券・松井証券が続く",
+        "url": "https://news.yahoo.co.jp/articles/46d94976b5967d05cd6ddcf397f3a8e70455b31b",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "1:20インサイダー取引の疑い 元外国弁護士ら2人を起訴 東京地検特捜部",
         "url": "https://news.yahoo.co.jp/articles/f7785a77964823238ebb368c1acd1c222e56bfd6",
         "source": "Yahoo",
@@ -28747,18 +28894,18 @@
       {
         "title": "元西村あさひ外国弁護士ら起訴 インサイダー取引 東京地検",
         "url": "https://news.yahoo.co.jp/articles/64cced67b05fabc6e824a12795821f554bd2cc01",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "元大手事務所の外国弁護士ら起訴 インサイダー罪、東京地検特捜部",
-        "url": "https://news.yahoo.co.jp/articles/f1d0cac95f8e9946076098ff0320f7052662d39d",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "419M60000002052": [
       {
+        "title": "証券会社の平均年収トップ5｜1位大和証券は約1431万円、野村證券・松井証券が続く",
+        "url": "https://news.yahoo.co.jp/articles/46d94976b5967d05cd6ddcf397f3a8e70455b31b",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "1:20インサイダー取引の疑い 元外国弁護士ら2人を起訴 東京地検特捜部",
         "url": "https://news.yahoo.co.jp/articles/f7785a77964823238ebb368c1acd1c222e56bfd6",
         "source": "Yahoo",
@@ -28785,18 +28932,18 @@
       {
         "title": "元西村あさひ外国弁護士ら起訴 インサイダー取引 東京地検",
         "url": "https://news.yahoo.co.jp/articles/64cced67b05fabc6e824a12795821f554bd2cc01",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "元大手事務所の外国弁護士ら起訴 インサイダー罪、東京地検特捜部",
-        "url": "https://news.yahoo.co.jp/articles/f1d0cac95f8e9946076098ff0320f7052662d39d",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-kantoku-kinsho": [
       {
+        "title": "証券会社の平均年収トップ5｜1位大和証券は約1431万円、野村證券・松井証券が続く",
+        "url": "https://news.yahoo.co.jp/articles/46d94976b5967d05cd6ddcf397f3a8e70455b31b",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "1:20インサイダー取引の疑い 元外国弁護士ら2人を起訴 東京地検特捜部",
         "url": "https://news.yahoo.co.jp/articles/f7785a77964823238ebb368c1acd1c222e56bfd6",
         "source": "Yahoo",
@@ -28823,12 +28970,6 @@
       {
         "title": "元西村あさひ外国弁護士ら起訴 インサイダー取引 東京地検",
         "url": "https://news.yahoo.co.jp/articles/64cced67b05fabc6e824a12795821f554bd2cc01",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "元大手事務所の外国弁護士ら起訴 インサイダー罪、東京地検特捜部",
-        "url": "https://news.yahoo.co.jp/articles/f1d0cac95f8e9946076098ff0320f7052662d39d",
         "source": "Yahoo",
         "date": ""
       }
