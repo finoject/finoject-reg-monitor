@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-25T02:55:10.909Z",
+  "generatedAt": "2026-12-25T04:29:51.581Z",
   "items": [
+    {
+      "agency": "日本公認会計士協会",
+      "title": "倫理委員会（2026年11月24日）の議事要旨等の公表について",
+      "url": "https://jicpa.or.jp/news/information/2026/20261225koq.html",
+      "date": "2026-12-25",
+      "region": "japan",
+      "detectedAt": "2026-12-25T04:29:51.581Z",
+      "enriched": "2026-12-25T04:30:19.526Z",
+      "enrichV": 3
+    },
     {
       "agency": "日本証券業協会",
       "title": "債券貸借取引残高等状況",
@@ -29130,6 +29140,12 @@
     ],
     "505M60000002048": [
       {
+        "title": "ステーブルコインの紹介特典、円連動型の発行元が関与否定",
+        "url": "https://news.yahoo.co.jp/articles/6cc17d7dc9ed2acd26f8bf5b77f8d45710e63b1d",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "ヴァンエック、ステーブルコイン準備資産向けトークン化MMF「VLTXX」提供開始",
         "url": "https://news.yahoo.co.jp/articles/1a5ce21e76a093cbc59a2173b2f38bd7c3b4c1eb",
         "source": "Yahoo",
@@ -29156,18 +29172,18 @@
       {
         "title": "元バイナンス・ジャパン代表が新会社を設立、2027年中の発行を計画──信託型の円ステーブルコイン",
         "url": "https://news.yahoo.co.jp/articles/e9efd52cf54446e899f1abec176035840301c86a",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "韓国カカオペイ、コインベースとウォン建てステーブルコイン事業で協力",
-        "url": "https://news.yahoo.co.jp/articles/18193d395b64bfce731232c221260d859011649f",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-17": [
       {
+        "title": "ステーブルコインの紹介特典、円連動型の発行元が関与否定",
+        "url": "https://news.yahoo.co.jp/articles/6cc17d7dc9ed2acd26f8bf5b77f8d45710e63b1d",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "ヴァンエック、ステーブルコイン準備資産向けトークン化MMF「VLTXX」提供開始",
         "url": "https://news.yahoo.co.jp/articles/1a5ce21e76a093cbc59a2173b2f38bd7c3b4c1eb",
         "source": "Yahoo",
@@ -29194,12 +29210,6 @@
       {
         "title": "元バイナンス・ジャパン代表が新会社を設立、2027年中の発行を計画──信託型の円ステーブルコイン",
         "url": "https://news.yahoo.co.jp/articles/e9efd52cf54446e899f1abec176035840301c86a",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "韓国カカオペイ、コインベースとウォン建てステーブルコイン事業で協力",
-        "url": "https://news.yahoo.co.jp/articles/18193d395b64bfce731232c221260d859011649f",
         "source": "Yahoo",
         "date": ""
       }
