@@ -1,6 +1,76 @@
 {
-  "generatedAt": "2026-12-25T01:18:51.729Z",
+  "generatedAt": "2026-12-25T02:55:10.909Z",
   "items": [
+    {
+      "agency": "日本証券業協会",
+      "title": "債券貸借取引残高等状況",
+      "url": "https://www.jsda.or.jp/shiryoshitsu/toukei/taishaku/index.html",
+      "date": "2026-12-25",
+      "detectedAt": "2026-12-25T02:55:10.909Z",
+      "enrichV": 3,
+      "updated": true,
+      "enriched": "2026-12-25T02:56:09.386Z"
+    },
+    {
+      "agency": "日本証券業協会",
+      "title": "「0歳からNISA口座が開設できるようになります！」（リーフレット）を改訂しました。",
+      "url": "https://www.jsda.or.jp/shijyo/seido/tax/nisa_under18.html",
+      "date": "2026-12-25",
+      "detectedAt": "2026-12-25T02:55:10.909Z",
+      "enrichV": 3,
+      "updated": true,
+      "enriched": "2026-12-25T02:56:09.386Z"
+    },
+    {
+      "agency": "金融庁",
+      "title": "令和９年度税制改正大綱における金融庁関係の主要項目について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261225_2.html",
+      "date": "2026-12-25",
+      "region": "japan",
+      "detectedAt": "2026-12-25T02:55:10.909Z",
+      "enriched": "2026-12-25T02:56:10.727Z",
+      "enrichV": 3
+    },
+    {
+      "agency": "金融庁",
+      "title": "「J.P.モルガン ジャパン マーケッツ フォーラム」における片山金融担当大臣の講演資料を掲載しました。",
+      "url": "https://www.fsa.go.jp/common/conference/danwa/20261201-2.html",
+      "date": "2026-12-25",
+      "region": "japan",
+      "detectedAt": "2026-12-25T02:55:10.909Z",
+      "enriched": "2026-12-25T02:56:10.727Z",
+      "enrichV": 3
+    },
+    {
+      "agency": "金融庁",
+      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年12月15日）について掲載しました。",
+      "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261215-1.html",
+      "date": "2026-12-25",
+      "region": "japan",
+      "detectedAt": "2026-12-25T02:55:10.909Z",
+      "enriched": "2026-12-25T02:56:10.727Z",
+      "enrichV": 3
+    },
+    {
+      "agency": "金融庁",
+      "title": "片山財務大臣兼内閣府特命担当大臣ぶら下がり記者会見の概要（令和８年12月17日）について掲載しました。",
+      "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261217-1.html",
+      "date": "2026-12-25",
+      "region": "japan",
+      "detectedAt": "2026-12-25T02:55:10.909Z",
+      "enriched": "2026-12-25T02:56:10.727Z",
+      "enrichV": 3
+    },
+    {
+      "agency": "金融庁",
+      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年12月18日）について掲載しました。",
+      "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261218-1.html",
+      "date": "2026-12-25",
+      "region": "japan",
+      "detectedAt": "2026-12-25T02:55:10.909Z",
+      "enriched": "2026-12-25T02:56:10.727Z",
+      "enrichV": 3
+    },
     {
       "agency": "日本証券業協会",
       "title": "上場有価証券の発行会社が発行した店頭取扱有価証券の売買状況",
@@ -5523,23 +5593,6 @@
       "aiSumFor": "[東証]制限値幅の拡大：1銘柄|2026-11-25"
     },
     {
-      "agency": "日本証券業協会",
-      "title": "債券貸借取引残高等状況",
-      "url": "https://www.jsda.or.jp/shiryoshitsu/toukei/taishaku/index.html",
-      "date": "2026-11-25",
-      "detectedAt": "2026-11-25T02:15:45.285Z",
-      "enrichV": 3,
-      "updated": true,
-      "enriched": "2026-12-23T02:54:39.901Z",
-      "aiSummary": [
-        "日本証券業協会は債券貸借取引残高等状況を毎月25日に公表し、投資家別（金融機関・事業法人・外国人・個人等）の月末残高を集計している。対象は個人向け国債・新株予約権付社債・外貨建債券・短期社債・手形CPを除く公社債。",
-        "協会員（証券会社）および特別会員（登録金融機関業務のみ）は本店・支店・営業所における債券貸借取引について、投資家別に報告が必要であり、月末時点の残高が集計対象となる（当初契約の受渡日基準）。",
-        "統計は2009年1月取引分より、公社債現先売買月末残高との整合性を図るため集計方法を改め、公表名称を「債券貸借取引状況」から「債券貸借取引残高等状況」に変更した。"
-      ],
-      "aiSumV": 3,
-      "aiSumFor": "債券貸借取引残高等状況|2026-11-25"
-    },
-    {
       "agency": "日本銀行",
       "title": "営業毎旬報告（11月20日現在）",
       "url": "https://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261120.htm",
@@ -10460,23 +10513,6 @@
       ],
       "aiSumV": 3,
       "aiSumFor": "第15回日中韓・中央銀行総裁会合の開催について|2026-10-14"
-    },
-    {
-      "agency": "日本証券業協会",
-      "title": "「0歳からNISA口座が開設できるようになります！」（リーフレット）を公開しました。",
-      "url": "https://www.jsda.or.jp/shijyo/seido/tax/nisa_under18.html",
-      "date": "2026-10-14",
-      "detectedAt": "2026-10-14T09:39:33.294Z",
-      "enrichV": 3,
-      "updated": true,
-      "enriched": "2026-12-23T02:55:01.022Z",
-      "aiSummary": [
-        "2027年1月からNISAの「つみたて投資枠」の年齢要件が撤廃され、0歳から17歳までの未成年者がNISA口座を開設可能となり、年間投資枠は60万円、非課税保有限度額は600万円に限定される。",
-        "金融機関は未成年者NISA口座について、つみたて投資枠のみ取扱い、成長投資枠は提供せず、12歳以降の払出しには本人同意書と親権者申出書の提出を要件とする手続対応が必要。",
-        "2027年1月施行のNISA制度改正により、未成年者は投資信託のみ購入可能、金融機関変更不可、18歳到達時に自動的に成人用NISAへ移行する規制が適用される。"
-      ],
-      "aiSumV": 3,
-      "aiSumFor": "「0歳からNISA口座が開設できるようになります！」（リーフレット）を公開しました。|2026-10-14"
     },
     {
       "agency": "日本銀行",
