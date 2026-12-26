@@ -9,7 +9,8 @@
 // ローカルのスケジュールタスクに置いていたが、PCでClaude Codeが動いている時しか発火せず、
 // 2026年7月28日の初回手動実行以降1度も投稿されていなかった。そのためActionsへ移設した。
 //
-// 【禁止事項・厳重順守】「Finospect」および「相続」への言及は完全禁止（Worker側のsystemにも明記）。
+// 【禁止事項・厳重順守】「相続」への言及は完全禁止（Worker側のsystemにも明記）。
+// もう1語は公開リポジトリに書けないため、findBanned() でハッシュだけを照合する。
 //
 // APIキーはWorker secret(ANTHROPIC_API_KEY)にあり、このリポジトリには置かない。
 //
@@ -17,6 +18,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const crypto = require('crypto');
 const { nowJst, ymd, resolveWeek } = require('./jstweek');
 const { classify } = require('./jev-topic');
 
@@ -309,6 +311,20 @@ function collectDomestic(from, to) {
 
 // ---------- レポート生成・投稿 ----------
 
+// 公開できない語は英小文字9字のSHA-256だけを持つ。Actionsのログも公開なので、該当しても語そのものは出さない。
+const BANNED_HASH = '5519ffaa4cfb41fb2454c80565404634c17daeff3e7ee20a978301bb615e5cf1';
+const BANNED_LEN = 9;
+function findBanned(text) {
+  if (text.includes('相続')) return '相続';
+  for (const run of text.toLowerCase().match(/[a-z]+/g) || []) {
+    for (let i = 0; i + BANNED_LEN <= run.length; i++) {
+      const h = crypto.createHash('sha256').update(run.slice(i, i + BANNED_LEN)).digest('hex');
+      if (h === BANNED_HASH) return '非公開の語（ハッシュ照合）';
+    }
+  }
+  return null;
+}
+
 async function buildReport(payload) {
   const headers = { 'content-type': 'application/json' };
   if (process.env.GITHUB_ACTIONS === 'true') {
@@ -331,8 +347,8 @@ async function buildReport(payload) {
       (j.error === 'unknown task' ? '\n→ Workerに task=briefing を追加してデプロイしてください（finoject-law-viewer/proxy/worker.js）' : ''));
   }
   if (typeof j.report !== 'string' || !j.report.trim()) throw new Error('Workerの応答に report がありません');
-  const banned = j.report.match(/Finospect|相続/i);
-  if (banned) throw new Error(`禁止語が含まれています（投稿中止）: ${banned[0]}`);
+  const banned = findBanned(j.report);
+  if (banned) throw new Error(`禁止語が含まれています（投稿中止）: ${banned}`);
   return j.report.trim();
 }
 
@@ -434,4 +450,4 @@ async function main() {
 
 // テストから main() を直接呼べるようにする（node で直接起動したときだけ自動で走る）
 if (require.main === module) main().catch(e => { console.error(e.message || e); process.exit(1); });
-module.exports = { main };
+module.exports = { main, findBanned };
