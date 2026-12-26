@@ -40,7 +40,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '24'
 
       # crawl.yml が data.json を毎時コミットしている。checkout時点の最新を使う。
       # 通知はこの後のコミット/push成功後に出す。先に通知すると、リンク先が未作成でも
