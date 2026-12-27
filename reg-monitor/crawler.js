@@ -895,6 +895,10 @@ function isRotatingList(url){ return ROTATING_LIST.test(url || '') || isJpxStand
 //   aiSumFor を持たない既存の要約は、更新（updated）を経たものだけ照合できないので捨てる。
 function aiSumKey(it){ return String(it.title || '') + '|' + String(it.date || ''); }
 function dropAiSummary(it){ delete it.aiSummary; delete it.aiSumV; delete it.aiSumFor; }
+function setAiSummaryState(it, status, reason){
+  it.aiSummaryStatus = status;
+  it.aiSummaryReason = reason;
+}
 function aiSumStale(it){
   if (!Array.isArray(it.aiSummary)) return false;
   if (it.aiSumFor !== undefined) return it.aiSumFor !== aiSumKey(it);
@@ -923,7 +927,10 @@ function aiSumCodeMismatch(title, lines){
 }
 
 const MAX_AI_PER_RUN = 20;           // 1巡回あたりの生成上限（コスト/レート制御＋本文取得の所要時間。未処理は次回以降に回る）
-async function aiSummarize(items){
+async function aiSummarize(items, testDeps = {}){
+  const readBody = testDeps.fetchBodyText || fetchBodyText;
+  const request = testDeps.fetch || fetch;
+  const now = testDeps.now || (() => new Date());
   let made = 0, tried = 0, dropped = 0;
   // ★既存の誤要約の掃除は、生成の上限（MAX_AI_PER_RUN）より前に全件へかける。
   //   生成ループの中でやると、上限で break した後ろの項目に誤要約が残り続ける。
@@ -931,6 +938,7 @@ async function aiSummarize(items){
     if (isRotatingList(it.url)){
       if (it.aiSummary){ dropAiSummary(it); dropped++; }
       it.aiSumSkip = 'rotating-list'; it.aiSumSkipV = AI_SUM_VERSION;
+      setAiSummaryState(it, 'excluded', 'rotating-list');
       continue;
     }
     // 一覧判定を後で狭めたとき、一覧扱いの印が版縛りで残り続けないようにする
@@ -944,27 +952,65 @@ async function aiSummarize(items){
     // 残った既存の要約に、いまの見出し・日付を結びつける。
     //   これは「以後に見出し・日付が変わったら捨てる」ための印で、要約の中身が正しいことの保証ではない
     if (Array.isArray(it.aiSummary) && it.aiSumFor === undefined) it.aiSumFor = aiSumKey(it);
+    if (Array.isArray(it.aiSummary) && it.aiSummary.length && it.aiSumV === AI_SUM_VERSION){
+      setAiSummaryState(it, 'available', 'summary-present');
+    } else if (Array.isArray(it.aiSummary) && it.aiSummary.length){
+      setAiSummaryState(it, 'pending', 'summary-version-refresh');
+    } else if (it.aiSumSkip && it.aiSumSkipV === AI_SUM_VERSION){
+      setAiSummaryState(it, 'excluded', it.aiSumSkip);
+    } else if (isNoise(it.title)){
+      setAiSummaryState(it, 'excluded', 'noise');
+    } else if (it.region === 'overseas'){
+      setAiSummaryState(it, 'excluded', 'overseas-policy');
+    } else if (it.aiSummaryStatus === 'failed' && it.aiSummaryAttemptedAt){
+      // Keep the last observed failure until this queued retry is actually attempted.
+    } else if (it.aiSummaryStatus === 'pending' && it.aiSummaryReason === 'body-unavailable' && it.aiSummaryAttemptedAt){
+      // Keep the last body-fetch result while deferring this item behind untried items.
+    } else {
+      // This invocation established that the item is in the eligible queue.
+      // Items beyond the run limit remain explicitly pending for the next run.
+      setAiSummaryState(it, 'pending', 'generation-queue');
+    }
   }
-  for (const it of items){                                   // items は日付降順済み＝新しい更新から生成
+  // Preserve display order in `items`. Work from a separately sorted list so fresh
+  // candidates drain before previously attempted failures, which retry oldest-first.
+  const queue = items.map((it, displayIndex) => ({ it, displayIndex }))
+    .filter(({it}) => it.aiSummaryStatus === 'pending' || it.aiSummaryStatus === 'failed')
+    .sort((a, b) => {
+      const at = a.it.aiSummaryAttemptedAt ? Date.parse(a.it.aiSummaryAttemptedAt) : -Infinity;
+      const bt = b.it.aiSummaryAttemptedAt ? Date.parse(b.it.aiSummaryAttemptedAt) : -Infinity;
+      return at - bt || a.displayIndex - b.displayIndex;
+    });
+  const fresh = queue.filter(({it}) => !it.aiSummaryAttemptedAt);
+  const retries = queue.filter(({it}) => !!it.aiSummaryAttemptedAt);
+  const workQueue = [];
+  // Reserve one retry opportunity after every four fresh candidates while both
+  // groups exist. Retry timestamps are refreshed when attempted, yielding round-robin retries.
+  while (fresh.length && retries.length){
+    workQueue.push(...fresh.splice(0, 4), retries.shift());
+  }
+  workQueue.push(...fresh, ...retries);
+  for (const {it} of workQueue){                              // 表示順は変更せず、未試行優先＋定期再試行
     if (made >= MAX_AI_PER_RUN || tried >= MAX_AI_PER_RUN) break;   // 生成・試行の両方に上限（本文取得の負荷も抑制）
-    if (isNoise(it.title)) continue;                         // サイト保守通知等のノイズは要約しない
+    if (isNoise(it.title)) { setAiSummaryState(it, 'excluded', 'noise'); continue; } // サイト保守通知等のノイズは要約しない
     // 海外はAI要約を作らない。週次レポートは一次情報(官報の原文)に当たって書く方針なので、
     // 材料にAIの要約を混ぜない。あわせて本文取得とAI生成の枠(MAX_AI_PER_RUN)を国内に残す。
-    if (it.region === 'overseas') continue;
+    if (it.region === 'overseas') { setAiSummaryState(it, 'excluded', 'overseas-policy'); continue; }
     // ★一覧ページ由来は要約を作らない（既存の要約は上の掃除で全件から外してある）
     if (isRotatingList(it.url)) continue;
     // ★スキップは版で縛る。AI_SUM_VERSION を上げれば、取り違えで捨てたものも作り直す。
     //   こうしないと、一度の生成失敗が永久に要約なしを固定してしまう。
-    if (it.aiSumSkip && it.aiSumSkipV === AI_SUM_VERSION) continue;
+    if (it.aiSumSkip && it.aiSumSkipV === AI_SUM_VERSION) { setAiSummaryState(it, 'excluded', it.aiSumSkip); continue; }
     if (it.aiSumSkip){ delete it.aiSumSkip; delete it.aiSumSkipV; }
-    if (Array.isArray(it.aiSummary) && it.aiSumV === AI_SUM_VERSION) continue;   // 生成済みは再生成しない
+    if (Array.isArray(it.aiSummary) && it.aiSummary.length && it.aiSumV === AI_SUM_VERSION) continue;   // 生成済みは再生成しない。空配列は完了扱いにしない
     // 本文を取得（PDF含む）。法令紐づきが無い項目（日銀会見・講演・談話、当局の公表等）でも、本文が読めれば本文ベースで要約する。
-    let body = BODY_CACHE.get(it.url);
-    if (body === undefined){ try { body = await fetchBodyText(it.url); } catch { body = ''; } if (body) BODY_CACHE.set(it.url, body); }
-    if (!(it.lawrefs && it.lawrefs.length) && !body) continue;   // 法令紐づきも本文も無い＝具体要約の根拠が無い→「本文未取得」要約を作らずスキップ
     tried++;
+    it.aiSummaryAttemptedAt = now().toISOString();
+    let body = BODY_CACHE.get(it.url);
+    if (body === undefined){ try { body = await readBody(it.url); } catch { body = ''; } if (body) BODY_CACHE.set(it.url, body); }
+    if (!(it.lawrefs && it.lawrefs.length) && !body) { setAiSummaryState(it, 'pending', 'body-unavailable'); continue; }   // 根拠未取得なので空要約を作らず再試行
     try {
-      const r = await fetch(AI_BASE, {
+      const r = await request(AI_BASE, {
         method:'POST', headers:{ 'Content-Type':'application/json' },
         body: JSON.stringify({ task:'update', payload:{
           title: it.title||'', agency: it.agency||'', date: it.date||'',
@@ -973,19 +1019,20 @@ async function aiSummarize(items){
         }}),
         signal: AbortSignal.timeout(40000),
       });
-      if (!r.ok) continue;                                   // 未デプロイ/失敗時はスキップ（次回再試行）
+      if (!r.ok) { setAiSummaryState(it, 'failed', 'api-http-error'); continue; } // 次回再試行
       const j = await r.json();
       if (j && Array.isArray(j.lines) && j.lines.length){
         const lines = j.lines.slice(0, 4).map(s => String(s));
         if (aiSumCodeMismatch(it.title, lines)){     // ★取り違えは採用しない
-          it.aiSumSkip = 'code-mismatch'; it.aiSumSkipV = AI_SUM_VERSION; dropped++; continue;
+          it.aiSumSkip = 'code-mismatch'; it.aiSumSkipV = AI_SUM_VERSION; setAiSummaryState(it, 'excluded', 'code-mismatch'); dropped++; continue;
         }
         it.aiSummary = lines;
         it.aiSumV = AI_SUM_VERSION;
         it.aiSumFor = aiSumKey(it);
+        setAiSummaryState(it, 'available', 'generated');
         made++;
-      }
-    } catch(_){}
+      } else setAiSummaryState(it, 'failed', 'empty-response');
+    } catch(_){ setAiSummaryState(it, 'failed', 'api-request-error'); }
   }
   console.log(`AI要点: 生成 ${made}件 / 試行 ${tried}件 / 破棄 ${dropped}件 / 保有 ${items.filter(i=>Array.isArray(i.aiSummary)).length}件`);
 }
