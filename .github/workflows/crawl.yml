@@ -9,6 +9,10 @@ on:
   workflow_dispatch:          # 手動実行も可能
 
     inputs:
+      publish_only:
+        description: 'コミット済みの公開データをPagesに配備（巡回・要約生成なし）'
+        type: boolean
+        default: false
       deck_only:
         description: 'Deckの関連ニュースと法律案のみ更新（新着巡回・Slack投稿なし）'
         type: boolean
@@ -32,31 +36,37 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.publish_only && github.ref_name || '' }}
 
       - uses: actions/setup-node@v4
+        if: inputs.publish_only != true
         with:
           node-version: '24'
 
       - name: PDF抽出ツール（法令連携の本文解析用）
+        if: inputs.publish_only != true
         run: sudo apt-get update && sudo apt-get install -y poppler-utils
 
       - name: 依存インストール
+        if: inputs.publish_only != true
         working-directory: reg-monitor
         run: npm install
 
       - name: 巡回（6機関の新着を取得し data.json を更新／新規分をSlackへ）
         working-directory: reg-monitor
-        if: inputs.deck_only != true
+        if: inputs.publish_only != true && inputs.deck_only != true
         env:
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
         run: node crawler.js
 
       - name: Deckの関連ニュース・議案のみ更新
-        if: inputs.deck_only == true
+        if: inputs.publish_only != true && inputs.deck_only == true
         working-directory: reg-monitor
         run: node crawler.js --deck-only
 
       - name: 差分データをコミット（蓄積を永続化）
+        if: inputs.publish_only != true
         run: |
           git config user.name "reg-monitor-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
