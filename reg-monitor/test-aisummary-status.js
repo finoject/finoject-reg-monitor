@@ -33,8 +33,13 @@ const C = require('./crawler.js');
   assert.deepStrictEqual([overseas.aiSummaryStatus, overseas.aiSummaryReason], ['excluded', 'overseas-policy']);
   assert.deepStrictEqual([historicUnknown.aiSummaryStatus, historicUnknown.aiSummaryReason], ['pending', 'generation-queue']);
 
-  const noBody = { title: 'Unlinked notice', date: '2026-12-27', url: 'https://example.invalid/no-body', region: 'japan' };
-  await C.aiSummarize([noBody], { fetchBodyText: async () => '', fetch: async () => { throw new Error('must not call API without evidence'); } });
+  const noBody = { title: 'Linked notice', date: '2026-12-27', url: 'https://example.invalid/no-body', region: 'japan', lawrefs: [{ label: '資金決済法' }] };
+  let noBodyApiCalls = 0;
+  await C.aiSummarize([noBody], {
+    fetchBodyText: async () => ' ',
+    fetch: async () => { noBodyApiCalls++; },
+  });
+  assert.strictEqual(noBodyApiCalls, 0, 'lawrefs must not substitute for original source text');
   assert.deepStrictEqual([noBody.aiSummaryStatus, noBody.aiSummaryReason], ['pending', 'body-unavailable']);
   assert.ok(noBody.aiSummaryAttemptedAt, 'body-unavailable results retain their latest attempt time');
   assert.deepStrictEqual([codeMismatch.aiSummaryStatus, codeMismatch.aiSummaryReason, codeMismatch.aiSumSkip], ['excluded', 'code-mismatch', 'code-mismatch']);
@@ -42,11 +47,45 @@ const C = require('./crawler.js');
   const failed = { title: 'Financial regulation notice', date: '2026-12-27', url: 'https://example.invalid/fail', region: 'japan', lawrefs: [{ label: '資金決済法' }] };
   await C.aiSummarize([failed], { fetchBodyText: async () => 'fixed source', fetch: async () => ({ ok: false, status: 503 }) });
   assert.deepStrictEqual([failed.aiSummaryStatus, failed.aiSummaryReason], ['failed', 'api-http-error']);
+  assert.strictEqual(failed.aiSummaryHttpStatus, 503);
   assert.ok(failed.aiSummaryAttemptedAt, 'API failures retain their latest attempt time');
 
   const prior = { title: 'A changed notice', date: '2026-12-27', url: 'https://example.invalid/prior', region: 'japan', aiSummary: ['old summary'], aiSumV: 3, aiSumFor: 'A changed notice|2026-12-26' };
   await C.aiSummarize([prior], { fetchBodyText: async () => 'fixed source', fetch: async () => ({ ok: true, json: async () => ({ lines: ['new summary'] }) }) });
   assert.deepStrictEqual([prior.aiSummary[0], prior.aiSummaryStatus, prior.aiSummaryReason], ['new summary', 'available', 'generated']);
+  assert.deepStrictEqual(prior.aiSummarySources, [prior.url]);
+
+  const reviewed = {
+    title: 'Verified notice',
+    date: '2026-12-27',
+    url: 'https://example.invalid/reviewed',
+    region: 'japan',
+    aiSummary: ['内容を原資料で確認した要約'],
+    aiSumV: 0,
+    aiSumFor: 'Verified notice|2026-12-27',
+    aiSummaryReason: 'source-verified',
+    aiSummarySources: ['https://example.invalid/reviewed.pdf'],
+    aiSummaryReviewedAt: '2026-12-27T04:30:00.000Z',
+  };
+  let verifiedRequests = 0;
+  const body = async () => { verifiedRequests++; return ''; };
+  await C.aiSummarize([reviewed], { fetchBodyText: body });
+  assert.strictEqual(verifiedRequests, 0, 'a reviewed summary survives repeated crawls and version mismatches');
+  assert.deepStrictEqual([reviewed.aiSummaryStatus, reviewed.aiSummaryReason], ['available', 'source-verified']);
+  const updated = { ...reviewed, date: '2026-12-28' };
+  await C.aiSummarize([updated], { fetchBodyText: body });
+  assert.strictEqual(verifiedRequests, 1, 'a new edition at the same URL must be processed afresh');
+  assert.strictEqual(updated.aiSummary, undefined);
+  assert.strictEqual(updated.aiSummarySources, undefined);
+  assert.strictEqual(updated.aiSummaryReviewedAt, undefined);
+  assert.strictEqual(updated.aiSummaryReason, 'body-unavailable');
+
+  const emptyResponse = { title: 'Blank summary', date: '2026-12-27', url: 'https://example.invalid/empty-response', region: 'japan' };
+  await C.aiSummarize([emptyResponse], {
+    fetchBodyText: async () => 'fixed source',
+    fetch: async () => ({ ok: true, json: async () => ({ lines: [' ', null, {}] }) }),
+  });
+  assert.deepStrictEqual([emptyResponse.aiSummaryStatus, emptyResponse.aiSummaryReason], ['failed', 'empty-response']);
 
   const backlog = Array.from({ length: 24 }, (_, i) => ({
     title: `Backlog notice ${i}`,

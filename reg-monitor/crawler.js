@@ -25,7 +25,7 @@ const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 //   そのまま parse すると0件になり、「取れていない」が「新着なし」に化ける。
 //   0件で打ち切ったときにこの中身をログへ出し、次の実行が自分で理由を語れるようにする。
 let LAST_GET = { url:'', status:0, via:'', len:0, head:'' };
-async function get(url){
+async function get(url, { requireSuccess = false } = {}){
   try {
     const r = await fetch(url, { headers:{ 'User-Agent':UA, 'Accept-Language':'ja,en;q=0.8' }, signal: AbortSignal.timeout(25000) });
     LAST_GET = { url, status:r.status, via:'fetch', len:0, head:'' };
@@ -43,6 +43,7 @@ async function get(url){
     const body = i >= 0 ? out.slice(0, i) : out;
     const code = i >= 0 ? Number(out.slice(i + MARK.length).trim()) : 0;
     LAST_GET = { url, status:code, via:'curl', len:body.length, head:body.slice(0, 160).replace(/\s+/g, ' ') };
+    if (requireSuccess && (code < 200 || code >= 300)) throw new Error('HTTP ' + code);
     return body;
   }
 }
@@ -64,7 +65,7 @@ const RETRY_WAITS_MS = [5000, 15000];
 function pdfText(url){
   const tmp = path.join(os.tmpdir(), 'reg_'+Date.now()+'_'+Math.floor(performance.now())+'.pdf');
   try {
-    execFileSync('curl', ['-sL','--max-time','30','-A',UA,'-o',tmp,url], { maxBuffer: 60*1024*1024 });
+    execFileSync('curl', ['-fsL','--max-time','30','-A',UA,'-o',tmp,url], { maxBuffer: 60*1024*1024 });
     const txt = execFileSync('pdftotext', ['-layout','-q','-enc','UTF-8',tmp,'-'], { encoding:'utf8', maxBuffer: 60*1024*1024 });
     return txt || '';
   } catch { return ''; }
@@ -73,15 +74,22 @@ function pdfText(url){
 // リンク先ページの可視テキスト（＋同ページからリンクされた主要PDFの本文）を返す。ネット失敗は空。
 async function fetchBodyText(url){
   if (/\.pdf(\?|#|$)/i.test(url)) return pdfText(url).slice(0,200000);   // URL自体がPDF（日銀の会見要旨・講演、FSAのPDF等）→ pdftextで直接抽出
-  let html=''; try { html = await get(url); } catch { return ''; }
+  let html=''; try { html = await get(url, { requireSuccess: true }); } catch { return ''; }
   if (/^%PDF|^\s*%PDF/.test(html)) return pdfText(url).slice(0,200000);   // 拡張子が無くても中身がPDFなら抽出（従来は諦めて空＝「本文未取得」の一因だった）
   let text='', pdfs=[];
   try {
     const $ = cheerio.load(html);
-    $('script,style,noscript').remove();
-    text = clean($('main').text() || $('body').text() || '');
+    const pageTitle = $('title').text().trim();
+    if (/^(?:403\b|404\b|access denied\b|forbidden\b|just a moment|page not found\b)/i.test(pageTitle) ||
+        $('#challenge-form').length) return '';
+    $('script,style,noscript,nav,footer,aside').remove();
+    const article = $('.entry-content').first();
+    article.find('h1, h2, .c-post_meta').remove();
+    const scope = article.length ? article : $('main').first();
+    text = clean(scope.length ? scope.text() : $('body').text());
     // 改正・パブコメ系の本文PDF（新旧対照表/府令案/概要 等）を最大3本まで読む
-    $('a[href$=".pdf"], a[href*=".pdf?"]').each((i,el)=>{
+    const links = 'a[href$=".pdf"], a[href*=".pdf?"]';
+    (scope.length ? scope.find(links) : $(links)).each((i,el)=>{
       const u = abs($(el).attr('href'), url); if (u && pdfs.length<6) pdfs.push(u);
     });
   } catch {}
@@ -863,7 +871,7 @@ async function enrichItems(items){
 }
 
 // ---- AI要点の事前生成（巡回時にWorker /ai でClaude要約を作り data.json に保存。一覧カードに即表示用）----
-// 法令紐づき(lawrefs有)の高価値更新だけを対象に、1件ずつ生成してキャッシュ（生成は新着時のみ＝低コスト）。
+// 公開本文を取得できた更新を対象に、1件ずつ生成してキャッシュ（新着・要再試行に限定）。
 // APIキーはWorker側のsecretにあり、ここ(reg-monitorリポジトリ/Actions)には置かない。
 const AI_BASE = process.env.AI_ENDPOINT || 'https://finoject-proxy.kimihiro-mine.workers.dev/ai';
 const AI_SUM_VERSION = 3;            // 要点プロンプト/様式を変えたら +1（既存も一度だけ再生成）。v2=本文を渡して具体化(2026-06-19)／v3=URL自体がPDFでも本文抽出＋法令紐づきが無くても本文があれば要約(2026-06-22)
@@ -894,7 +902,22 @@ function isRotatingList(url){ return ROTATING_LIST.test(url || '') || isJpxStand
 //   同じURLのまま見出しや日付が変わったら、その要約は別の件のもの＝捨てる。
 //   aiSumFor を持たない既存の要約は、更新（updated）を経たものだけ照合できないので捨てる。
 function aiSumKey(it){ return String(it.title || '') + '|' + String(it.date || ''); }
-function dropAiSummary(it){ delete it.aiSummary; delete it.aiSumV; delete it.aiSumFor; }
+function dropAiSummary(it){
+  delete it.aiSummary;
+  delete it.aiSumV;
+  delete it.aiSumFor;
+  delete it.aiSummarySources;
+  delete it.aiSummaryReviewedAt;
+}
+function resetAiSummary(it){
+  dropAiSummary(it);
+  delete it.aiSumSkip;
+  delete it.aiSumSkipV;
+  delete it.aiSummaryStatus;
+  delete it.aiSummaryReason;
+  delete it.aiSummaryAttemptedAt;
+  delete it.aiSummaryHttpStatus;
+}
 function setAiSummaryState(it, status, reason){
   it.aiSummaryStatus = status;
   it.aiSummaryReason = reason;
@@ -935,6 +958,13 @@ async function aiSummarize(items, testDeps = {}){
   // ★既存の誤要約の掃除は、生成の上限（MAX_AI_PER_RUN）より前に全件へかける。
   //   生成ループの中でやると、上限で break した後ろの項目に誤要約が残り続ける。
   for (const it of items){
+    // 原資料を確認した要約は、同じ見出し・日付である限り生成モデル・様式の版更新でも保持する。
+    if (it.aiSummaryReason === 'source-verified' && it.aiSumFor === aiSumKey(it) &&
+        Array.isArray(it.aiSummary) && it.aiSummary.length &&
+        Array.isArray(it.aiSummarySources) && it.aiSummarySources.length && it.aiSummaryReviewedAt){
+      setAiSummaryState(it, 'available', 'source-verified');
+      continue;
+    }
     if (isRotatingList(it.url)){
       if (it.aiSummary){ dropAiSummary(it); dropped++; }
       it.aiSumSkip = 'rotating-list'; it.aiSumSkipV = AI_SUM_VERSION;
@@ -944,7 +974,7 @@ async function aiSummarize(items, testDeps = {}){
     // 一覧判定を後で狭めたとき、一覧扱いの印が版縛りで残り続けないようにする
     if (it.aiSumSkip === 'rotating-list'){ delete it.aiSumSkip; delete it.aiSumSkipV; }
     // 古い要約を捨てたら、同じ版のスキップの印も解く（残すと作り直されない）
-    if (aiSumStale(it)){ dropAiSummary(it); delete it.aiSumSkip; delete it.aiSumSkipV; dropped++; }
+    if (aiSumStale(it)){ resetAiSummary(it); dropped++; }
     if (Array.isArray(it.aiSummary) && aiSumCodeMismatch(it.title, it.aiSummary)){
       dropAiSummary(it); dropped++;
       it.aiSumSkip = 'code-mismatch'; it.aiSumSkipV = AI_SUM_VERSION;
@@ -953,7 +983,7 @@ async function aiSummarize(items, testDeps = {}){
     //   これは「以後に見出し・日付が変わったら捨てる」ための印で、要約の中身が正しいことの保証ではない
     if (Array.isArray(it.aiSummary) && it.aiSumFor === undefined) it.aiSumFor = aiSumKey(it);
     if (Array.isArray(it.aiSummary) && it.aiSummary.length && it.aiSumV === AI_SUM_VERSION){
-      setAiSummaryState(it, 'available', 'summary-present');
+      setAiSummaryState(it, 'available', it.aiSummaryReason === 'generated' ? 'generated' : 'summary-present');
     } else if (Array.isArray(it.aiSummary) && it.aiSummary.length){
       setAiSummaryState(it, 'pending', 'summary-version-refresh');
     } else if (it.aiSumSkip && it.aiSumSkipV === AI_SUM_VERSION){
@@ -1006,29 +1036,38 @@ async function aiSummarize(items, testDeps = {}){
     // 本文を取得（PDF含む）。法令紐づきが無い項目（日銀会見・講演・談話、当局の公表等）でも、本文が読めれば本文ベースで要約する。
     tried++;
     it.aiSummaryAttemptedAt = now().toISOString();
+    delete it.aiSummaryHttpStatus;
     let body = BODY_CACHE.get(it.url);
     if (body === undefined){ try { body = await readBody(it.url); } catch { body = ''; } if (body) BODY_CACHE.set(it.url, body); }
-    if (!(it.lawrefs && it.lawrefs.length) && !body) { setAiSummaryState(it, 'pending', 'body-unavailable'); continue; }   // 根拠未取得なので空要約を作らず再試行
+    if (!body?.trim()) { setAiSummaryState(it, 'pending', 'body-unavailable'); continue; }   // 根拠未取得なので再試行
     try {
       const r = await request(AI_BASE, {
         method:'POST', headers:{ 'Content-Type':'application/json' },
         body: JSON.stringify({ task:'update', payload:{
           title: it.title||'', agency: it.agency||'', date: it.date||'',
           lawrefs: [...new Set((it.lawrefs||[]).map(x=>x.label))].slice(0,8),
-          body: (body || '').slice(0, 6000),                 // 本文抜粋（Worker側で具体的変更点を抽出）
+          body: body.slice(0, 6000),                       // 本文抜粋（Worker側で具体的変更点を抽出）
         }}),
         signal: AbortSignal.timeout(40000),
       });
-      if (!r.ok) { setAiSummaryState(it, 'failed', 'api-http-error'); continue; } // 次回再試行
+      if (!r.ok) {
+        it.aiSummaryHttpStatus = r.status;
+        setAiSummaryState(it, 'failed', 'api-http-error');
+        continue;
+      }
       const j = await r.json();
-      if (j && Array.isArray(j.lines) && j.lines.length){
-        const lines = j.lines.slice(0, 4).map(s => String(s));
+      const lines = Array.isArray(j?.lines)
+        ? j.lines.filter(line => typeof line === 'string' && line.trim()).slice(0, 4).map(line => line.trim())
+        : [];
+      if (lines.length){
         if (aiSumCodeMismatch(it.title, lines)){     // ★取り違えは採用しない
           it.aiSumSkip = 'code-mismatch'; it.aiSumSkipV = AI_SUM_VERSION; setAiSummaryState(it, 'excluded', 'code-mismatch'); dropped++; continue;
         }
+        dropAiSummary(it);
         it.aiSummary = lines;
         it.aiSumV = AI_SUM_VERSION;
         it.aiSumFor = aiSumKey(it);
+        it.aiSummarySources = [it.url];
         setAiSummaryState(it, 'available', 'generated');
         made++;
       } else setAiSummaryState(it, 'failed', 'empty-response');
@@ -1146,7 +1185,7 @@ async function main(){
         prev.date = it.date; if(it.title) prev.title = it.title; prev.detectedAt = nowIso; prev.updated = true;
         delete prev.enriched;                        // タイトル更新の可能性 → 法令連携を再算出
         // ★旧要約は前の件のもの。見出し・日付が変わったら捨て、要約の版縛りのスキップも解く（2026-12-14）
-        dropAiSummary(prev); delete prev.aiSumSkip; delete prev.aiSumSkipV;
+        resetAiSummary(prev);
         addedItems.push(prev);
       } else if (it.dateSrc === 'row' && it.date && prev.date && it.date < prev.date){
         // 一覧の行に書かれた公表日が、蓄積済みの日付より前＝以前にURLの8桁（審議会の開催日）を
@@ -1154,7 +1193,7 @@ async function main(){
         // 新着でも更新でもないので addedItems に積まない＝Slackへ再通知しない。
         prev.date = it.date;
         // ★日付が変わったので旧要約は照合できない。通知はせず、要約とスキップの印だけ捨てて作り直させる（2026-12-14 Codex指摘）
-        dropAiSummary(prev); delete prev.aiSumSkip; delete prev.aiSumSkipV;
+        resetAiSummary(prev);
       }
     }
   }
@@ -1205,7 +1244,7 @@ async function main(){
   }
   store.dietbills = keepIfFailed('dietbills', await fetchDietBills(), store.dietbills);   // 各法令に関する国会の法律案の審議状況（衆議院議案一覧）
   store.items.sort((a,b)=> (b.date||'').localeCompare(a.date||'') || (b.detectedAt||'').localeCompare(a.detectedAt||''));
-  await aiSummarize(store.items);                     // AI要点を事前生成（新しい更新から。lawrefs有のみ・上限あり・既生成はスキップ）
+  await aiSummarize(store.items);                     // AI要点を事前生成（一次資料が必要。試行上限あり・生成済みはスキップ）
   store.generatedAt = nowIso;
   store.sources = WATCH_SITES.map(s=>({name:s.name, url:s.url}));
   // 一時ファイルへ書いてから差し替える。writeFileSync は原子的でないため、

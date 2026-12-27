@@ -957,9 +957,9 @@ t('照合の印を持たない既存の要約は、更新を経たものだけ�
 });
 t('[形の確認] 同じURLで見出し・日付を更新するとき旧要約を捨てる', () => {
   const src = fs.readFileSync(path.join(__dirname, 'crawler.js'), 'utf8');
-  assert.ok(/prev\.updated = true;[\s\S]{0,400}\n\s*dropAiSummary\(prev\); delete prev\.aiSumSkip; delete prev\.aiSumSkipV;/.test(src),
+  assert.ok(/prev\.updated = true;[\s\S]{0,400}\n\s*resetAiSummary\(prev\);/.test(src),
     '同一URLの更新処理で旧要約と要約スキップの印を捨てていません');
-  assert.ok(/it\.date < prev\.date\)\{[\s\S]{0,500}\n\s*prev\.date = it\.date;[\s\S]{0,200}\n\s*dropAiSummary\(prev\); delete prev\.aiSumSkip; delete prev\.aiSumSkipV;/.test(src),
+  assert.ok(/it\.date < prev\.date\)\{[\s\S]{0,500}\n\s*prev\.date = it\.date;[\s\S]{0,200}\n\s*resetAiSummary\(prev\);/.test(src),
     '日付の下方修正で旧要約を捨てていません');
 });
 
@@ -1006,7 +1006,7 @@ async function aiSumTests() {
   // 新しく作った要約には、作ったときの見出し・日付を結びつける
   global.fetch = async (u, o) => (o && o.method === 'POST')
     ? { ok:true, status:200, json: async () => ({ lines:['（株）ランドピアの上場承認'] }) }
-    : { ok:true, status:200, text: async () => '' };
+    : { ok:true, status:200, text: async () => '<main>取引所はランドピアの新規上場を承認しました。</main>' };
   try {
     const it = { title:'新しい件', date:'2026-12-14', url:'https://example.test/new.html', lawrefs:[{label:'金融商品取引法'}] };
     await C.aiSummarize([it]);

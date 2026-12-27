@@ -9,7 +9,20 @@
       "region": "japan",
       "detectedAt": "2026-12-25T10:10:23.645Z",
       "enriched": "2026-12-25T10:10:54.942Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "2026年4～9月の民間528金融機関の新規融資104万7,171件のうち、経営者保証に依存しない融資は57.5％。2025年同期は55.8％だった。",
+        "無保証の新規融資は59万8,756件、代替手法を使った融資は3,164件。保証解除は2万7,049件。集計値は今後の精査で変わり得る。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "「経営者保証に関するガイドライン」等の活用実績（令和８年４月～令和８年９月末）の公表|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.fsa.go.jp/news/r8/ginkou/20261225-2/20261225.html",
+        "https://www.fsa.go.jp/news/r8/ginkou/20261225-2/2609.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -43,7 +56,19 @@
       "detectedAt": "2026-12-25T08:37:03.192Z",
       "enrichV": 3,
       "updated": true,
-      "enriched": "2026-12-25T08:37:32.801Z"
+      "enriched": "2026-12-25T08:37:32.801Z",
+      "aiSummary": [
+        "日銀は11月の国債市場について、先物・現物の取引高、スプレッド、市場の厚みや弾力性などの流動性指標を公表した。",
+        "現物では対顧客取引とディーラー間取引を区分し、SCレポ市場については特定銘柄の希少性も示した。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "国債市場の流動性指標（11月）|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.boj.or.jp/paym/bond/ryudo.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "金融庁",
@@ -53,7 +78,20 @@
       "region": "japan",
       "detectedAt": "2026-12-25T08:37:03.192Z",
       "enriched": "2026-12-25T08:37:32.802Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "金融庁は12月25日付でNISAのつみたて投資枠の届出一覧を運用会社別・対象資産別に更新し、商品概要も改訂した。",
+        "同日時点の対象は390本。内訳は株式型投信208本、資産複合型投信171本、ETF11本。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "つみたて投資枠対象商品届出一覧及びつみたて投資枠対象商品の概要を更新しました。|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.fsa.go.jp/policy/nisa2/products/index.html",
+        "https://www.fsa.go.jp/policy/nisa2/products/20261225/28.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "金融庁",
@@ -63,7 +101,20 @@
       "region": "japan",
       "detectedAt": "2026-12-25T08:37:03.192Z",
       "enriched": "2026-12-25T08:37:32.802Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "金融庁は2025年7月から2026年6月までの活動をまとめた年次報告を公表した。金融行政方針や地域金融力強化プランなどの取組を収録する。",
+        "証券取引等監視委員会と公認会計士・監査審査会の活動は、それぞれの公表資料で確認できる。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "「金融庁の１年（2025事務年度版）」について公表しました。|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.fsa.go.jp/common/paper/2025/index.html",
+        "https://www.fsa.go.jp/common/paper/2025/zentai/index.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "金融庁",
@@ -87,7 +138,19 @@
         }
       ],
       "enriched": "2026-12-25T08:37:33.440Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "金融庁は財務諸表等規則や関連ガイドラインを改正し、12月25日に公布・施行した。パブリックコメントは6件だった。",
+        "企業会計基準第27号や、特定の電子決済手段の会計処理・開示を扱う実務対応報告第45号の改正を反映した。指定会計基準も見直した。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "「財務諸表等の用語、様式及び作成方法に関する規則等の一部を改正する内閣府令」等の公布及びパブリックコメントの結果について公表しました。|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.fsa.go.jp/news/r8/sonota/20261225.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "金融庁",
@@ -97,7 +160,20 @@
       "region": "japan",
       "detectedAt": "2026-12-25T08:37:03.192Z",
       "enriched": "2026-12-25T08:37:33.440Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "金融庁は一定規模以上のファンドを対象とする第3回調査の結果を公表。調査対象の純資産額は348.3兆円で、前回より58.8兆円（20.3％）増加した。",
+        "対象投資信託の純資産額は328.3兆円で、国内投資信託全体の約81.2％。報告では投資残高、流動性、レバレッジ、取引相手先との取引も分析した。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "ファンドモニタリング調査（第３回）の結果概要について公表しました。|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.fsa.go.jp/news/r8/shouken/20261225/20261225.html",
+        "https://www.fsa.go.jp/news/r8/shouken/20261225/01.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "金融庁",
@@ -107,7 +183,20 @@
       "region": "japan",
       "detectedAt": "2026-12-25T08:37:03.192Z",
       "enriched": "2026-12-25T08:37:33.440Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "金融庁は店頭FX業者の決済リスク対策を事後評価し、現行規制を継続するとした。",
+        "対象はストレステストと結果を踏まえた健全性確保措置、未カバー率等の情報開示、取引データの保存と自主規制機関への報告。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "「店頭FX業者の決済リスク管理強化に向けた規制導入」に係る規制の政策評価（RIA）について公表しました。|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.fsa.go.jp/seisaku/r8ria.html#r8_02",
+        "https://www.fsa.go.jp/seisaku/r8ria/20261225_01.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "金融庁",
@@ -117,7 +206,21 @@
       "region": "japan",
       "detectedAt": "2026-12-25T08:37:03.192Z",
       "enriched": "2026-12-25T08:37:33.440Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "金融庁は12月9日に開催した第2回地域の資金循環検討会の資料を掲載した。",
+        "事務局資料はガイダンス案の検討経過と主要論点を整理。別資料にモデル地域の地域事業づくり会社・金融機関を示した。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "「地域の資金循環検討会」（第２回）資料の掲載について公表しました。|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.fsa.go.jp/singi/shikin_junkan/index.html#c02_20261209",
+        "https://www.fsa.go.jp/singi/shikin_junkan/20261209_2.pdf",
+        "https://www.fsa.go.jp/singi/shikin_junkan/20261209_3.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "金融庁",
@@ -127,7 +230,19 @@
       "region": "japan",
       "detectedAt": "2026-12-25T08:37:03.192Z",
       "enriched": "2026-12-25T08:37:33.440Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "金融庁は12月31日適用のG-SIB・D-SIB資本賦課水準を公表。三菱UFJフィナンシャル・グループを1.5％から1.0％に引き下げた。",
+        "みずほFGと三井住友FGは1.0％。三井住友トラストグループ、農林中央金庫、大和証券グループ本社、野村ホールディングスは0.5％。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "G-SIB及びD-SIBの資本賦課水準の変更について公表しました。|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.fsa.go.jp/news/r8/ginkou/20261225.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "金融庁",
@@ -151,7 +266,20 @@
         }
       ],
       "enriched": "2026-12-25T08:37:34.400Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "金融庁はNISAのつみたて投資枠の年齢要件撤廃に伴い、非課税口座に受入可能な上場株式等の範囲を定める告示を改正した。",
+        "改正告示は2027年1月1日から適用。行政手続法第39条第4項第2号に基づき、意見公募手続は省略された。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "「非課税口座に受け入れることができる上場株式等の範囲に関する基準」の一部改正について公表しました。|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.fsa.go.jp/news/r8/sonota/20261225-2/20261225.html",
+        "https://www.fsa.go.jp/news/r8/sonota/20261225-2/r9nisakokujishinkyu.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本銀行",
@@ -161,7 +289,19 @@
       "region": "japan",
       "detectedAt": "2026-12-25T08:37:03.192Z",
       "enriched": "2026-12-25T08:37:34.400Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "日銀は2027年1～3月の長期国債買入れ予定を公表。残存期間別の月間オファー額の合計は2兆1,000億円。",
+        "1月分の実施日を提示した。2月分の実施日は1月29日17時公表予定。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "長期国債買入れ（利回り・価格入札方式）の四半期予定（2027年1～3月）|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261225a.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -171,7 +311,19 @@
       "region": "japan",
       "detectedAt": "2026-12-25T08:37:03.192Z",
       "enriched": "2026-12-25T08:37:34.400Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "東証は12月25日から不動テトラ（1813、プライム）を監理銘柄（確認中）に指定した。",
+        "鹿島建設の公開買付けに不動テトラが賛同。公開買付け成立後、少数株主の持株を端数とする株式併合が株主総会で承認されれば上場廃止となる可能性がある。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "[東証]監理銘柄（確認中）の指定：（株）不動テトラ|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.jpx.co.jp/news/1023/20261225-11.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "JVCEA",
@@ -181,7 +333,19 @@
       "region": "japan",
       "detectedAt": "2026-12-25T08:37:03.192Z",
       "enriched": "2026-12-25T08:37:34.400Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "JVCEAは大学と連携する暗号資産関連の詐欺被害防止活動を案内した。協会の専用ページには、慶應義塾大学での注意喚起ポスター掲示と、早稲田大学の学生向けウェブ記事への掲載事例がある。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "大学と連携した詐欺被害防止の取り組みについて|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://jvcea.or.jp/information/main-info/20261225-002/",
+        "https://jvcea.or.jp/cryptocurrency_fraud/university/"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "JVCEA",
@@ -191,7 +355,18 @@
       "region": "japan",
       "detectedAt": "2026-12-25T08:37:03.192Z",
       "enriched": "2026-12-25T08:37:34.400Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "JVCEAは、会員のZaifが2027年2月3日13時に4銘柄の取扱いを廃止すると公表した。対象はコスプレトークン（COT）、モナーコイン（MONA）、スケブコイン（SKEB）、カウンターパーティー（XCP）。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "取扱廃止銘柄のお知らせ|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://jvcea.or.jp/information/statistics-reports/20261225-001/"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -213,7 +388,20 @@
       "detectedAt": "2026-12-25T06:55:34.713Z",
       "enrichV": 3,
       "updated": true,
-      "enriched": "2026-12-25T06:56:05.328Z"
+      "enriched": "2026-12-25T06:56:05.328Z",
+      "aiSummary": [
+        "日証協はJ-Shipsの月次・年次統計を更新。2026年11月末までの国内株券の取扱いは13件、取扱協会員は3社。外国投資信託受益証券の取扱いは62件、取扱協会員は2社だった。",
+        "11月単月では国内株券が1件、外国投資信託受益証券が9件だった。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "「特定投資家向け銘柄制度(J-Ships)の統計情報」を更新しました。|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.jsda.or.jp/shiryoshitsu/toukei/j-ships/index.html",
+        "https://www.jsda.or.jp/shiryoshitsu/toukei/j-ships/data/statistic_J-Ships.xlsx"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -223,7 +411,19 @@
       "region": "japan",
       "detectedAt": "2026-12-25T06:55:34.713Z",
       "enriched": "2026-12-25T06:56:05.329Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "東証は、申請を受けてTOKYO PRO MarketのOOKABE GLASS（5886）の上場廃止を決定した。整理銘柄指定は12月25日～2027年1月26日で、廃止予定日は1月27日。",
+        "同社株式は12月28日から信用取引等の委託保証金などの代用有価証券の対象外となる。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "[東証]上場廃止等の決定：OOKABE GLASS（株）|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.jpx.co.jp/news/1021/20261225-18.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本銀行",
@@ -233,7 +433,18 @@
       "detectedAt": "2026-12-25T06:15:27.433Z",
       "enrichV": 3,
       "updated": true,
-      "enriched": "2026-12-25T06:15:57.677Z"
+      "enriched": "2026-12-25T06:15:57.677Z",
+      "aiSummary": [
+        "日銀は広報誌「にちぎん」第88号（2026年冬号）を12月25日に刊行した。函館市の地域づくりや藤田一照氏と氷見野副総裁の対談に加え、投資詐欺への注意喚起や金融システムレポートの紹介を収録した。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "広報誌「にちぎん」（2026年冬号掲載）|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.boj.or.jp/about/koho_nichigin/backnumber/88.htm"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "金融庁",
@@ -243,7 +454,19 @@
       "region": "japan",
       "detectedAt": "2026-12-25T06:15:27.433Z",
       "enriched": "2026-12-25T06:15:57.678Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "金融庁の2026年度第2次補正予算案は36億円。金融機関のサイバーセキュリティ対策高度化に21.9億円、自然災害の被災者の債務整理支援に0.6億円、その他に13.5億円を計上した。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "令和８年度第２次補正予算（案）について公表しました。|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.fsa.go.jp/common/budget/yosan/8youkyuu-5.html",
+        "https://www.fsa.go.jp/common/budget/yosan/8youkyuu-5/01.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "金融庁",
@@ -253,7 +476,21 @@
       "region": "japan",
       "detectedAt": "2026-12-25T06:15:27.433Z",
       "enriched": "2026-12-25T06:15:57.678Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "金融庁の2027年度予算案は364億円で、前年度予算比95億円増。人件費214億円、物件費105億円、デジタル庁一括計上45億円。",
+        "主な政策経費に、金融システムの信頼確保・利用者保護51億円、地域金融力強化16億円、成長投資促進21億円を計上した。",
+        "機構・定員案では、26人増員と定員合理化等の21人減を合わせ、5人の純増とした。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "令和９年度予算、機構・定員（案）について公表しました。|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.fsa.go.jp/common/budget/yosan/9youkyuu-4.html",
+        "https://www.fsa.go.jp/common/budget/yosan/9youkyuu-4/01.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本銀行",
@@ -263,7 +500,19 @@
       "region": "japan",
       "detectedAt": "2026-12-25T06:15:27.433Z",
       "enriched": "2026-12-25T06:15:57.678Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "日銀は企業物価指数を2020年基準から2025年基準へ切り替える最終案を公表した。",
+        "2026年6月公表の基本方針に寄せられた意見を踏まえ、2027年央を目途に移行する予定。具体的な時期は確定後に公表する。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "（論文）企業物価指数・2025年基準改定の最終案|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.boj.or.jp/research/brp/ron_2026/ron261225a.htm"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本銀行",
@@ -273,7 +522,18 @@
       "region": "japan",
       "detectedAt": "2026-12-25T06:15:27.433Z",
       "enriched": "2026-12-25T06:15:57.678Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "日銀広報誌2026年冬号の対談。曹洞宗僧侶の藤田一照氏と氷見野良三副総裁が、目的達成の手段として坐禅を捉える考え方を離れ、ただ坐ることの意味を語った。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "【対談】曹洞宗僧侶 藤田一照氏 vs 氷見野良三副総裁（広報誌「にちぎん」No.88 2026年冬号）|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.boj.or.jp/about/koho_nichigin/backnumber/88-5.htm"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本銀行",
@@ -283,7 +543,18 @@
       "region": "japan",
       "detectedAt": "2026-12-25T06:15:27.433Z",
       "enriched": "2026-12-25T06:15:57.678Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "日銀広報誌2026年冬号が函館市を取り上げた。観光地として知られる景観などの価値を地域の住民が改めて見いだし、まちのブランド力を高めようとする官民の取組を紹介している。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "【地域の底力】北海道函館市（広報誌「にちぎん」No.88 2026年冬号）|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.boj.or.jp/about/koho_nichigin/backnumber/88-4.htm"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本銀行",
@@ -293,7 +564,18 @@
       "region": "japan",
       "detectedAt": "2026-12-25T06:15:27.433Z",
       "enriched": "2026-12-25T06:15:57.678Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "日銀広報誌2026年冬号は、特殊メイクアップアーティストの江川悦子氏にインタビューした。渡米後に技術を学び、日本の映画・ドラマの制作現場で特殊メイクを手がけてきた歩みを紹介した。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "【インタビュー】特殊メイクアップアーティスト、株式会社メイクアップディメンションズ代表取締役 江川悦子氏（広報誌「にちぎん」No.88 2026年冬号）|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.boj.or.jp/about/koho_nichigin/backnumber/88-3.htm"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本公認会計士協会",
@@ -303,7 +585,19 @@
       "region": "japan",
       "detectedAt": "2026-12-25T04:29:51.581Z",
       "enriched": "2026-12-25T04:30:19.526Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "日本公認会計士協会は11月24日開催の倫理委員会の議事要旨と会議資料を公表した。倫理規則に関するQ&Aの実務ガイダンス第1号の改正公開草案が協議事項に含まれた。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "倫理委員会（2026年11月24日）の議事要旨等の公表について|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://jicpa.or.jp/news/information/2026/20261225koq.html",
+        "https://jicpa.or.jp/news/information/files/0-22-0-0-summary20261124.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本証券業協会",
@@ -313,7 +607,19 @@
       "detectedAt": "2026-12-25T02:55:10.909Z",
       "enrichV": 3,
       "updated": true,
-      "enriched": "2026-12-25T02:56:09.386Z"
+      "enriched": "2026-12-25T02:56:09.386Z",
+      "aiSummary": [
+        "日証協は2026年11月分の債券貸借取引残高等状況を12月25日に公表した。月末の借入・貸付残高を受渡し・額面ベースで示し、相手方別の前月末比を掲載した。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "債券貸借取引残高等状況|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.jsda.or.jp/shiryoshitsu/toukei/taishaku/index.html",
+        "https://www.jsda.or.jp/shiryoshitsu/toukei/taishaku/files/tst2611.xlsx"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本証券業協会",
@@ -323,7 +629,20 @@
       "detectedAt": "2026-12-25T02:55:10.909Z",
       "enrichV": 3,
       "updated": true,
-      "enriched": "2026-12-25T02:56:09.386Z"
+      "enriched": "2026-12-25T02:56:09.386Z",
+      "aiSummary": [
+        "日証協は2027年1月からの未成年向けNISAを説明するリーフレットを改訂した。0～17歳はつみたて投資枠を利用でき、年間投資枠は60万円、非課税保有限度額は600万円。",
+        "原則として払出しに制限があり、12歳以降は本人のための使途など所定の要件を満たせば払出しが可能。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "「0歳からNISA口座が開設できるようになります！」（リーフレット）を改訂しました。|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.jsda.or.jp/shijyo/seido/tax/nisa_under18.html",
+        "https://www.jsda.or.jp/shijyo/seido/tax/files/nisa_under18.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "金融庁",
@@ -333,7 +652,20 @@
       "region": "japan",
       "detectedAt": "2026-12-25T02:55:10.909Z",
       "enriched": "2026-12-25T02:56:10.727Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "金融庁は2027年度税制改正大綱の関連項目を公表。NISAでは要件を満たすETFをつみたて投資枠に加える方針を示した。",
+        "投信法施行令の改正を前提に、暗号資産や関連デリバティブ等に投資する暗号資産ETF等を成長投資枠から除外する方針を示した。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "令和９年度税制改正大綱における金融庁関係の主要項目について公表しました。|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.fsa.go.jp/news/r8/sonota/20261225_2.html",
+        "https://www.fsa.go.jp/news/r8/sonota/fsa_r9trs.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "金融庁",
@@ -343,7 +675,19 @@
       "region": "japan",
       "detectedAt": "2026-12-25T02:55:10.909Z",
       "enriched": "2026-12-25T02:56:10.727Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "片山金融担当大臣は12月1日の講演で、政府の成長投資を促す金融戦略を説明した。",
+        "17の戦略分野で2040年度までに官民で370兆円超の投資を目指し、融資・株式・社債など多様な資金供給を活用する考えを示した。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "「J.P.モルガン ジャパン マーケッツ フォーラム」における片山金融担当大臣の講演資料を掲載しました。|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.fsa.go.jp/common/conference/danwa/20261201-2.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "金融庁",
@@ -353,7 +697,19 @@
       "region": "japan",
       "detectedAt": "2026-12-25T02:55:10.909Z",
       "enriched": "2026-12-25T02:56:10.727Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "片山財務大臣は12月15日の会見で、追加防衛財源の確保と市場の信認維持に言及した。就業者負担軽減支援金の政策目的についても説明した。",
+        "新年度の国債発行額については、決定後に公表する考えを示した。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年12月15日）について掲載しました。|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.fsa.go.jp/common/conference/minister/2026b/20261215-1.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "金融庁",
@@ -363,7 +719,19 @@
       "region": "japan",
       "detectedAt": "2026-12-25T02:55:10.909Z",
       "enriched": "2026-12-25T02:56:10.727Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "片山財務大臣は12月17日のG7財務相・中銀総裁会議後、各国のマクロ経済政策が新興国を含む為替、資本フロー、債務、貿易に及ぼす影響に留意すべきと述べた。",
+        "ウクライナ支援と重要鉱物の供給網も会見の論点となった。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "片山財務大臣兼内閣府特命担当大臣ぶら下がり記者会見の概要（令和８年12月17日）について掲載しました。|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.fsa.go.jp/common/conference/minister/2026b/20261217-1.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "金融庁",
@@ -373,7 +741,19 @@
       "region": "japan",
       "detectedAt": "2026-12-25T02:55:10.909Z",
       "enriched": "2026-12-25T02:56:10.727Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "片山財務大臣は12月18日の会見で、中小企業の経営強化税制と賃上げ促進税制を併せて見直す意義を説明した。",
+        "楽天証券の顧客情報漏洩に関しては、金融商品取引法等に基づき11月19日に報告徴求を行ったと述べ、顧客対応と再発防止の重要性に言及した。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年12月18日）について掲載しました。|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.fsa.go.jp/common/conference/minister/2026b/20261218-1.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本証券業協会",
@@ -383,7 +763,18 @@
       "detectedAt": "2026-12-25T01:18:51.729Z",
       "enrichV": 3,
       "updated": true,
-      "enriched": "2026-12-25T01:19:20.878Z"
+      "enriched": "2026-12-25T01:19:20.878Z",
+      "aiSummary": [
+        "日証協は、上場会社が発行する店頭取扱有価証券について、会員の2026年11月分の売買報告がなかったと公表した。対象には所定の開示要件を満たす非上場株式や転換社債等が含まれる。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "上場有価証券の発行会社が発行した店頭取扱有価証券の売買状況|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.jsda.or.jp/shiryoshitsu/toukei/toriatsukai/index.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本証券業協会",
@@ -393,7 +784,19 @@
       "detectedAt": "2026-12-25T01:18:51.729Z",
       "enrichV": 3,
       "updated": true,
-      "enriched": "2026-12-25T01:19:20.878Z"
+      "enriched": "2026-12-25T01:19:20.878Z",
+      "aiSummary": [
+        "日証協は会員向け研修Newsletter第17号を掲載した。11～12月に配信を始めた研修3本を紹介し、インサイダー取引規制の特別講座や今後の配信予定を案内した。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "協会員向け研修情報誌「研修Newsletter」(Vol.17)を掲載しました|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.jsda.or.jp/shijyo/seido/jishukisei/kensyunewsletter/index.html",
+        "https://www.jsda.or.jp/shijyo/seido/jishukisei/kensyunewsletter/newsletter_17.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "金融庁",
@@ -403,7 +806,19 @@
       "region": "japan",
       "detectedAt": "2026-12-25T01:18:51.729Z",
       "enriched": "2026-12-25T01:19:20.878Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "金融庁は2026年6月1日現在の障害者である職員の任免状況を公表した。算定上の職員総数は1,822.5人、実雇用率は3.02％だった。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "障害者である職員の任免状況（令和８年６月１日現在）について公表しました。|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.fsa.go.jp/common/about/sonota/shougai_joukyou.html",
+        "https://www.fsa.go.jp/common/about/sonota/ninmen_2026.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本証券業協会",
@@ -413,7 +828,19 @@
       "region": "japan",
       "detectedAt": "2026-12-25T01:18:51.729Z",
       "enriched": "2026-12-25T01:19:20.878Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "日証協の2026年12月号は、会員252社の2026年度中間決算を掲載した。営業収益は4兆2,249億円、純営業収益は3兆405億円で、ともに前年同期比31％増だった。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "証券業報 2026年12月|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.jsda.or.jp/about/gaiyou/gyouhou/2026/2612gyouhou.html",
+        "https://www.jsda.or.jp/about/gaiyou/gyouhou/files/2612kessangaikyo2026.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本公認会計士協会",
@@ -423,7 +850,20 @@
       "region": "japan",
       "detectedAt": "2026-12-25T01:18:51.729Z",
       "enriched": "2026-12-25T01:19:20.878Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "日本公認会計士協会は、ソラコムが株主総会の3週間前に書類を一体開示した事例を紹介した。",
+        "総会日程の後ろ倒しと一体開示により、会社側の開示実務を効率化するとともに、株主の検討期間を確保した。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "JICPA主催フォローアップインタビュー企画 株式会社ソラコムが実践した株主総会３週間前の一体開示～書類を一つに、株主との対話をより豊かに～|2026-12-25",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://jicpa.or.jp/news/information/2026/20261225ccr.html",
+        "https://jicpa.or.jp/news/information/0-0-0-0-20261225a.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "金融庁",
@@ -433,7 +873,20 @@
       "region": "japan",
       "detectedAt": "2026-12-25T01:18:51.729Z",
       "enriched": "2026-12-25T01:19:20.878Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "金融庁は地域金融機関のモニタリングに携わる職員向けの研修資料を公表した。",
+        "本編はモニタリングの基本的な考え方と着眼点を示し、別冊は金融機関の規模・特性に応じた視点を補う。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "「モニタリング実務上の考え方と視点」について公表しました。|2026-12-24",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.fsa.go.jp/common/about/kaikaku/monitoring/index.html",
+        "https://www.fsa.go.jp/common/about/kaikaku/monitoring/01.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "金融庁",
@@ -443,7 +896,19 @@
       "region": "japan",
       "detectedAt": "2026-12-25T01:18:51.729Z",
       "enriched": "2026-12-25T01:19:20.878Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "金融庁は、IOSCOが12月23日に出した耐量子計算機暗号（PQC）への移行に関する声明を紹介した。",
+        "IOSCOは市場参加者にリスクに応じた移行の加速を促し、当局と市場参加者に国内外での優先事項や日程の調整を呼びかけた。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "証券監督者国際機構（IOSCO）による「耐量子計算機暗号への移行に関する声明」について公表しました。|2026-12-24",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.fsa.go.jp/inter/ios/20261224/20261224.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "金融庁",
@@ -453,7 +918,19 @@
       "region": "japan",
       "detectedAt": "2026-12-25T01:18:51.729Z",
       "enriched": "2026-12-25T01:19:20.878Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "金融庁は12月24日、無登録の金融商品取引業者に関する警告リストを更新した。国内・海外所在業者のPDF・Excelと、両方をまとめたHTML版が対象。",
+        "掲載は警告書発出時に確認された状況に基づく。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "無登録で金融商品取引業を行う者の名称等について更新しました。|2026-12-24",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.fsa.go.jp/ordinary/chuui/mutouroku.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "金融庁",
@@ -477,7 +954,20 @@
         }
       ],
       "enriched": "2026-12-24T08:43:01.724Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "金融庁は保険会社向け監督指針を12月24日から改正適用した。企業内代理店の特定契約比率規制では、約3年後の経過措置撤廃と、その2年後の特定者の範囲拡大を示した。",
+        "手数料の適正化と態勢整備を要件とする適用除外を設け、独禁法遵守態勢、企業向け損保の料率管理、損保代理店の支店別登録も見直した。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "「保険会社向けの総合的な監督指針」の一部改正（案）に対するパブリックコメントの結果等の公表|2026-12-24",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.fsa.go.jp/news/r8/hoken/20261224/20261224.html",
+        "https://www.fsa.go.jp/news/r8/hoken/20261224/03.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本公認会計士協会",
@@ -487,7 +977,18 @@
       "region": "japan",
       "detectedAt": "2026-12-24T08:42:29.801Z",
       "enriched": "2026-12-24T08:43:01.724Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "日本公認会計士協会は、中小企業庁の協力で制作された広報ドラマ「士業サムライ」を紹介した。事業再生支援に携わる専門家の裾野を広げることが目的。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "（中小企業庁）再生支援人材広報動画「士業サムライ」の公開について|2026-12-24",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://jicpa.or.jp/news/information/2026/20261224erd.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本証券業協会",
@@ -497,7 +998,20 @@
       "detectedAt": "2026-12-24T07:11:05.725Z",
       "updated": true,
       "enrichV": 3,
-      "enriched": "2026-12-24T07:11:35.899Z"
+      "enriched": "2026-12-24T07:11:35.899Z",
+      "aiSummary": [
+        "日証協は12月14～18日報告分の株券等貸借取引を公表した。週間新規成約高の合計は新規貸付が約20.0兆円、新規借入が約8.2兆円だった。",
+        "取引所の決済機構を利用する制度貸借取引は集計対象外。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "株券等貸借取引状況（週間）|2026-12-24",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.jsda.or.jp/shiryoshitsu/toukei/kabu-taiw/index.html",
+        "https://www.jsda.or.jp/shiryoshitsu/toukei/kabu-taiw/files/20261218j.xlsx"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本銀行",
@@ -507,7 +1021,19 @@
       "region": "japan",
       "detectedAt": "2026-12-24T07:11:05.725Z",
       "enriched": "2026-12-24T07:11:35.900Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "日銀は12月7～8日に開催した第25回債券市場参加者会合の議事要旨を公表した。日銀は債券市場サーベイ、国債市場の流動性、市場動向と市場調節を説明した。",
+        "参加者から、市場機能は改善している一方、流動性が低い年限や日銀保有比率の高い銘柄では改善の余地があるとの意見が挙がった。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "「債券市場参加者会合」第25回議事要旨等（2026年12月7、8日）|2026-12-24",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.boj.or.jp/paym/bond/mbond_list/mbond261224.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本銀行",
@@ -517,7 +1043,19 @@
       "region": "japan",
       "detectedAt": "2026-12-24T07:11:05.725Z",
       "enriched": "2026-12-24T07:11:35.900Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "日銀は、分散型台帳上で中銀マネーを活用するDLT連携サンドボックスの検討状況を公表した。技術仕様の異なる外部台帳との接続実験では、外部での資産移転に同期した資金決済を確認した。",
+        "中銀マネーのトークン化や既存決済インフラとの連携を選択肢とし、参加金融機関から指摘された即時決済・業務効率等の便益と実装課題を整理した。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "DLT連携サンドボックスの取組み状況～中銀マネーのオンチェーン対応に向けた論点整理と検討状況～|2026-12-24",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.boj.or.jp/paym/digital/dig261224a1.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本銀行",
@@ -527,7 +1065,19 @@
       "region": "japan",
       "detectedAt": "2026-12-24T07:11:05.725Z",
       "enriched": "2026-12-24T07:11:35.900Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "第12回連絡協議会の事務局説明資料（2）は「DLT連携サンドボックスの取組み状況」と同一資料。中銀当座預金を分散型台帳上の取引に活用するため、外部DLTとの接続実験結果や実務上の論点をまとめた。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "事務局説明資料（2）（第12回中央銀行デジタル通貨に関する連絡協議会）|2026-12-24",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.boj.or.jp/paym/digital/dig261224a.pdf",
+        "https://www.boj.or.jp/paym/digital/dig261224a1.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本銀行",
@@ -537,7 +1087,19 @@
       "region": "japan",
       "detectedAt": "2026-12-24T07:11:05.725Z",
       "enriched": "2026-12-24T07:11:35.900Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "事務局説明資料（1）は日銀のリテールCBDCのパイロット実験を報告した。台帳部分を中心に、送金時のエラー処理を検証する実験用システムを設計中。",
+        "CBDCフォーラムでは、再編したディスカッション・グループで民間参加者との検討を進めている。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "事務局説明資料（1）（第12回中央銀行デジタル通貨に関する連絡協議会）|2026-12-24",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.boj.or.jp/paym/digital/dig261224b.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本銀行",
@@ -547,7 +1109,19 @@
       "region": "japan",
       "detectedAt": "2026-12-24T07:11:05.725Z",
       "enriched": "2026-12-24T07:11:35.900Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "日銀レビューは、ノンバンク決済サービスの拡大やDLTに伴う決済手段の多様化を整理した。",
+        "執筆者は、中銀マネーが信頼の基盤を担い、民間の決済手段がサービスの利便性や革新を担う関係が続くと論じた。中央銀行には通貨の単一性と決済の安全性・効率性の確保を求めた。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "（日銀レビュー）進化する決済システムと中央銀行の役割|2026-12-24",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.boj.or.jp/research/wps_rev/rev_2026/rev26j15.htm"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -557,7 +1131,18 @@
       "region": "japan",
       "detectedAt": "2026-12-24T07:11:05.725Z",
       "enriched": "2026-12-24T07:11:35.900Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "東証は12月25日のサンリツ（9366）の制限値幅の上限を1,600円に拡大した。基準値段1,945円、ストップ高3,545円、ストップ安1,545円。下限の値幅は400円。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "[東証]制限値幅の拡大：1銘柄|2026-12-24",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.jpx.co.jp/news/1030/20261224-02.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -567,7 +1152,20 @@
       "region": "japan",
       "detectedAt": "2026-12-24T07:11:05.725Z",
       "enriched": "2026-12-24T07:11:35.900Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "東京商品取引所は、2027年度に取引を開始する電力先物について、限月ごとの取引開始日・最終日・最終決済日と取引単位を公表した。",
+        "ベースロードと日中ロードを区分。中部エリアは年度物と月間物の設定で、年度物の建玉は取引終了後に月間物へ振り替える。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "[TOCOM]電力先物取引の2027年度に取引を開始する各限月のスケジュール及び取引単位等について|2026-12-24",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.jpx.co.jp/news/2020/20261224-01.html",
+        "https://www.jpx.co.jp/news/2020/e89ag20000003fhg-att/The_details_of_FY2027_contracts_in_Electricity_futures.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本公認会計士協会",
@@ -577,7 +1175,19 @@
       "region": "japan",
       "detectedAt": "2026-12-24T07:11:05.725Z",
       "enriched": "2026-12-24T07:11:35.900Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "日本公認会計士協会は、デンマークのNovonesis社のサステナビリティ開示実務を紹介した。年次報告書での位置付け、ダブル・マテリアリティ評価、社内の開示体制と保証の役割が主な論点。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "【サステナビリティ開示インタビュー企画】Novonesis|2026-12-24",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://jicpa.or.jp/news/information/2026/20261224dfe.html",
+        "https://jicpa.or.jp/news/information/files/0-0-0-2-20261221.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本銀行",
@@ -587,7 +1197,20 @@
       "region": "japan",
       "detectedAt": "2026-12-24T05:24:41.152Z",
       "enriched": "2026-12-24T05:25:11.092Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "植田日銀総裁は12月24日の経団連での講演で、AI関連需要や投資が短期の経済・物価に及ぼす影響と、中長期の生産性・雇用への波及を論じた。",
+        "生産性向上にはAIを取り入れた業務や人材配置の再編が重要とし、経済全体に効果が表れる時期と規模には不確実性があると述べた。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "【講演】植田総裁「AIと日本経済」（日本経済団体連合会審議員会）|2026-12-24",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.boj.or.jp/about/press/koen_2026/ko261224a.htm",
+        "https://www.boj.or.jp/about/press/koen_2026/data/ko261224a1.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本銀行",
@@ -597,7 +1220,20 @@
       "region": "japan",
       "detectedAt": "2026-12-24T01:04:31.460Z",
       "enriched": "2026-12-24T01:04:37.069Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "神山日銀理事は第12回連絡協議会で、リテールCBDCの実験を社会実装を意識した設計へ進めていると説明した。",
+        "ホールセール分野では中銀マネーをDLT上で使う方法として、トークン化と日銀ネットを外部DLTと連携する方法を挙げ、市場のニーズに照らして両方式を検証する考えを示した。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "【挨拶】神山理事「踊り場から階段へ」（第12回中央銀行デジタル通貨に関する連絡協議会）|2026-12-24",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.boj.or.jp/about/press/koen_2026/ko261224b.htm",
+        "https://www.boj.or.jp/about/press/koen_2026/data/ko261224b.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本銀行",
@@ -607,7 +1243,18 @@
       "region": "japan",
       "detectedAt": "2026-12-24T01:04:31.460Z",
       "enriched": "2026-12-24T01:04:37.069Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "日銀の2026年11月の企業向けサービス価格指数速報は、総平均で前年比3.7％上昇した。国際運輸を除く総平均は3.2％上昇した。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "企業向けサービス価格指数（11月）|2026-12-24",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.boj.or.jp/statistics/pi/cspi_release/sppi2611.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -617,7 +1264,19 @@
       "region": "japan",
       "detectedAt": "2026-12-23T23:29:16.555Z",
       "enriched": "2026-12-23T23:29:45.822Z",
-      "enrichV": 3
+      "enrichV": 3,
+      "aiSummary": [
+        "東証は12月24日、メディシノバ・インク（4875）の基準値段を90円に変更した。呼値の制限値幅は30円で、当日の成行注文を禁止した。",
+        "海外の主市場の直近値を円換算した額が、前日に設定した基準値段と大幅に乖離したため。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "[東証]メディシノバ・インク 株式（コード4875）の基準値段の変更について|2026-12-24",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
+      "aiSummarySources": [
+        "https://www.jpx.co.jp/news/1030/20261224-01.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-27T05:33:00.754Z"
     },
     {
       "agency": "金融庁",
