@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T00:51:40.657Z",
+  "generatedAt": "2026-12-28T02:22:16.513Z",
   "items": [
     {
       "agency": "日本銀行",
@@ -12,7 +12,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-28T00:52:16.942Z",
+      "aiSummaryAttemptedAt": "2026-12-28T02:22:57.715Z",
       "aiSummaryHttpStatus": 502
     },
     {
