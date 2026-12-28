@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-28T04:52:47.619Z",
+  "generatedAt": "2026-12-28T06:38:13.677Z",
   "items": [
+    {
+      "agency": "日本取引所グループ",
+      "title": "[JPX]CEO記者会見（2026年12月17日開催）要旨の掲載について",
+      "url": "https://www.jpx.co.jp/corporate/news/news-releases/0063/20261228-11.html",
+      "date": "2026-12-28",
+      "region": "japan",
+      "detectedAt": "2026-12-28T06:38:13.677Z",
+      "enriched": "2026-12-28T06:38:43.498Z",
+      "enrichV": 3,
+      "aiSummaryStatus": "failed",
+      "aiSummaryReason": "api-http-error",
+      "aiSummaryAttemptedAt": "2026-12-28T06:38:54.976Z",
+      "aiSummaryHttpStatus": 502
+    },
     {
       "agency": "日本公認会計士協会",
       "title": "【周知依頼】年末年始におけるサイバーセキュリティ対策の徹底について",
@@ -12,7 +26,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "pending",
       "aiSummaryReason": "body-unavailable",
-      "aiSummaryAttemptedAt": "2026-12-28T04:53:26.466Z"
+      "aiSummaryAttemptedAt": "2026-12-28T06:38:55.675Z"
     },
     {
       "agency": "日本公認会計士協会",
@@ -25,7 +39,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "pending",
       "aiSummaryReason": "body-unavailable",
-      "aiSummaryAttemptedAt": "2026-12-28T04:53:27.614Z"
+      "aiSummaryAttemptedAt": "2026-12-28T06:38:57.344Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -38,7 +52,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-28T04:53:28.844Z",
+      "aiSummaryAttemptedAt": "2026-12-28T06:38:58.934Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -52,7 +66,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-28T04:53:29.880Z",
+      "aiSummaryAttemptedAt": "2026-12-28T06:38:59.741Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -32866,6 +32880,12 @@
     ],
     "429M60000002007": [
       {
+        "title": "トークン化株式の主導権争い、最後に笑うのは誰だ？ NYSE 対 ナスダック「4つの見立て」｜渡辺創太",
+        "url": "https://news.yahoo.co.jp/articles/b40fbd0e4b9a90910e8d1be2203107e04f2f52d4",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "ビットコインETF、日本でも2028年に実現か──資産管理と商品設計の課題",
         "url": "https://news.yahoo.co.jp/articles/7a56835ff86132ed08b287b11018d861ea811947",
         "source": "Yahoo",
@@ -32892,18 +32912,18 @@
       {
         "title": "ブロックチェーンの耐量子対応、署名方式の移行だけでは不十分。金融庁研究会で有識者指摘",
         "url": "https://news.yahoo.co.jp/articles/1fd337f5bad299f47376d860d186c3147a172c96",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "暗号解読リスクに揺れるビットコイン。専門家4社が示す、2027年の価格予測（海外）",
-        "url": "https://news.yahoo.co.jp/articles/705e05e44397ceefddd6ac494ef66af718f132eb",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-16": [
       {
+        "title": "トークン化株式の主導権争い、最後に笑うのは誰だ？ NYSE 対 ナスダック「4つの見立て」｜渡辺創太",
+        "url": "https://news.yahoo.co.jp/articles/b40fbd0e4b9a90910e8d1be2203107e04f2f52d4",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "ビットコインETF、日本でも2028年に実現か──資産管理と商品設計の課題",
         "url": "https://news.yahoo.co.jp/articles/7a56835ff86132ed08b287b11018d861ea811947",
         "source": "Yahoo",
@@ -32930,12 +32950,6 @@
       {
         "title": "ブロックチェーンの耐量子対応、署名方式の移行だけでは不十分。金融庁研究会で有識者指摘",
         "url": "https://news.yahoo.co.jp/articles/1fd337f5bad299f47376d860d186c3147a172c96",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "暗号解読リスクに揺れるビットコイン。専門家4社が示す、2027年の価格予測（海外）",
-        "url": "https://news.yahoo.co.jp/articles/705e05e44397ceefddd6ac494ef66af718f132eb",
         "source": "Yahoo",
         "date": ""
       }
@@ -33058,6 +33072,12 @@
     ],
     "505M60000002048": [
       {
+        "title": "ステーブルコイン、米国では約3割が保有経験、日本は約4％──認知度にも大きな差",
+        "url": "https://news.yahoo.co.jp/articles/5e01ca23b15f3a358d3821c846240dfb020c68d2",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "中古建機3台、1300万円をステーブルコインで決済──SBIグループが実証、海外取引も視野に",
         "url": "https://news.yahoo.co.jp/articles/9b8a07cfcde848fa546cbfada79d2eb870b547fb",
         "source": "Yahoo",
@@ -33084,18 +33104,18 @@
       {
         "title": "残高325億円の円建てステーブルコインJPYSC、1月6日に外部ウォレットとの入出庫を解禁 SBIホールディングスなど5社は12月25日、国内初の信託型円建てステーブルコイン「JPYSC」を2027年1月6日からパブリックチェーン上で流通させ",
         "url": "https://news.yahoo.co.jp/articles/c35089ed887d092da4b14a807390604c0154ae13",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "SBI、ステーブルコインの流通開始 SBIホールディングス は25日、信託型の円建てステーブルコイン「JPYSC」のパブリックチェーン上での流通を開始すると発表した。対",
-        "url": "https://news.yahoo.co.jp/articles/94934fe32390efd82178e97b7c7c8a2ce9d8ddb1",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-17": [
       {
+        "title": "ステーブルコイン、米国では約3割が保有経験、日本は約4％──認知度にも大きな差",
+        "url": "https://news.yahoo.co.jp/articles/5e01ca23b15f3a358d3821c846240dfb020c68d2",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "中古建機3台、1300万円をステーブルコインで決済──SBIグループが実証、海外取引も視野に",
         "url": "https://news.yahoo.co.jp/articles/9b8a07cfcde848fa546cbfada79d2eb870b547fb",
         "source": "Yahoo",
@@ -33122,12 +33142,6 @@
       {
         "title": "残高325億円の円建てステーブルコインJPYSC、1月6日に外部ウォレットとの入出庫を解禁 SBIホールディングスなど5社は12月25日、国内初の信託型円建てステーブルコイン「JPYSC」を2027年1月6日からパブリックチェーン上で流通させ",
         "url": "https://news.yahoo.co.jp/articles/c35089ed887d092da4b14a807390604c0154ae13",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "SBI、ステーブルコインの流通開始 SBIホールディングス は25日、信託型の円建てステーブルコイン「JPYSC」のパブリックチェーン上での流通を開始すると発表した。対",
-        "url": "https://news.yahoo.co.jp/articles/94934fe32390efd82178e97b7c7c8a2ce9d8ddb1",
         "source": "Yahoo",
         "date": ""
       }
