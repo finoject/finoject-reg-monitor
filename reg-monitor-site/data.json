@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-28T02:22:16.513Z",
+  "generatedAt": "2026-12-28T03:15:36.270Z",
   "items": [
+    {
+      "agency": "日本取引所グループ",
+      "title": "[東証]グロース市場のさらなる発展に向けた今後の対応について",
+      "url": "https://www.jpx.co.jp/corporate/news/news-releases/1020/20261228-01.html",
+      "date": "2026-12-28",
+      "region": "japan",
+      "detectedAt": "2026-12-28T03:15:36.270Z",
+      "enriched": "2026-12-28T03:16:06.489Z",
+      "enrichV": 3,
+      "aiSummaryStatus": "failed",
+      "aiSummaryReason": "api-http-error",
+      "aiSummaryAttemptedAt": "2026-12-28T03:16:17.786Z",
+      "aiSummaryHttpStatus": 502
+    },
     {
       "agency": "日本銀行",
       "title": "金融政策決定会合における主な意見（12月17、18日開催分）",
@@ -12,7 +26,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-28T02:22:57.715Z",
+      "aiSummaryAttemptedAt": "2026-12-28T03:16:19.017Z",
       "aiSummaryHttpStatus": 502
     },
     {
