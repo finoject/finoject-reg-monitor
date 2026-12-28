@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-28T08:08:56.703Z",
+  "generatedAt": "2026-12-28T09:39:25.351Z",
   "items": [
+    {
+      "agency": "金融庁",
+      "title": "年末年始におけるサイバーセキュリティ対策の徹底の公表",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261228-2/20261228-2.html",
+      "date": "2026-12-28",
+      "region": "japan",
+      "detectedAt": "2026-12-28T09:39:25.351Z",
+      "enriched": "2026-12-28T09:39:58.728Z",
+      "enrichV": 3,
+      "aiSummaryStatus": "failed",
+      "aiSummaryReason": "api-http-error",
+      "aiSummaryAttemptedAt": "2026-12-28T09:40:09.122Z",
+      "aiSummaryHttpStatus": 502
+    },
     {
       "agency": "日本取引所グループ",
       "title": "[東証]新規上場の承認（グロース市場）：（株）スリーシェイク",
@@ -26,7 +40,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-28T08:09:39.746Z",
+      "aiSummaryAttemptedAt": "2026-12-28T09:40:10.160Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -40,7 +54,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-28T08:09:42.833Z",
+      "aiSummaryAttemptedAt": "2026-12-28T09:40:10.907Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -68,7 +82,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-28T08:09:44.859Z",
+      "aiSummaryAttemptedAt": "2026-12-28T09:40:11.820Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -82,7 +96,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-28T08:09:45.024Z",
+      "aiSummaryAttemptedAt": "2026-12-28T09:40:12.522Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -96,7 +110,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-28T08:09:47.336Z",
+      "aiSummaryAttemptedAt": "2026-12-28T09:40:14.465Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -110,7 +124,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-28T08:09:47.470Z",
+      "aiSummaryAttemptedAt": "2026-12-28T09:40:14.631Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -124,7 +138,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-28T08:09:47.865Z",
+      "aiSummaryAttemptedAt": "2026-12-28T09:40:14.972Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -138,7 +152,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-28T08:09:48.146Z",
+      "aiSummaryAttemptedAt": "2026-12-28T09:40:15.376Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -152,7 +166,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-28T08:09:46.733Z",
+      "aiSummaryAttemptedAt": "2026-12-28T09:40:14.006Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -166,7 +180,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "pending",
       "aiSummaryReason": "body-unavailable",
-      "aiSummaryAttemptedAt": "2026-12-28T08:09:49.177Z"
+      "aiSummaryAttemptedAt": "2026-12-28T09:40:16.208Z"
     },
     {
       "agency": "日本公認会計士協会",
@@ -179,7 +193,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "pending",
       "aiSummaryReason": "body-unavailable",
-      "aiSummaryAttemptedAt": "2026-12-28T08:09:51.659Z"
+      "aiSummaryAttemptedAt": "2026-12-28T09:40:18.406Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -192,7 +206,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-28T08:09:52.355Z",
+      "aiSummaryAttemptedAt": "2026-12-28T09:40:19.183Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -206,7 +220,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-28T08:09:53.109Z",
+      "aiSummaryAttemptedAt": "2026-12-28T09:40:19.823Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -220,7 +234,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-28T08:09:50.575Z",
+      "aiSummaryAttemptedAt": "2026-12-28T09:40:17.413Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -33020,6 +33034,12 @@
     ],
     "429M60000002007": [
       {
+        "title": "英金融グループが仮想通貨事業会社の買収で合意──野村傘下の企業を取得へ",
+        "url": "https://news.yahoo.co.jp/articles/d462d3d2f3d0e706fb76499f3b07334deba1c1c6",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "トークン化株式の主導権争い、最後に笑うのは誰だ？ NYSE 対 ナスダック「4つの見立て」｜渡辺創太",
         "url": "https://news.yahoo.co.jp/articles/b40fbd0e4b9a90910e8d1be2203107e04f2f52d4",
         "source": "Yahoo",
@@ -33046,18 +33066,18 @@
       {
         "title": "暗号資産ETF、国内上場なら数千億円の流入も──コインチェック蓮尾氏らが課題を議論【NIKKEI・NADAデジタルアセットカンファレンス2026】",
         "url": "https://news.yahoo.co.jp/articles/00d7c8a5f3aad838391d17b008c1af2911f902e1",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ブロックチェーンの耐量子対応、署名方式の移行だけでは不十分。金融庁研究会で有識者指摘",
-        "url": "https://news.yahoo.co.jp/articles/1fd337f5bad299f47376d860d186c3147a172c96",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-16": [
       {
+        "title": "英金融グループが仮想通貨事業会社の買収で合意──野村傘下の企業を取得へ",
+        "url": "https://news.yahoo.co.jp/articles/d462d3d2f3d0e706fb76499f3b07334deba1c1c6",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "トークン化株式の主導権争い、最後に笑うのは誰だ？ NYSE 対 ナスダック「4つの見立て」｜渡辺創太",
         "url": "https://news.yahoo.co.jp/articles/b40fbd0e4b9a90910e8d1be2203107e04f2f52d4",
         "source": "Yahoo",
@@ -33084,12 +33104,6 @@
       {
         "title": "暗号資産ETF、国内上場なら数千億円の流入も──コインチェック蓮尾氏らが課題を議論【NIKKEI・NADAデジタルアセットカンファレンス2026】",
         "url": "https://news.yahoo.co.jp/articles/00d7c8a5f3aad838391d17b008c1af2911f902e1",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ブロックチェーンの耐量子対応、署名方式の移行だけでは不十分。金融庁研究会で有識者指摘",
-        "url": "https://news.yahoo.co.jp/articles/1fd337f5bad299f47376d860d186c3147a172c96",
         "source": "Yahoo",
         "date": ""
       }
