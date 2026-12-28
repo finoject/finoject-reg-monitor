@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-27T23:14:03.590Z",
+  "generatedAt": "2026-12-28T00:51:40.657Z",
   "items": [
+    {
+      "agency": "日本銀行",
+      "title": "金融政策決定会合における主な意見（12月17、18日開催分）",
+      "url": "https://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "date": "2026-12-28",
+      "region": "japan",
+      "detectedAt": "2026-12-28T00:51:40.657Z",
+      "enriched": "2026-12-28T00:52:08.106Z",
+      "enrichV": 3,
+      "aiSummaryStatus": "failed",
+      "aiSummaryReason": "api-http-error",
+      "aiSummaryAttemptedAt": "2026-12-28T00:52:16.942Z",
+      "aiSummaryHttpStatus": 502
+    },
     {
       "agency": "金融庁",
       "title": "「経営者保証に関するガイドライン」等の活用実績（令和８年４月～令和８年９月末）の公表",
@@ -32812,6 +32826,12 @@
     ],
     "429M60000002007": [
       {
+        "title": "ビットコインETF、日本でも2028年に実現か──資産管理と商品設計の課題",
+        "url": "https://news.yahoo.co.jp/articles/7a56835ff86132ed08b287b11018d861ea811947",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "1円同士を交換する市場は育つか、来年1月から外部でも流通──円ステーブルコインのJPYCとJPYSC",
         "url": "https://news.yahoo.co.jp/articles/666ba25414cb1d5666980b2774fcda0f594180cf",
         "source": "Yahoo",
@@ -32838,18 +32858,18 @@
       {
         "title": "暗号解読リスクに揺れるビットコイン。専門家4社が示す、2027年の価格予測（海外）",
         "url": "https://news.yahoo.co.jp/articles/705e05e44397ceefddd6ac494ef66af718f132eb",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ビットコイン、Anthropicレビューで急騰後もみ合い 米中休戦で安堵【楽天ウォレットDaily Report】",
-        "url": "https://news.yahoo.co.jp/articles/f354bbb0696d9573a60595e66f812e2911b80de3",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-16": [
       {
+        "title": "ビットコインETF、日本でも2028年に実現か──資産管理と商品設計の課題",
+        "url": "https://news.yahoo.co.jp/articles/7a56835ff86132ed08b287b11018d861ea811947",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "1円同士を交換する市場は育つか、来年1月から外部でも流通──円ステーブルコインのJPYCとJPYSC",
         "url": "https://news.yahoo.co.jp/articles/666ba25414cb1d5666980b2774fcda0f594180cf",
         "source": "Yahoo",
@@ -32876,12 +32896,6 @@
       {
         "title": "暗号解読リスクに揺れるビットコイン。専門家4社が示す、2027年の価格予測（海外）",
         "url": "https://news.yahoo.co.jp/articles/705e05e44397ceefddd6ac494ef66af718f132eb",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ビットコイン、Anthropicレビューで急騰後もみ合い 米中休戦で安堵【楽天ウォレットDaily Report】",
-        "url": "https://news.yahoo.co.jp/articles/f354bbb0696d9573a60595e66f812e2911b80de3",
         "source": "Yahoo",
         "date": ""
       }
