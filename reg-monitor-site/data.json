@@ -1,6 +1,48 @@
 {
-  "generatedAt": "2026-12-29T06:35:29.983Z",
+  "generatedAt": "2026-12-29T08:06:39.807Z",
   "items": [
+    {
+      "agency": "日本取引所グループ",
+      "title": "[東証]制限値幅の拡大：2銘柄",
+      "url": "https://www.jpx.co.jp/news/1030/20261229-01.html",
+      "date": "2026-12-29",
+      "region": "japan",
+      "detectedAt": "2026-12-29T08:06:39.807Z",
+      "enriched": "2026-12-29T08:07:04.903Z",
+      "enrichV": 3,
+      "aiSummaryStatus": "failed",
+      "aiSummaryReason": "api-http-error",
+      "aiSummaryAttemptedAt": "2026-12-29T08:07:15.838Z",
+      "aiSummaryHttpStatus": 502
+    },
+    {
+      "agency": "日本取引所グループ",
+      "title": "[東証]大和証券株式会社がETFのマーケットメイカーとして新規参加",
+      "url": "https://www.jpx.co.jp/corporate/news/news-releases/1030/20261229-01.html",
+      "date": "2026-12-29",
+      "region": "japan",
+      "detectedAt": "2026-12-29T08:06:39.807Z",
+      "enriched": "2026-12-29T08:07:04.903Z",
+      "enrichV": 3,
+      "aiSummaryStatus": "failed",
+      "aiSummaryReason": "api-http-error",
+      "aiSummaryAttemptedAt": "2026-12-29T08:07:16.337Z",
+      "aiSummaryHttpStatus": 502
+    },
+    {
+      "agency": "日本取引所グループ",
+      "title": "[東証]見学予約登録サイトにおける不正アクセスについて",
+      "url": "https://www.jpx.co.jp/corporate/news/news-releases/0060/20261229-01.html",
+      "date": "2026-12-29",
+      "region": "japan",
+      "detectedAt": "2026-12-29T08:06:39.807Z",
+      "enriched": "2026-12-29T08:07:04.903Z",
+      "enrichV": 3,
+      "aiSummaryStatus": "failed",
+      "aiSummaryReason": "api-http-error",
+      "aiSummaryAttemptedAt": "2026-12-29T08:07:17.053Z",
+      "aiSummaryHttpStatus": 502
+    },
     {
       "agency": "日本銀行",
       "title": "貸出約定平均金利（11月）",
@@ -12,7 +54,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T06:36:12.030Z",
+      "aiSummaryAttemptedAt": "2026-12-29T08:07:17.475Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -26,7 +68,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T06:36:12.656Z",
+      "aiSummaryAttemptedAt": "2026-12-29T08:07:17.944Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -40,7 +82,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T06:36:13.697Z",
+      "aiSummaryAttemptedAt": "2026-12-29T08:07:18.590Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -68,7 +110,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T06:36:14.796Z",
+      "aiSummaryAttemptedAt": "2026-12-29T08:07:19.463Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -82,7 +124,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T06:36:15.924Z",
+      "aiSummaryAttemptedAt": "2026-12-29T08:07:19.996Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -110,7 +152,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T06:36:18.604Z",
+      "aiSummaryAttemptedAt": "2026-12-29T08:07:20.746Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -124,7 +166,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T06:36:19.789Z",
+      "aiSummaryAttemptedAt": "2026-12-29T08:07:21.243Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -138,7 +180,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T06:36:21.851Z",
+      "aiSummaryAttemptedAt": "2026-12-29T08:07:22.071Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -152,7 +194,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T06:36:22.025Z",
+      "aiSummaryAttemptedAt": "2026-12-29T08:07:22.256Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -166,7 +208,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T06:36:22.433Z",
+      "aiSummaryAttemptedAt": "2026-12-29T08:07:22.778Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -180,7 +222,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T06:36:22.901Z",
+      "aiSummaryAttemptedAt": "2026-12-29T08:07:23.170Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -194,7 +236,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T06:36:21.353Z",
+      "aiSummaryAttemptedAt": "2026-12-29T08:07:21.667Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -208,7 +250,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "pending",
       "aiSummaryReason": "body-unavailable",
-      "aiSummaryAttemptedAt": "2026-12-29T06:36:23.688Z"
+      "aiSummaryAttemptedAt": "2026-12-29T08:07:23.787Z"
     },
     {
       "agency": "日本公認会計士協会",
@@ -221,7 +263,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "pending",
       "aiSummaryReason": "body-unavailable",
-      "aiSummaryAttemptedAt": "2026-12-29T06:36:26.397Z"
+      "aiSummaryAttemptedAt": "2026-12-29T08:07:24.620Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -234,7 +276,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T06:36:27.184Z",
+      "aiSummaryAttemptedAt": "2026-12-29T08:07:24.740Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -248,7 +290,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T06:36:28.004Z",
+      "aiSummaryAttemptedAt": "2026-12-29T08:07:25.519Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -262,7 +304,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T06:36:25.353Z",
+      "aiSummaryAttemptedAt": "2026-12-29T08:07:24.235Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -32473,6 +32515,12 @@
     "318AC0000000043": [],
     "fsa-privacy": [
       {
+        "title": "大林組、委託先の開発サーバから発注者氏名・施工場所住所が漏えい 2013年頃の情報も",
+        "url": "https://news.yahoo.co.jp/articles/f04b60af1eab8246750e82b9d1d8ddf500f5d29e",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "【独自】サムスン電子も被害、半導体協力会社のハッキングで個人情報１６２５件流出",
         "url": "https://news.yahoo.co.jp/articles/dc14d85d9223caca7c5f7e3359cd96715b428b25",
         "source": "Yahoo",
@@ -32499,18 +32547,18 @@
       {
         "title": "0:44青森県 個人情報記載の書類を紛失 対象者に謝罪",
         "url": "https://news.yahoo.co.jp/articles/f68422f5d2d161f99eaf0667e0f8797b6d8cc79d",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "失効した運転免許証の不正流用 静岡県警では本部に加え一部の署でも流用 警察庁長官「保有個人情報の活用に制限なし",
-        "url": "https://news.yahoo.co.jp/articles/c6122d2f4bf7ef65f9abf20604d6dea54254f4d5",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "415AC0000000057": [
       {
+        "title": "大林組、委託先の開発サーバから発注者氏名・施工場所住所が漏えい 2013年頃の情報も",
+        "url": "https://news.yahoo.co.jp/articles/f04b60af1eab8246750e82b9d1d8ddf500f5d29e",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "【独自】サムスン電子も被害、半導体協力会社のハッキングで個人情報１６２５件流出",
         "url": "https://news.yahoo.co.jp/articles/dc14d85d9223caca7c5f7e3359cd96715b428b25",
         "source": "Yahoo",
@@ -32537,18 +32585,18 @@
       {
         "title": "0:44青森県 個人情報記載の書類を紛失 対象者に謝罪",
         "url": "https://news.yahoo.co.jp/articles/f68422f5d2d161f99eaf0667e0f8797b6d8cc79d",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "失効した運転免許証の不正流用 静岡県警では本部に加え一部の署でも流用 警察庁長官「保有個人情報の活用に制限なし",
-        "url": "https://news.yahoo.co.jp/articles/c6122d2f4bf7ef65f9abf20604d6dea54254f4d5",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "415CO0000000507": [
       {
+        "title": "大林組、委託先の開発サーバから発注者氏名・施工場所住所が漏えい 2013年頃の情報も",
+        "url": "https://news.yahoo.co.jp/articles/f04b60af1eab8246750e82b9d1d8ddf500f5d29e",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "【独自】サムスン電子も被害、半導体協力会社のハッキングで個人情報１６２５件流出",
         "url": "https://news.yahoo.co.jp/articles/dc14d85d9223caca7c5f7e3359cd96715b428b25",
         "source": "Yahoo",
@@ -32575,18 +32623,18 @@
       {
         "title": "0:44青森県 個人情報記載の書類を紛失 対象者に謝罪",
         "url": "https://news.yahoo.co.jp/articles/f68422f5d2d161f99eaf0667e0f8797b6d8cc79d",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "失効した運転免許証の不正流用 静岡県警では本部に加え一部の署でも流用 警察庁長官「保有個人情報の活用に制限なし",
-        "url": "https://news.yahoo.co.jp/articles/c6122d2f4bf7ef65f9abf20604d6dea54254f4d5",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "428M60020000003": [
       {
+        "title": "大林組、委託先の開発サーバから発注者氏名・施工場所住所が漏えい 2013年頃の情報も",
+        "url": "https://news.yahoo.co.jp/articles/f04b60af1eab8246750e82b9d1d8ddf500f5d29e",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "【独自】サムスン電子も被害、半導体協力会社のハッキングで個人情報１６２５件流出",
         "url": "https://news.yahoo.co.jp/articles/dc14d85d9223caca7c5f7e3359cd96715b428b25",
         "source": "Yahoo",
@@ -32613,12 +32661,6 @@
       {
         "title": "0:44青森県 個人情報記載の書類を紛失 対象者に謝罪",
         "url": "https://news.yahoo.co.jp/articles/f68422f5d2d161f99eaf0667e0f8797b6d8cc79d",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "失効した運転免許証の不正流用 静岡県警では本部に加え一部の署でも流用 警察庁長官「保有個人情報の活用に制限なし",
-        "url": "https://news.yahoo.co.jp/articles/c6122d2f4bf7ef65f9abf20604d6dea54254f4d5",
         "source": "Yahoo",
         "date": ""
       }
