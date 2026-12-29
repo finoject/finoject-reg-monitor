@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:33:10.020Z",
+  "generatedAt": "2026-12-29T02:03:38.245Z",
   "items": [
     {
       "agency": "日本銀行",
@@ -12,7 +12,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T00:33:51.342Z",
+      "aiSummaryAttemptedAt": "2026-12-29T02:04:18.610Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -26,7 +26,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T00:33:52.364Z",
+      "aiSummaryAttemptedAt": "2026-12-29T02:04:19.286Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -40,7 +40,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T00:33:52.566Z",
+      "aiSummaryAttemptedAt": "2026-12-29T02:04:20.358Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -68,7 +68,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T00:33:53.488Z",
+      "aiSummaryAttemptedAt": "2026-12-29T02:04:21.297Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -82,7 +82,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T00:33:54.184Z",
+      "aiSummaryAttemptedAt": "2026-12-29T02:04:21.865Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -110,7 +110,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T00:33:55.234Z",
+      "aiSummaryAttemptedAt": "2026-12-29T02:04:22.839Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -124,7 +124,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T00:33:55.886Z",
+      "aiSummaryAttemptedAt": "2026-12-29T02:04:23.393Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -138,7 +138,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T00:33:56.916Z",
+      "aiSummaryAttemptedAt": "2026-12-29T02:04:24.532Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -152,7 +152,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T00:33:57.099Z",
+      "aiSummaryAttemptedAt": "2026-12-29T02:04:24.694Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -166,7 +166,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T00:33:57.532Z",
+      "aiSummaryAttemptedAt": "2026-12-29T02:04:25.098Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -180,7 +180,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T00:33:58.044Z",
+      "aiSummaryAttemptedAt": "2026-12-29T02:04:25.510Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -194,7 +194,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T00:33:56.397Z",
+      "aiSummaryAttemptedAt": "2026-12-29T02:04:24.035Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -208,7 +208,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "pending",
       "aiSummaryReason": "body-unavailable",
-      "aiSummaryAttemptedAt": "2026-12-29T00:33:58.908Z"
+      "aiSummaryAttemptedAt": "2026-12-29T02:04:26.590Z"
     },
     {
       "agency": "日本公認会計士協会",
@@ -221,7 +221,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "pending",
       "aiSummaryReason": "body-unavailable",
-      "aiSummaryAttemptedAt": "2026-12-29T00:34:00.694Z"
+      "aiSummaryAttemptedAt": "2026-12-29T02:04:28.722Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -234,7 +234,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T00:34:01.444Z",
+      "aiSummaryAttemptedAt": "2026-12-29T02:04:29.636Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -248,7 +248,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T00:34:02.802Z",
+      "aiSummaryAttemptedAt": "2026-12-29T02:04:30.347Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -262,7 +262,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-29T00:34:00.071Z",
+      "aiSummaryAttemptedAt": "2026-12-29T02:04:28.219Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -32432,6 +32432,12 @@
     ],
     "fsa-cyber": [
       {
+        "title": "年末年始、サイバー攻撃対策でサービス停止相次ぐ 政府も「不要不急のシステム」の一時停止を提案",
+        "url": "https://news.yahoo.co.jp/articles/d94295641e31d8c7502e60b306eb433aba2cc869",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "金融庁AIサイバー対策の「7つの重点領域」、金融機関がまず着手すべきこと 金融庁が2026年12月15日に公表した「AI時代における金融機関等のサイバーセキュリティ対策の高度化」レポートは、中長期的な高度化に向けた7つの",
         "url": "https://news.yahoo.co.jp/articles/8a0d10022c6ff84228c7c3ab0e739cc2559ea5e7",
         "source": "Yahoo",
@@ -32458,12 +32464,6 @@
       {
         "title": "3:39身代金約80億円の要求も 上場企業の個人情報漏えい延べ3.5億件 2026年は情報セキュリティの転換点になるか",
         "url": "https://news.yahoo.co.jp/articles/d0ce191721a011e16564728f8357e93c94a20b73",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "「AIの悪用が広がるほど儲かる株」は本当か？ サイバー株急騰の裏で専門家が教える“テーマ株の降り方”(藤村哲也 投資助言業)",
-        "url": "https://news.yahoo.co.jp/articles/217344576424351268dc51314ae1f2b0ecf9cfa3",
         "source": "Yahoo",
         "date": ""
       }
