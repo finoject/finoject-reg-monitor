@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-30T07:15:05.477Z",
+  "generatedAt": "2026-12-30T08:46:13.597Z",
   "items": [
+    {
+      "agency": "日本取引所グループ",
+      "title": "[OSE,TOCOM]デリバティブの祝日取引の非実施について（2026年12月31日）",
+      "url": "https://www.jpx.co.jp/news/2040/20261230-01.html",
+      "date": "2026-12-30",
+      "region": "japan",
+      "detectedAt": "2026-12-30T08:46:13.597Z",
+      "enriched": "2026-12-30T08:46:39.094Z",
+      "enrichV": 3,
+      "aiSummaryStatus": "failed",
+      "aiSummaryReason": "api-http-error",
+      "aiSummaryAttemptedAt": "2026-12-30T08:46:50.210Z",
+      "aiSummaryHttpStatus": 502
+    },
     {
       "agency": "日本証券業協会",
       "title": "「株主コミュニティの統計情報・取扱状況」を更新しました。",
@@ -12,7 +26,7 @@
       "enriched": "2026-12-30T07:15:35.139Z",
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T07:15:48.132Z",
+      "aiSummaryAttemptedAt": "2026-12-30T08:46:53.467Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -26,7 +40,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T07:15:50.695Z",
+      "aiSummaryAttemptedAt": "2026-12-30T08:46:54.856Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -40,7 +54,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T07:15:51.098Z",
+      "aiSummaryAttemptedAt": "2026-12-30T08:46:55.121Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -54,7 +68,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T07:15:51.391Z",
+      "aiSummaryAttemptedAt": "2026-12-30T08:46:55.530Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -68,7 +82,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T07:15:53.202Z",
+      "aiSummaryAttemptedAt": "2026-12-30T08:46:56.168Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -82,7 +96,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T07:15:54.757Z",
+      "aiSummaryAttemptedAt": "2026-12-30T08:46:58.650Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -96,7 +110,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T07:15:55.234Z",
+      "aiSummaryAttemptedAt": "2026-12-30T08:46:59.052Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -110,7 +124,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T07:15:55.622Z",
+      "aiSummaryAttemptedAt": "2026-12-30T08:46:59.538Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -124,7 +138,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T07:15:56.278Z",
+      "aiSummaryAttemptedAt": "2026-12-30T08:47:00.207Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -138,7 +152,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T07:15:56.629Z",
+      "aiSummaryAttemptedAt": "2026-12-30T08:47:00.591Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -264,7 +278,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T05:30:38.552Z",
+      "aiSummaryAttemptedAt": "2026-12-30T08:46:50.940Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -278,7 +292,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T05:30:38.730Z",
+      "aiSummaryAttemptedAt": "2026-12-30T08:46:51.145Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -292,7 +306,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T05:30:39.130Z",
+      "aiSummaryAttemptedAt": "2026-12-30T08:46:51.616Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -306,7 +320,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T05:30:39.571Z",
+      "aiSummaryAttemptedAt": "2026-12-30T08:46:51.975Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -334,7 +348,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "pending",
       "aiSummaryReason": "body-unavailable",
-      "aiSummaryAttemptedAt": "2026-12-30T05:30:40.255Z"
+      "aiSummaryAttemptedAt": "2026-12-30T08:46:52.611Z"
     },
     {
       "agency": "日本公認会計士協会",
@@ -347,7 +361,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "pending",
       "aiSummaryReason": "body-unavailable",
-      "aiSummaryAttemptedAt": "2026-12-30T07:15:51.744Z"
+      "aiSummaryAttemptedAt": "2026-12-30T08:46:56.047Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -360,7 +374,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T07:15:53.588Z",
+      "aiSummaryAttemptedAt": "2026-12-30T08:46:56.597Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -374,7 +388,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T07:15:54.349Z",
+      "aiSummaryAttemptedAt": "2026-12-30T08:46:57.410Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -388,7 +402,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T05:30:40.705Z",
+      "aiSummaryAttemptedAt": "2026-12-30T08:46:53.052Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -33763,12 +33777,6 @@
         "date": ""
       },
       {
-        "title": "株主提案 要件厳格化へ 会社法見直し案を取りまとめ 法制審部会",
-        "url": "https://news.yahoo.co.jp/articles/f4fc6b1e8bc8a31c1cc88db044e12d6825bc1836",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "株主提案に高い壁、時価総額1兆円なら100億円必要 会社法改正案 法制審議会（法相の諮問機関）の会社法制部会は23日、会社法改正の要綱案をまとめた。株主総会で議案を提出できる要件を「議決権の1％以上」に一本化し、",
         "url": "https://news.yahoo.co.jp/articles/315e3673e090a449181592bd922d414d18b06e6d",
         "source": "Yahoo",
@@ -33777,6 +33785,12 @@
       {
         "title": "実質株主の情報要求可能に 会社法見直し要綱案取りまとめ 会社法の見直しを議論する法制審議会（法相の諮問機関）部会は23日、株主名簿に記載がないのに議決権の行使や投資判断で実質的な権限を持つ「実質株主」の",
         "url": "https://news.yahoo.co.jp/articles/31df8ef478d2a61c4056a59f3a148501b3ebe473",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "【図解】株主提案、議決権「1％以上」に＝300個要件廃止、乱用防ぐ―会社法改正、法制審部会が要綱案 法制審議会（法相の諮問機関）の会社法制部会は23日、株主提案の要件厳格化などを柱とする要綱案をまとめた。時事通信政治12/23(水) 15:52",
+        "url": "https://news.yahoo.co.jp/articles/fb7166dbe3213c0905ac31821ad13d4a4fe9e398",
         "source": "Yahoo",
         "date": ""
       }
@@ -33801,12 +33815,6 @@
         "date": ""
       },
       {
-        "title": "株主提案 要件厳格化へ 会社法見直し案を取りまとめ 法制審部会",
-        "url": "https://news.yahoo.co.jp/articles/f4fc6b1e8bc8a31c1cc88db044e12d6825bc1836",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "株主提案に高い壁、時価総額1兆円なら100億円必要 会社法改正案 法制審議会（法相の諮問機関）の会社法制部会は23日、会社法改正の要綱案をまとめた。株主総会で議案を提出できる要件を「議決権の1％以上」に一本化し、",
         "url": "https://news.yahoo.co.jp/articles/315e3673e090a449181592bd922d414d18b06e6d",
         "source": "Yahoo",
@@ -33815,6 +33823,12 @@
       {
         "title": "実質株主の情報要求可能に 会社法見直し要綱案取りまとめ 会社法の見直しを議論する法制審議会（法相の諮問機関）部会は23日、株主名簿に記載がないのに議決権の行使や投資判断で実質的な権限を持つ「実質株主」の",
         "url": "https://news.yahoo.co.jp/articles/31df8ef478d2a61c4056a59f3a148501b3ebe473",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "【図解】株主提案、議決権「1％以上」に＝300個要件廃止、乱用防ぐ―会社法改正、法制審部会が要綱案 法制審議会（法相の諮問機関）の会社法制部会は23日、株主提案の要件厳格化などを柱とする要綱案をまとめた。時事通信政治12/23(水) 15:52",
+        "url": "https://news.yahoo.co.jp/articles/fb7166dbe3213c0905ac31821ad13d4a4fe9e398",
         "source": "Yahoo",
         "date": ""
       }
@@ -33839,12 +33853,6 @@
         "date": ""
       },
       {
-        "title": "株主提案 要件厳格化へ 会社法見直し案を取りまとめ 法制審部会",
-        "url": "https://news.yahoo.co.jp/articles/f4fc6b1e8bc8a31c1cc88db044e12d6825bc1836",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "株主提案に高い壁、時価総額1兆円なら100億円必要 会社法改正案 法制審議会（法相の諮問機関）の会社法制部会は23日、会社法改正の要綱案をまとめた。株主総会で議案を提出できる要件を「議決権の1％以上」に一本化し、",
         "url": "https://news.yahoo.co.jp/articles/315e3673e090a449181592bd922d414d18b06e6d",
         "source": "Yahoo",
@@ -33853,6 +33861,12 @@
       {
         "title": "実質株主の情報要求可能に 会社法見直し要綱案取りまとめ 会社法の見直しを議論する法制審議会（法相の諮問機関）部会は23日、株主名簿に記載がないのに議決権の行使や投資判断で実質的な権限を持つ「実質株主」の",
         "url": "https://news.yahoo.co.jp/articles/31df8ef478d2a61c4056a59f3a148501b3ebe473",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "【図解】株主提案、議決権「1％以上」に＝300個要件廃止、乱用防ぐ―会社法改正、法制審部会が要綱案 法制審議会（法相の諮問機関）の会社法制部会は23日、株主提案の要件厳格化などを柱とする要綱案をまとめた。時事通信政治12/23(水) 15:52",
+        "url": "https://news.yahoo.co.jp/articles/fb7166dbe3213c0905ac31821ad13d4a4fe9e398",
         "source": "Yahoo",
         "date": ""
       }
@@ -33877,12 +33891,6 @@
         "date": ""
       },
       {
-        "title": "株主提案 要件厳格化へ 会社法見直し案を取りまとめ 法制審部会",
-        "url": "https://news.yahoo.co.jp/articles/f4fc6b1e8bc8a31c1cc88db044e12d6825bc1836",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "株主提案に高い壁、時価総額1兆円なら100億円必要 会社法改正案 法制審議会（法相の諮問機関）の会社法制部会は23日、会社法改正の要綱案をまとめた。株主総会で議案を提出できる要件を「議決権の1％以上」に一本化し、",
         "url": "https://news.yahoo.co.jp/articles/315e3673e090a449181592bd922d414d18b06e6d",
         "source": "Yahoo",
@@ -33891,6 +33899,12 @@
       {
         "title": "実質株主の情報要求可能に 会社法見直し要綱案取りまとめ 会社法の見直しを議論する法制審議会（法相の諮問機関）部会は23日、株主名簿に記載がないのに議決権の行使や投資判断で実質的な権限を持つ「実質株主」の",
         "url": "https://news.yahoo.co.jp/articles/31df8ef478d2a61c4056a59f3a148501b3ebe473",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "【図解】株主提案、議決権「1％以上」に＝300個要件廃止、乱用防ぐ―会社法改正、法制審部会が要綱案 法制審議会（法相の諮問機関）の会社法制部会は23日、株主提案の要件厳格化などを柱とする要綱案をまとめた。時事通信政治12/23(水) 15:52",
+        "url": "https://news.yahoo.co.jp/articles/fb7166dbe3213c0905ac31821ad13d4a4fe9e398",
         "source": "Yahoo",
         "date": ""
       }
@@ -33915,12 +33929,6 @@
         "date": ""
       },
       {
-        "title": "株主提案 要件厳格化へ 会社法見直し案を取りまとめ 法制審部会",
-        "url": "https://news.yahoo.co.jp/articles/f4fc6b1e8bc8a31c1cc88db044e12d6825bc1836",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "株主提案に高い壁、時価総額1兆円なら100億円必要 会社法改正案 法制審議会（法相の諮問機関）の会社法制部会は23日、会社法改正の要綱案をまとめた。株主総会で議案を提出できる要件を「議決権の1％以上」に一本化し、",
         "url": "https://news.yahoo.co.jp/articles/315e3673e090a449181592bd922d414d18b06e6d",
         "source": "Yahoo",
@@ -33929,6 +33937,12 @@
       {
         "title": "実質株主の情報要求可能に 会社法見直し要綱案取りまとめ 会社法の見直しを議論する法制審議会（法相の諮問機関）部会は23日、株主名簿に記載がないのに議決権の行使や投資判断で実質的な権限を持つ「実質株主」の",
         "url": "https://news.yahoo.co.jp/articles/31df8ef478d2a61c4056a59f3a148501b3ebe473",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "【図解】株主提案、議決権「1％以上」に＝300個要件廃止、乱用防ぐ―会社法改正、法制審部会が要綱案 法制審議会（法相の諮問機関）の会社法制部会は23日、株主提案の要件厳格化などを柱とする要綱案をまとめた。時事通信政治12/23(水) 15:52",
+        "url": "https://news.yahoo.co.jp/articles/fb7166dbe3213c0905ac31821ad13d4a4fe9e398",
         "source": "Yahoo",
         "date": ""
       }
