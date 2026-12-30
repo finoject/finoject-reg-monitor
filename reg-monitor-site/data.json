@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-30T09:50:56.908Z",
+  "generatedAt": "2026-12-30T11:31:40.977Z",
   "items": [
+    {
+      "agency": "日本取引所グループ",
+      "title": "[JPX,東証,OSE,TOCOM]2026年（年間）及び12月の売買状況について",
+      "url": "https://www.jpx.co.jp/corporate/news/news-releases/0063/20261230-11.html",
+      "date": "2026-12-30",
+      "region": "japan",
+      "detectedAt": "2026-12-30T11:31:40.977Z",
+      "enriched": "2026-12-30T11:32:10.984Z",
+      "enrichV": 3,
+      "aiSummaryStatus": "failed",
+      "aiSummaryReason": "api-http-error",
+      "aiSummaryAttemptedAt": "2026-12-30T11:32:22.703Z",
+      "aiSummaryHttpStatus": 502
+    },
     {
       "agency": "日本取引所グループ",
       "title": "[東証]監理銘柄（審査中）の指定：（株）ＷＩＺＥ",
@@ -12,7 +26,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T09:51:34.821Z",
+      "aiSummaryAttemptedAt": "2026-12-30T11:32:29.342Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -26,7 +40,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T09:51:39.769Z",
+      "aiSummaryAttemptedAt": "2026-12-30T11:32:35.439Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -96,7 +110,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T08:46:56.168Z",
+      "aiSummaryAttemptedAt": "2026-12-30T11:32:25.023Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -110,7 +124,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T08:46:58.650Z",
+      "aiSummaryAttemptedAt": "2026-12-30T11:32:26.695Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -124,7 +138,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T08:46:59.052Z",
+      "aiSummaryAttemptedAt": "2026-12-30T11:32:27.185Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -138,7 +152,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T08:46:59.538Z",
+      "aiSummaryAttemptedAt": "2026-12-30T11:32:27.570Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -152,7 +166,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T08:47:00.207Z",
+      "aiSummaryAttemptedAt": "2026-12-30T11:32:28.447Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -166,7 +180,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T08:47:00.591Z",
+      "aiSummaryAttemptedAt": "2026-12-30T11:32:28.823Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -180,7 +194,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T09:51:35.421Z",
+      "aiSummaryAttemptedAt": "2026-12-30T11:32:29.723Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -194,7 +208,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T09:51:36.273Z",
+      "aiSummaryAttemptedAt": "2026-12-30T11:32:30.754Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -222,7 +236,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T09:51:37.129Z",
+      "aiSummaryAttemptedAt": "2026-12-30T11:32:31.747Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -236,7 +250,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T09:51:37.563Z",
+      "aiSummaryAttemptedAt": "2026-12-30T11:32:32.572Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -264,7 +278,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T09:51:38.279Z",
+      "aiSummaryAttemptedAt": "2026-12-30T11:32:33.618Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -278,7 +292,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T09:51:38.922Z",
+      "aiSummaryAttemptedAt": "2026-12-30T11:32:34.286Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -292,7 +306,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T09:51:40.146Z",
+      "aiSummaryAttemptedAt": "2026-12-30T11:32:35.807Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -306,7 +320,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T09:51:40.321Z",
+      "aiSummaryAttemptedAt": "2026-12-30T11:32:35.981Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -348,7 +362,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T09:51:39.328Z",
+      "aiSummaryAttemptedAt": "2026-12-30T11:32:34.968Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -388,7 +402,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T08:46:56.597Z",
+      "aiSummaryAttemptedAt": "2026-12-30T11:32:25.400Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -402,7 +416,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T08:46:57.410Z",
+      "aiSummaryAttemptedAt": "2026-12-30T11:32:26.188Z",
       "aiSummaryHttpStatus": 502
     },
     {
