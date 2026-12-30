@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T02:13:25.481Z",
+  "generatedAt": "2026-12-30T03:58:52.301Z",
   "items": [
     {
       "agency": "日本銀行",
@@ -12,7 +12,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T02:14:04.270Z",
+      "aiSummaryAttemptedAt": "2026-12-30T03:59:34.196Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -26,7 +26,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T02:14:05.158Z",
+      "aiSummaryAttemptedAt": "2026-12-30T03:59:34.764Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -40,7 +40,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T02:14:05.780Z",
+      "aiSummaryAttemptedAt": "2026-12-30T03:59:35.361Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -54,7 +54,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T02:14:06.640Z",
+      "aiSummaryAttemptedAt": "2026-12-30T03:59:36.165Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -68,7 +68,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T02:14:07.075Z",
+      "aiSummaryAttemptedAt": "2026-12-30T03:59:36.577Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -82,7 +82,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T02:14:07.811Z",
+      "aiSummaryAttemptedAt": "2026-12-30T03:59:37.183Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -96,7 +96,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T02:14:08.559Z",
+      "aiSummaryAttemptedAt": "2026-12-30T03:59:38.191Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -124,7 +124,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T02:14:09.591Z",
+      "aiSummaryAttemptedAt": "2026-12-30T03:59:39.215Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -138,7 +138,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T02:14:10.517Z",
+      "aiSummaryAttemptedAt": "2026-12-30T03:59:39.870Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -166,7 +166,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T02:14:11.859Z",
+      "aiSummaryAttemptedAt": "2026-12-30T03:59:41.008Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -180,7 +180,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T02:14:12.747Z",
+      "aiSummaryAttemptedAt": "2026-12-30T03:59:41.837Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -194,7 +194,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T02:14:14.075Z",
+      "aiSummaryAttemptedAt": "2026-12-30T03:59:42.968Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -208,7 +208,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T02:14:14.288Z",
+      "aiSummaryAttemptedAt": "2026-12-30T03:59:43.167Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -222,7 +222,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T02:14:14.710Z",
+      "aiSummaryAttemptedAt": "2026-12-30T03:59:43.584Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -236,7 +236,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T02:14:15.143Z",
+      "aiSummaryAttemptedAt": "2026-12-30T03:59:43.995Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -250,7 +250,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T02:14:13.556Z",
+      "aiSummaryAttemptedAt": "2026-12-30T03:59:42.483Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -264,7 +264,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "pending",
       "aiSummaryReason": "body-unavailable",
-      "aiSummaryAttemptedAt": "2026-12-30T02:14:16.112Z"
+      "aiSummaryAttemptedAt": "2026-12-30T03:59:44.727Z"
     },
     {
       "agency": "日本公認会計士協会",
@@ -277,7 +277,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "pending",
       "aiSummaryReason": "body-unavailable",
-      "aiSummaryAttemptedAt": "2026-12-30T02:14:19.194Z"
+      "aiSummaryAttemptedAt": "2026-12-30T03:59:46.928Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -304,7 +304,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T00:58:39.724Z",
+      "aiSummaryAttemptedAt": "2026-12-30T03:59:33.347Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -318,7 +318,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-30T02:14:17.583Z",
+      "aiSummaryAttemptedAt": "2026-12-30T03:59:46.320Z",
       "aiSummaryHttpStatus": 502
     },
     {
