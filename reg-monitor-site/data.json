@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T22:10:49.787Z",
+  "generatedAt": "2026-12-31T23:54:44.225Z",
   "items": [
     {
       "agency": "JVCEA",
@@ -622,9 +622,9 @@
       "enrichV": 3,
       "aiSummaryStatus": "pending",
       "aiSummaryReason": "body-unavailable",
-      "aiSummaryAttemptedAt": "2026-12-31T20:54:33.246Z",
-      "aiSummaryAttempts": 2,
-      "aiSummaryRetryAt": "2026-12-31T22:54:34.385Z"
+      "aiSummaryAttemptedAt": "2026-12-31T23:55:24.882Z",
+      "aiSummaryAttempts": 3,
+      "aiSummaryRetryAt": "2027-01-01T03:55:26.409Z"
     },
     {
       "agency": "日本公認会計士協会",
@@ -637,9 +637,9 @@
       "enrichV": 3,
       "aiSummaryStatus": "pending",
       "aiSummaryReason": "body-unavailable",
-      "aiSummaryAttemptedAt": "2026-12-31T20:54:34.385Z",
-      "aiSummaryAttempts": 2,
-      "aiSummaryRetryAt": "2026-12-31T22:54:35.778Z"
+      "aiSummaryAttemptedAt": "2026-12-31T23:55:26.409Z",
+      "aiSummaryAttempts": 3,
+      "aiSummaryRetryAt": "2027-01-01T03:55:27.705Z"
     },
     {
       "agency": "日本取引所グループ",
