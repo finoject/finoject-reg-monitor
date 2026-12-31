@@ -10,10 +10,19 @@
       "detectedAt": "2026-12-31T15:07:06.797Z",
       "enriched": "2026-12-31T15:07:34.845Z",
       "enrichV": 3,
-      "aiSummaryStatus": "failed",
-      "aiSummaryReason": "api-http-error",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
       "aiSummaryAttemptedAt": "2026-12-31T19:09:26.623Z",
-      "aiSummaryHttpStatus": 502
+      "aiSummary": [
+        "JVCEAは、2026年7月に成立・公布された金融商品取引法等の改正法の施行に向け、会員各社に経営管理態勢の強化を求めた。",
+        "協会は審査と不公正取引の監視を強化する。ステーキング所得や法人の長期保有に関する税制上の課題にも引き続き取り組む。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "2027年 年頭所感|2027-01-01",
+      "aiSummarySources": [
+        "https://jvcea.or.jp/information/others/20270101-001/"
+      ],
+      "aiSummaryReviewedAt": "2026-12-31T19:43:39.750Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -24,10 +33,19 @@
       "detectedAt": "2026-12-30T11:31:40.977Z",
       "enriched": "2026-12-30T11:32:10.984Z",
       "enrichV": 3,
-      "aiSummaryStatus": "failed",
-      "aiSummaryReason": "api-http-error",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
       "aiSummaryAttemptedAt": "2026-12-31T19:09:38.557Z",
-      "aiSummaryHttpStatus": 502
+      "aiSummary": [
+        "JPXの概算で、2026年の東証プライム市場の内国普通株の売買代金は2,424兆9,039億円。内国ETFは108兆7,845億円で、いずれも過去最高。",
+        "デリバティブの年間取引代金は過去最高の4,829兆円。12月単月も473兆円と、12月としての最高を更新した。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "[JPX,東証,OSE,TOCOM]2026年（年間）及び12月の売買状況について|2026-12-30",
+      "aiSummarySources": [
+        "https://www.jpx.co.jp/corporate/news/news-releases/0063/20261230-11.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-31T19:43:39.750Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -38,10 +56,19 @@
       "detectedAt": "2026-12-30T09:50:56.908Z",
       "enriched": "2026-12-30T09:51:25.498Z",
       "enrichV": 3,
-      "aiSummaryStatus": "failed",
-      "aiSummaryReason": "api-http-error",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
       "aiSummaryAttemptedAt": "2026-12-31T17:23:40.449Z",
-      "aiSummaryHttpStatus": 502
+      "aiSummary": [
+        "東証はグロース市場のWIZE（3664）を2027年1月1日から監理銘柄（審査中）に指定する。",
+        "時価総額に関する上場維持基準への不適合を確認した。市場区分の変更申請は審査中で、上場廃止基準への該当を東証が判断する日まで指定が続く。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "[東証]監理銘柄（審査中）の指定：（株）ＷＩＺＥ|2026-12-30",
+      "aiSummarySources": [
+        "https://www.jpx.co.jp/news/1021/20261230-22.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-31T19:43:39.750Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -52,10 +79,19 @@
       "detectedAt": "2026-12-30T08:46:13.597Z",
       "enriched": "2026-12-30T08:46:39.094Z",
       "enrichV": 3,
-      "aiSummaryStatus": "failed",
-      "aiSummaryReason": "api-http-error",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
       "aiSummaryAttemptedAt": "2026-12-31T19:09:31.794Z",
-      "aiSummaryHttpStatus": 502
+      "aiSummary": [
+        "大阪取引所と東京商品取引所は、年末休業日の2026年12月31日にデリバティブの祝日取引を実施しない。",
+        "2027年1月2日と3日も土日に当たるため、祝日取引を行わない。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "[OSE,TOCOM]デリバティブの祝日取引の非実施について（2026年12月31日）|2026-12-30",
+      "aiSummarySources": [
+        "https://www.jpx.co.jp/news/2040/20261230-01.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-31T19:43:39.750Z"
     },
     {
       "agency": "日本証券業協会",
@@ -66,10 +102,20 @@
       "updated": true,
       "enrichV": 3,
       "enriched": "2026-12-30T07:15:35.139Z",
-      "aiSummaryStatus": "failed",
-      "aiSummaryReason": "api-http-error",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
       "aiSummaryAttemptedAt": "2026-12-31T19:09:35.055Z",
-      "aiSummaryHttpStatus": 502
+      "aiSummary": [
+        "日本証券業協会は、2026年12月21～25日報告分の株主コミュニティの取扱状況を12月30日に公表した。",
+        "今村証券の北陸鉄道株の店頭取引では、1株2,300円と2,400円で各925株の約定を掲載した。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "「株主コミュニティの統計情報・取扱状況」を更新しました。|2026-12-30",
+      "aiSummarySources": [
+        "https://www.jsda.or.jp/shiryoshitsu/toukei/kabucommunity/index.html",
+        "https://www.jsda.or.jp/shiryoshitsu/toukei/kabucommunity/files/261230status_sc.xlsx"
+      ],
+      "aiSummaryReviewedAt": "2026-12-31T19:43:39.750Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -80,10 +126,19 @@
       "detectedAt": "2026-12-30T07:15:05.477Z",
       "enriched": "2026-12-30T07:15:35.140Z",
       "enrichV": 3,
-      "aiSummaryStatus": "failed",
-      "aiSummaryReason": "api-http-error",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
       "aiSummaryAttemptedAt": "2026-12-31T19:09:37.179Z",
-      "aiSummaryHttpStatus": 502
+      "aiSummary": [
+        "東証はプライム市場のSun Asterisk（4053）、テイクアンドギヴ・ニーズ（4331）、Orchestra Holdings（6533）を2027年1月1日から監理銘柄（審査中）に指定する。",
+        "12月30日時点で上場維持基準への適合を確認できず、3社とも市場区分変更に関する審査を受けている。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "[東証]監理銘柄（審査中）の指定：（株）Sun Asteriskほか２銘柄|2026-12-30",
+      "aiSummarySources": [
+        "https://www.jpx.co.jp/news/1021/20261230-24.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-31T19:43:39.750Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -94,10 +149,19 @@
       "detectedAt": "2026-12-30T07:15:05.477Z",
       "enriched": "2026-12-30T07:15:35.140Z",
       "enrichV": 3,
-      "aiSummaryStatus": "failed",
-      "aiSummaryReason": "api-http-error",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
       "aiSummaryAttemptedAt": "2026-12-31T19:09:37.618Z",
-      "aiSummaryHttpStatus": 502
+      "aiSummary": [
+        "東証は清和中央ホールディングス（7531）、日本アイ・エス・ケイ（7986）、セイファート（9213）、リベロ（9245）を2027年1月1日から監理銘柄（確認中）に指定する。",
+        "前回基準日に上場維持基準を満たさず、12月30日時点でも適合を確認できなかった。東証は各社の株券等の分布状況表などで確認する。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "[東証]監理銘柄（確認中）の指定：清和中央ホールディングス（株）ほか3銘柄|2026-12-30",
+      "aiSummarySources": [
+        "https://www.jpx.co.jp/news/1021/20261230-23.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-31T19:43:39.750Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -108,10 +172,19 @@
       "detectedAt": "2026-12-30T07:15:05.477Z",
       "enriched": "2026-12-30T07:15:35.140Z",
       "enrichV": 3,
-      "aiSummaryStatus": "failed",
-      "aiSummaryReason": "api-http-error",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
       "aiSummaryAttemptedAt": "2026-12-31T19:09:37.990Z",
-      "aiSummaryHttpStatus": 502
+      "aiSummary": [
+        "東証は2027年1月4日のイーディーピー（7794）の制限値幅を上方向のみ600円に拡大する。下方向は通常の150円。",
+        "基準値段は784円。ストップ高は1,384円、ストップ安は634円となる。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "[東証]制限値幅の拡大：1銘柄|2026-12-30",
+      "aiSummarySources": [
+        "https://www.jpx.co.jp/news/1030/20261230-01.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-31T19:43:39.750Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -122,10 +195,19 @@
       "detectedAt": "2026-12-30T07:15:05.477Z",
       "enriched": "2026-12-30T07:15:35.140Z",
       "enrichV": 3,
-      "aiSummaryStatus": "failed",
-      "aiSummaryReason": "api-http-error",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
       "aiSummaryAttemptedAt": "2026-12-31T19:09:39.918Z",
-      "aiSummaryHttpStatus": 502
+      "aiSummary": [
+        "大阪取引所は日経平均・配当指数先物のサーキット・ブレーカーの基準とする中心限月を、2027年12月限から2028年12月限に切り替える。",
+        "切替は2026年12月30日の夜間立会から。取引日ベースでは2027年1月4日からとなる。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "[OSE]配当指数先物取引に係る中心限月取引の変更|2026-12-30",
+      "aiSummarySources": [
+        "https://www.jpx.co.jp/news/2020/20261230-01.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-31T19:43:39.750Z"
     },
     {
       "agency": "日本銀行",
@@ -136,10 +218,19 @@
       "detectedAt": "2026-12-30T02:13:25.481Z",
       "enriched": "2026-12-30T02:13:53.851Z",
       "enrichV": 3,
-      "aiSummaryStatus": "failed",
-      "aiSummaryReason": "api-http-error",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
       "aiSummaryAttemptedAt": "2026-12-31T17:23:37.526Z",
-      "aiSummaryHttpStatus": 502
+      "aiSummary": [
+        "日銀によると、2026年11月の日銀当座預金を通じた決済は1日平均9万8,553件で、前年同月比0.8％増。",
+        "1日平均の決済金額は234.8兆円で同0.4％増。うち国債の証券・資金同時決済は92.1兆円だった。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "決済動向（11月）|2026-12-30",
+      "aiSummarySources": [
+        "https://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-31T19:43:39.750Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -150,10 +241,19 @@
       "detectedAt": "2026-12-29T08:06:39.807Z",
       "enriched": "2026-12-29T08:07:04.903Z",
       "enrichV": 3,
-      "aiSummaryStatus": "failed",
-      "aiSummaryReason": "api-http-error",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
       "aiSummaryAttemptedAt": "2026-12-31T17:23:38.003Z",
-      "aiSummaryHttpStatus": 502
+      "aiSummary": [
+        "東証は2026年12月30日、不動テトラ（1813）とMUSCAT GROUP（195A）の制限値幅を上方向のみ拡大する。",
+        "不動テトラは上限幅2,800円、ストップ高6,950円。MUSCAT GROUPは上限幅400円、ストップ高1,028円となる。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "[東証]制限値幅の拡大：2銘柄|2026-12-29",
+      "aiSummarySources": [
+        "https://www.jpx.co.jp/news/1030/20261229-01.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-31T19:43:39.750Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -164,10 +264,19 @@
       "detectedAt": "2026-12-29T08:06:39.807Z",
       "enriched": "2026-12-29T08:07:04.903Z",
       "enrichV": 3,
-      "aiSummaryStatus": "failed",
-      "aiSummaryReason": "api-http-error",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
       "aiSummaryAttemptedAt": "2026-12-31T17:23:38.411Z",
-      "aiSummaryHttpStatus": 502
+      "aiSummary": [
+        "大和証券が2027年1月から東証のETFマーケットメイク制度に新たに参加する。",
+        "東証の立会内市場でETFの流動性を供給するマーケットメイカーは計15社となる。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "[東証]大和証券株式会社がETFのマーケットメイカーとして新規参加|2026-12-29",
+      "aiSummarySources": [
+        "https://www.jpx.co.jp/corporate/news/news-releases/1030/20261229-01.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-31T19:43:39.750Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -178,10 +287,19 @@
       "detectedAt": "2026-12-29T08:06:39.807Z",
       "enriched": "2026-12-29T08:07:04.903Z",
       "enrichV": 3,
-      "aiSummaryStatus": "failed",
-      "aiSummaryReason": "api-http-error",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
       "aiSummaryAttemptedAt": "2026-12-31T17:23:39.367Z",
-      "aiSummaryHttpStatus": 502
+      "aiSummary": [
+        "東証は2026年12月28日、施設見学の予約登録サイトへの複数回の不正アクセスを確認し、同日サイトを一時閉鎖した。",
+        "氏名や連絡先など最大1,870件の情報を第三者が取得できた可能性がある。12月29日の公表時点で実際の取得の有無と件数は未確認。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "[東証]見学予約登録サイトにおける不正アクセスについて|2026-12-29",
+      "aiSummarySources": [
+        "https://www.jpx.co.jp/corporate/news/news-releases/0060/20261229-01.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-31T19:43:39.750Z"
     },
     {
       "agency": "日本銀行",
@@ -192,10 +310,19 @@
       "detectedAt": "2026-12-29T00:33:10.020Z",
       "enriched": "2026-12-29T00:33:41.779Z",
       "enrichV": 3,
-      "aiSummaryStatus": "failed",
-      "aiSummaryReason": "api-http-error",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
       "aiSummaryAttemptedAt": "2026-12-31T17:23:39.791Z",
-      "aiSummaryHttpStatus": 502
+      "aiSummary": [
+        "日銀が公表した2026年11月の国内銀行の新規貸出約定平均金利は、総合で2.104％。10月の2.027％から0.077ポイント上昇した。",
+        "11月の短期は1.736％、長期は2.328％。新規の総合は当座貸越を除く。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "貸出約定平均金利（11月）|2026-12-29",
+      "aiSummarySources": [
+        "https://www.boj.or.jp/statistics/dl/loan/yaku/yaku2611.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-31T19:43:39.750Z"
     },
     {
       "agency": "JVCEA",
@@ -206,10 +333,21 @@
       "detectedAt": "2026-12-29T00:33:10.020Z",
       "enriched": "2026-12-29T00:33:42.268Z",
       "enrichV": 3,
-      "aiSummaryStatus": "failed",
-      "aiSummaryReason": "api-http-error",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
       "aiSummaryAttemptedAt": "2026-12-31T17:23:40.883Z",
-      "aiSummaryHttpStatus": 502
+      "aiSummary": [
+        "JVCEAは、移転制限のある暗号資産について会員が受理した届出のうち、規則第5条第3項の公表対象を更新した。",
+        "公表日が2026年12月29日の明細は管理番号で数えて99件。うちETHが44件、BTCが26件、SOLが13件。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "移転制限が付された暗号資産の情報提供及び公表に関する規則第5条第3項に基づく公表について更新しました。|2026-12-29",
+      "aiSummarySources": [
+        "https://jvcea.or.jp/information/statistics-reports/20261229-001/",
+        "https://jvcea.or.jp/statistics/document/announcement/",
+        "https://jvcea.or.jp/cms2026/wp-content/uploads/2026/12/iten_20261229.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-31T19:43:39.750Z"
     },
     {
       "agency": "金融庁",
@@ -220,10 +358,19 @@
       "detectedAt": "2026-12-28T09:39:25.351Z",
       "enriched": "2026-12-28T09:39:58.728Z",
       "enrichV": 3,
-      "aiSummaryStatus": "failed",
-      "aiSummaryReason": "api-http-error",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
       "aiSummaryAttemptedAt": "2026-12-31T17:23:42.051Z",
-      "aiSummaryHttpStatus": 502
+      "aiSummary": [
+        "金融庁は、年末年始の人員が限られる期間にサイバー事故への対応が遅れるおそれがあるとして、金融機関に経営陣の主導による対策の点検と不備の是正を求めた。",
+        "事故発生を認識した場合などには、金融庁・財務局へ速やかに報告するよう改めて要請した。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "年末年始におけるサイバーセキュリティ対策の徹底の公表|2026-12-28",
+      "aiSummarySources": [
+        "https://www.fsa.go.jp/news/r8/sonota/20261228-2/20261228-2.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-31T19:43:39.750Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -248,10 +395,19 @@
       "detectedAt": "2026-12-28T08:08:56.703Z",
       "enriched": "2026-12-28T08:09:27.008Z",
       "enrichV": 3,
-      "aiSummaryStatus": "failed",
-      "aiSummaryReason": "api-http-error",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
       "aiSummaryAttemptedAt": "2026-12-31T19:09:27.638Z",
-      "aiSummaryHttpStatus": 502
+      "aiSummary": [
+        "金融庁は2026年12月28日、金融機能強化法に基づき、信用金庫2庫の計画変更を承認した。",
+        "対象はのと共栄信用金庫の経営強化計画と宮古信用金庫の特別経営強化計画。両計画の変更後の内容を公表した。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "経営強化計画等の変更承認について公表しました。|2026-12-28",
+      "aiSummarySources": [
+        "https://www.fsa.go.jp/news/r8/ginkou/20261228-2.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-31T19:43:39.750Z"
     },
     {
       "agency": "金融庁",
@@ -262,10 +418,19 @@
       "detectedAt": "2026-12-28T08:08:56.703Z",
       "enriched": "2026-12-28T08:09:27.008Z",
       "enrichV": 3,
-      "aiSummaryStatus": "failed",
-      "aiSummaryReason": "api-http-error",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
       "aiSummaryAttemptedAt": "2026-12-31T19:09:28.079Z",
-      "aiSummaryHttpStatus": 502
+      "aiSummary": [
+        "金融庁は2026年12月28日、金融機能強化法の資金交付制度に関し、地域銀行7行と信用金庫2庫の共同化措置実施計画を認定した。",
+        "福岡中央、佐賀共栄、長崎、豊和、宮崎太陽、南日本、沖縄海邦の各銀行と、埼玉縣、播州の両信用金庫が対象。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "共同化措置実施計画の認定について公表しました。|2026-12-28",
+      "aiSummarySources": [
+        "https://www.fsa.go.jp/news/r8/ginkou/20261228/20261228.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-31T19:43:39.750Z"
     },
     {
       "agency": "金融庁",
@@ -290,10 +455,19 @@
       ],
       "enriched": "2026-12-28T08:09:27.855Z",
       "enrichV": 3,
-      "aiSummaryStatus": "failed",
-      "aiSummaryReason": "api-http-error",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
       "aiSummaryAttemptedAt": "2026-12-31T19:09:29.813Z",
-      "aiSummaryHttpStatus": 502
+      "aiSummary": [
+        "金融庁は法人税等に関する会計基準の公表などを受け、銀行法施行規則などの業務報告書の様式で用語を改める府省令案を公表した。",
+        "意見募集は2027年1月27日17時必着。郵便またはe-Govで受け付け、募集終了後に所要の手続を経て公布・施行する予定。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "「銀行法施行規則の一部を改正する内閣府令（案）」等について公表しました。|2026-12-28",
+      "aiSummarySources": [
+        "https://www.fsa.go.jp/news/r8/ginkou/20261228-2/20261228.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-31T19:43:39.750Z"
     },
     {
       "agency": "金融庁",
@@ -304,10 +478,20 @@
       "detectedAt": "2026-12-28T08:08:56.703Z",
       "enriched": "2026-12-28T08:09:27.855Z",
       "enrichV": 3,
-      "aiSummaryStatus": "failed",
-      "aiSummaryReason": "api-http-error",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
       "aiSummaryAttemptedAt": "2026-12-31T19:09:30.948Z",
-      "aiSummaryHttpStatus": 502
+      "aiSummary": [
+        "金融庁はJapan Weeks 2026の講演資料を公開した。10月26日の開幕レセプションでは伊藤豊長官が基調講演を行った。",
+        "伊藤長官は、日本の金融市場と資産運用業の発展に向けて海外の知見を取り入れ、新たな投資機会の創出に世界の投資家や金融機関との協働が必要だと述べた。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "Japan Weeks 2026における講演資料を公表しました。|2026-12-28",
+      "aiSummarySources": [
+        "https://www.fsa.go.jp/common/conference/danwa/index_kouen.html",
+        "https://www.fsa.go.jp/common/conference/danwa/20261026.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-31T19:43:39.750Z"
     },
     {
       "agency": "金融庁",
@@ -318,10 +502,19 @@
       "detectedAt": "2026-12-28T08:08:56.703Z",
       "enriched": "2026-12-28T08:09:27.897Z",
       "enrichV": 3,
-      "aiSummaryStatus": "failed",
-      "aiSummaryReason": "api-http-error",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
       "aiSummaryAttemptedAt": "2026-12-31T19:09:32.252Z",
-      "aiSummaryHttpStatus": 502
+      "aiSummary": [
+        "金融庁は公認会計士法第34条の39に基づき、プライスウォーターハウスクーパース・リミテッド・パートナーシップのアブダビ支店から受けた廃業等の届出を公表した。",
+        "同支店が2026年11月30日に廃止したのは、外国会社等財務書類に関し同法第2条第1項の業務に相当すると認められる業務。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "外国監査法人等の廃業等の届出について公表しました。|2026-12-28",
+      "aiSummarySources": [
+        "https://www.fsa.go.jp/news/r8/sonota/20261228/20261228.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-31T19:43:39.750Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -332,10 +525,19 @@
       "detectedAt": "2026-12-28T08:08:56.703Z",
       "enriched": "2026-12-28T08:09:27.898Z",
       "enrichV": 3,
-      "aiSummaryStatus": "failed",
-      "aiSummaryReason": "api-http-error",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
       "aiSummaryAttemptedAt": "2026-12-31T19:09:32.407Z",
-      "aiSummaryHttpStatus": 502
+      "aiSummary": [
+        "大阪取引所は2027年1月1日付の株式分割を受け、対象となる有価証券オプションの権利行使価格を2026年12月29日から調整する。",
+        "通常は1円未満の端数を四捨五入する。フレックス限月取引は小数点第2位未満の端数を四捨五入する。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "[OSE]有価証券オプションの調整後の権利行使価格：2026年12月29日調整分|2026-12-28",
+      "aiSummarySources": [
+        "https://www.jpx.co.jp/news/2020/20261228-01.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-31T19:43:39.750Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -346,10 +548,19 @@
       "detectedAt": "2026-12-28T08:08:56.703Z",
       "enriched": "2026-12-28T08:09:27.898Z",
       "enrichV": 3,
-      "aiSummaryStatus": "failed",
-      "aiSummaryReason": "api-http-error",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
       "aiSummaryAttemptedAt": "2026-12-31T19:09:32.897Z",
-      "aiSummaryHttpStatus": 502
+      "aiSummary": [
+        "東証は2026年12月29日、オンコリスバイオファーマ（4588）とギックス（9219）の制限値幅を下方向のみ拡大する。",
+        "オンコリスバイオファーマは下限幅2,800円、ストップ安1,170円。ギックスは下限幅400円、ストップ安162円となる。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "[東証]制限値幅の拡大：2銘柄|2026-12-28",
+      "aiSummarySources": [
+        "https://www.jpx.co.jp/news/1030/20261228-01.html"
+      ],
+      "aiSummaryReviewedAt": "2026-12-31T19:43:39.750Z"
     },
     {
       "agency": "JVCEA",
@@ -360,10 +571,20 @@
       "detectedAt": "2026-12-28T08:08:56.703Z",
       "enriched": "2026-12-28T08:09:27.898Z",
       "enrichV": 3,
-      "aiSummaryStatus": "failed",
-      "aiSummaryReason": "api-http-error",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
       "aiSummaryAttemptedAt": "2026-12-31T19:09:33.303Z",
-      "aiSummaryHttpStatus": 502
+      "aiSummary": [
+        "JVCEAが12月28日に更新した会員統計によると、2026年11月の暗号資産の現物取引高は8,423億1,900万円、証拠金取引高は8,955億9,200万円。",
+        "暗号資産の取扱いを開始した事業会員は31社。個社の事情で集計できない場合を除く。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "会員統計情報を更新しました|2026-12-28",
+      "aiSummarySources": [
+        "https://jvcea.or.jp/information/statistics-reports/20261228-001/",
+        "https://jvcea.or.jp/statistics/information/"
+      ],
+      "aiSummaryReviewedAt": "2026-12-31T19:43:39.750Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -374,10 +595,21 @@
       "detectedAt": "2026-12-28T06:38:13.677Z",
       "enriched": "2026-12-28T06:38:43.498Z",
       "enrichV": 3,
-      "aiSummaryStatus": "failed",
-      "aiSummaryReason": "api-http-error",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
       "aiSummaryAttemptedAt": "2026-12-31T19:09:31.220Z",
-      "aiSummaryHttpStatus": 502
+      "aiSummary": [
+        "JPXは2026年12月17日の山道裕己グループCEOの記者会見要旨を掲載した。山道氏は、企業内容の変更で上場適格性に重大な懸念が生じた場合に速やかに審査する制度について説明した。",
+        "不公正な資金調達などを防ぐ狙いで、会見時点では意見募集を実施中。2027年3月をめどに実施する予定と述べた。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "[JPX]CEO記者会見（2026年12月17日開催）要旨の掲載について|2026-12-28",
+      "aiSummarySources": [
+        "https://www.jpx.co.jp/corporate/news/news-releases/0063/20261228-11.html",
+        "https://www.jpx.co.jp/corporate/news/press-conference/index.html",
+        "https://www.jpx.co.jp/corporate/news/press-conference/e89ag20000002yjd-att/20261217_JP.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-31T19:43:39.750Z"
     },
     {
       "agency": "日本公認会計士協会",
@@ -414,10 +646,21 @@
       "detectedAt": "2026-12-28T03:15:36.270Z",
       "enriched": "2026-12-28T03:16:06.489Z",
       "enrichV": 3,
-      "aiSummaryStatus": "failed",
-      "aiSummaryReason": "api-http-error",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
       "aiSummaryAttemptedAt": "2026-12-31T17:23:35.974Z",
-      "aiSummaryHttpStatus": 502
+      "aiSummary": [
+        "東証はグロース市場について、プライム市場への移行を前提とせず、高い成長に挑む企業を集める方針を公表した。",
+        "企業と投資家の接点づくりや上場準備の支援、未上場株式の流通促進などを進め、2027年3月に予定する検討会で進捗を報告する。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "[東証]グロース市場のさらなる発展に向けた今後の対応について|2026-12-28",
+      "aiSummarySources": [
+        "https://www.jpx.co.jp/corporate/news/news-releases/1020/20261228-01.html",
+        "https://www.jpx.co.jp/equities/follow-up/03.html",
+        "https://www.jpx.co.jp/equities/follow-up/mklp770000007pzz-att/e89ag20000003kea.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-31T19:43:39.750Z"
     },
     {
       "agency": "日本銀行",
@@ -428,10 +671,19 @@
       "detectedAt": "2026-12-28T00:51:40.657Z",
       "enriched": "2026-12-28T00:52:08.106Z",
       "enrichV": 3,
-      "aiSummaryStatus": "failed",
-      "aiSummaryReason": "api-http-error",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
       "aiSummaryAttemptedAt": "2026-12-31T17:23:36.967Z",
-      "aiSummaryHttpStatus": 502
+      "aiSummary": [
+        "日銀は2026年12月17・18日の金融政策決定会合で出た主な意見を公表した。物価と金融環境を踏まえ、0.25ポイントの利上げを支持する意見があった。",
+        "一方、過去の利上げの影響や賃上げの持続性、消費の改善を見極めるまで政策金利を据え置くべきとの意見もあった。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "金融政策決定会合における主な意見（12月17、18日開催分）|2026-12-28",
+      "aiSummarySources": [
+        "https://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-31T19:43:39.750Z"
     },
     {
       "agency": "金融庁",
@@ -442,10 +694,20 @@
       "detectedAt": "2026-12-28T08:08:56.703Z",
       "enriched": "2026-12-28T08:09:27.898Z",
       "enrichV": 3,
-      "aiSummaryStatus": "failed",
-      "aiSummaryReason": "api-http-error",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "source-verified",
       "aiSummaryAttemptedAt": "2026-12-31T19:09:34.805Z",
-      "aiSummaryHttpStatus": 502
+      "aiSummary": [
+        "金融庁が公表した銀行183行の集計では、2025年4月から2026年11月末までの中小企業向け貸付条件の変更等は実行58万4,535件、謝絶7,945件。",
+        "貸付債権ベースで、実行と謝絶の合計に占める実行の割合は98.7％。審査中や取下げはこの割合の分母に含まない。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "金融機関における貸付条件の変更等の状況についてを更新しました。|2026-12-25",
+      "aiSummarySources": [
+        "https://www.fsa.go.jp/ordinary/tariff202504/kashitsuke/202506.html",
+        "https://www.fsa.go.jp/ordinary/tariff202504/kashitsuke/2611.pdf"
+      ],
+      "aiSummaryReviewedAt": "2026-12-31T19:43:39.750Z"
     },
     {
       "agency": "金融庁",

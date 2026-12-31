@@ -909,7 +909,15 @@ function dropAiSummary(it){
   delete it.aiSummarySources;
   delete it.aiSummaryReviewedAt;
 }
+function clearAiRetry(it){
+  delete it.aiSummaryAttempts;
+  delete it.aiSummaryRetryAt;
+  delete it.aiSummaryPauseUntil;
+  delete it.aiSummaryErrorCode;
+  delete it.aiSummaryRetryExhausted;
+}
 function resetAiSummary(it){
+  clearAiRetry(it);
   dropAiSummary(it);
   delete it.aiSumSkip;
   delete it.aiSumSkipV;
@@ -919,6 +927,10 @@ function resetAiSummary(it){
   delete it.aiSummaryHttpStatus;
 }
 function setAiSummaryState(it, status, reason){
+  if (status === 'available' || status === 'excluded') {
+    clearAiRetry(it);
+    delete it.aiSummaryHttpStatus;
+  }
   it.aiSummaryStatus = status;
   it.aiSummaryReason = reason;
 }
@@ -950,11 +962,36 @@ function aiSumCodeMismatch(title, lines){
 }
 
 const MAX_AI_PER_RUN = 20;           // 1巡回あたりの生成上限（コスト/レート制御＋本文取得の所要時間。未処理は次回以降に回る）
+const MAX_AI_RETRIES_PER_RUN = 10;   // 新着と合わせても MAX_AI_PER_RUN を超えない
+const MAX_AI_ATTEMPTS = 5;          // 同じ資料で初回 + 再試行4回。見出し・日付の変更で解除
+const HOUR_MS = 3600000;
+function aiAttempts(it){
+  return Number.isSafeInteger(it.aiSummaryAttempts) && it.aiSummaryAttempts > 0
+    ? it.aiSummaryAttempts : it.aiSummaryAttemptedAt ? 1 : 0;
+}
+function aiRetryTime(value, now){
+  // Never copy free-form Worker text into data.json. Accept only bounded timestamps.
+  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{1,3})?(?:Z|[+-]\d{2}:\d{2})$/.test(value)) return 0;
+  const ms = Date.parse(value);
+  return ms > now && ms <= now + 32*24*HOUR_MS ? ms : 0;
+}
+function scheduleAiRetry(it, now, {pause = false, retryAt = 0, code} = {}){
+  const attempts = aiAttempts(it);
+  const deadline = retryAt || now + (2 ** Math.min(3, attempts - 1)) * HOUR_MS;
+  if (code) it.aiSummaryErrorCode = code;
+  // The shared pause also applies to fresh items arriving during the outage.
+  // Persist it even on the last failed attempt for this document.
+  if (pause) it.aiSummaryPauseUntil = new Date(deadline).toISOString();
+  if (attempts >= MAX_AI_ATTEMPTS) it.aiSummaryRetryExhausted = true;
+  else it.aiSummaryRetryAt = new Date(deadline).toISOString();
+}
 async function aiSummarize(items, testDeps = {}){
   const readBody = testDeps.fetchBodyText || fetchBodyText;
   const request = testDeps.fetch || fetch;
   const now = testDeps.now || (() => new Date());
-  let made = 0, tried = 0, dropped = 0;
+  let made = 0, tried = 0, dropped = 0, consecutiveErrors = 0;
+  const runStart = now().getTime();
+  const paused = items.some(it => aiRetryTime(it.aiSummaryPauseUntil, runStart) > 0);
   // ★既存の誤要約の掃除は、生成の上限（MAX_AI_PER_RUN）より前に全件へかける。
   //   生成ループの中でやると、上限で break した後ろの項目に誤要約が残り続ける。
   for (const it of items){
@@ -1002,17 +1039,23 @@ async function aiSummarize(items, testDeps = {}){
       setAiSummaryState(it, 'pending', 'generation-queue');
     }
   }
+  if (paused) {
+    console.log('AI要点: 上流の再開待ち。本文取得・生成リクエストなし');
+    return;
+  }
   // Preserve display order in `items`. Work from a separately sorted list so fresh
   // candidates drain before previously attempted failures, which retry oldest-first.
   const queue = items.map((it, displayIndex) => ({ it, displayIndex }))
     .filter(({it}) => it.aiSummaryStatus === 'pending' || it.aiSummaryStatus === 'failed')
+    .filter(({it}) => aiAttempts(it) < MAX_AI_ATTEMPTS && !it.aiSummaryRetryExhausted &&
+      !aiRetryTime(it.aiSummaryRetryAt, runStart))
     .sort((a, b) => {
       const at = a.it.aiSummaryAttemptedAt ? Date.parse(a.it.aiSummaryAttemptedAt) : -Infinity;
       const bt = b.it.aiSummaryAttemptedAt ? Date.parse(b.it.aiSummaryAttemptedAt) : -Infinity;
       return at - bt || a.displayIndex - b.displayIndex;
     });
   const fresh = queue.filter(({it}) => !it.aiSummaryAttemptedAt);
-  const retries = queue.filter(({it}) => !!it.aiSummaryAttemptedAt);
+  const retries = queue.filter(({it}) => !!it.aiSummaryAttemptedAt).slice(0, MAX_AI_RETRIES_PER_RUN);
   const workQueue = [];
   // Reserve one retry opportunity after every four fresh candidates while both
   // groups exist. Retry timestamps are refreshed when attempted, yielding round-robin retries.
@@ -1035,11 +1078,19 @@ async function aiSummarize(items, testDeps = {}){
     if (Array.isArray(it.aiSummary) && it.aiSummary.length && it.aiSumV === AI_SUM_VERSION) continue;   // 生成済みは再生成しない。空配列は完了扱いにしない
     // 本文を取得（PDF含む）。法令紐づきが無い項目（日銀会見・講演・談話、当局の公表等）でも、本文が読めれば本文ベースで要約する。
     tried++;
+    it.aiSummaryAttempts = aiAttempts(it) + 1;
+    delete it.aiSummaryPauseUntil;
+    delete it.aiSummaryRetryAt;
+    delete it.aiSummaryErrorCode;
     it.aiSummaryAttemptedAt = now().toISOString();
     delete it.aiSummaryHttpStatus;
     let body = BODY_CACHE.get(it.url);
     if (body === undefined){ try { body = await readBody(it.url); } catch { body = ''; } if (body) BODY_CACHE.set(it.url, body); }
-    if (!body?.trim()) { setAiSummaryState(it, 'pending', 'body-unavailable'); continue; }   // 根拠未取得なので再試行
+    if (!body?.trim()) {
+      setAiSummaryState(it, 'pending', 'body-unavailable');
+      scheduleAiRetry(it, now().getTime());
+      continue;
+    }
     try {
       const r = await request(AI_BASE, {
         method:'POST', headers:{ 'Content-Type':'application/json' },
@@ -1051,8 +1102,24 @@ async function aiSummarize(items, testDeps = {}){
         signal: AbortSignal.timeout(40000),
       });
       if (!r.ok) {
-        it.aiSummaryHttpStatus = r.status;
+        const status = Number.isInteger(r.status) && r.status >= 400 && r.status <= 599 ? r.status : 0;
+        if (status) it.aiSummaryHttpStatus = status;
         setAiSummaryState(it, 'failed', 'api-http-error');
+        let usageLimit = false, retryAt = 0;
+        const failedAt = now().getTime();
+        // Only consume the Worker contract. Never persist, print or forward error bodies.
+        try {
+          const err = await r.json();
+          usageLimit = err?.code === 'usage_limit';
+          if (usageLimit) retryAt = aiRetryTime(err.retry_at, failedAt);
+        } catch {}
+        const waitSeconds = Number(r.headers?.get?.('retry-after'));
+        if (!retryAt && Number.isSafeInteger(waitSeconds) && waitSeconds > 0 && waitSeconds <= 32*86400)
+          retryAt = failedAt + waitSeconds * 1000;
+        consecutiveErrors++;
+        const pause = usageLimit || !!retryAt || [401,403,429,502,504].includes(status) || consecutiveErrors >= 2;
+        scheduleAiRetry(it, failedAt, { pause, retryAt, code: usageLimit ? 'usage_limit' : undefined });
+        if (pause) break;
         continue;
       }
       const j = await r.json();
@@ -1060,6 +1127,7 @@ async function aiSummarize(items, testDeps = {}){
         ? j.lines.filter(line => typeof line === 'string' && line.trim()).slice(0, 4).map(line => line.trim())
         : [];
       if (lines.length){
+        consecutiveErrors = 0;
         if (aiSumCodeMismatch(it.title, lines)){     // ★取り違えは採用しない
           it.aiSumSkip = 'code-mismatch'; it.aiSumSkipV = AI_SUM_VERSION; setAiSummaryState(it, 'excluded', 'code-mismatch'); dropped++; continue;
         }
@@ -1070,8 +1138,17 @@ async function aiSummarize(items, testDeps = {}){
         it.aiSummarySources = [it.url];
         setAiSummaryState(it, 'available', 'generated');
         made++;
-      } else setAiSummaryState(it, 'failed', 'empty-response');
-    } catch(_){ setAiSummaryState(it, 'failed', 'api-request-error'); }
+      } else {
+        setAiSummaryState(it, 'failed', 'empty-response');
+        const pause = ++consecutiveErrors >= 2;
+        scheduleAiRetry(it, now().getTime(), { pause });
+        if (pause) break;
+      }
+    } catch(_){
+      setAiSummaryState(it, 'failed', 'api-request-error');
+      scheduleAiRetry(it, now().getTime(), { pause: true });
+      break;
+    }
   }
   console.log(`AI要点: 生成 ${made}件 / 試行 ${tried}件 / 破棄 ${dropped}件 / 保有 ${items.filter(i=>Array.isArray(i.aiSummary)).length}件`);
 }
@@ -1281,6 +1358,24 @@ async function main(){
 // require されたときは main() を走らせない。回帰テストが本物の関数を叩けるようにするため。
 // これが無いと、テスト側が同じ処理を書き写して検証することになり、
 // 本番を壊してもテストが通る（実際に RSS日付の3件がその状態だった）。
+// Replay only the existing summary queue. Do not change discovery timestamps,
+// notifications, RSS, or crawler freshness. Use the same per-run and per-item caps.
+async function summaryOnly(file = OUT, deps = {}){
+  const before = fs.readFileSync(file, 'utf8');
+  const store = JSON.parse(before);
+  if (!Array.isArray(store?.items)) throw Error('要約対象の items が不正です');
+  await aiSummarize(store.items, deps);
+  const after = JSON.stringify(store, null, 2);
+  if (after === before) return;
+  const tmp = file + '.' + process.pid + '.tmp';
+  try {
+    fs.writeFileSync(tmp, after, {encoding:'utf8', flag:'wx'});
+    if (fs.readFileSync(file, 'utf8') !== before) throw Error('巡回と重複したため要約の反映を中止しました');
+    fs.renameSync(tmp, file);
+  } finally {
+    try { fs.unlinkSync(tmp); } catch {}
+  }
+}
 async function deckOnly(){
   const store = JSON.parse(fs.readFileSync(OUT, 'utf8'));
   for(const item of store.items){
@@ -1306,10 +1401,11 @@ async function deckOnly(){
   }
 }
 if (require.main === module) {
-  if (process.argv.includes('--deck-only')) deckOnly().finally(closeBrowser);
+  if (process.argv.includes('--summary-only')) summaryOnly().finally(closeBrowser);
+  else if (process.argv.includes('--deck-only')) deckOnly().finally(closeBrowser);
   else main();
 }
 
 // RETRY_WAITS_MS はテストが待ち時間を詰めるために公開する（配列の中身を差し替えて使う）。
 // 本番で書き換えないこと。
-module.exports = { closeBrowser, isRotatingList, aiSumStale, aiSumKey, aiSummarize, ymdJst, ymdUtc, isoFromRSSDate, isNoise, isRegulatoryContext, titleClean, findDate, abs, parseRSS, parseHTML, parseFSA, discoverFsaMenus, fetchFedReg, SITES, WATCH_SITES, isOverseasItem, crawlSite, RETRY_WAITS_MS };
+module.exports = { summaryOnly, closeBrowser, isRotatingList, aiSumStale, aiSumKey, aiSummarize, ymdJst, ymdUtc, isoFromRSSDate, isNoise, isRegulatoryContext, titleClean, findDate, abs, parseRSS, parseHTML, parseFSA, discoverFsaMenus, fetchFedReg, SITES, WATCH_SITES, isOverseasItem, crawlSite, RETRY_WAITS_MS };
