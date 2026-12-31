@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T03:14:28.690Z",
+  "generatedAt": "2026-12-31T04:45:57.645Z",
   "items": [
     {
       "agency": "日本取引所グループ",
@@ -12,7 +12,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T03:15:12.801Z",
+      "aiSummaryAttemptedAt": "2026-12-31T04:46:49.372Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -40,7 +40,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T01:44:43.600Z",
+      "aiSummaryAttemptedAt": "2026-12-31T04:46:38.224Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -54,7 +54,7 @@
       "enriched": "2026-12-30T07:15:35.139Z",
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T01:44:48.072Z",
+      "aiSummaryAttemptedAt": "2026-12-31T04:46:44.002Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -68,7 +68,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T01:44:50.653Z",
+      "aiSummaryAttemptedAt": "2026-12-31T04:46:46.985Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -82,7 +82,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T03:15:09.807Z",
+      "aiSummaryAttemptedAt": "2026-12-31T04:46:47.470Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -96,7 +96,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T03:15:10.317Z",
+      "aiSummaryAttemptedAt": "2026-12-31T04:46:47.872Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -110,7 +110,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T03:15:14.263Z",
+      "aiSummaryAttemptedAt": "2026-12-31T04:46:51.055Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -124,7 +124,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T03:15:15.884Z",
+      "aiSummaryAttemptedAt": "2026-12-31T04:46:53.019Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -138,7 +138,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T03:15:16.488Z",
+      "aiSummaryAttemptedAt": "2026-12-31T04:46:53.590Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -152,7 +152,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T03:15:16.911Z",
+      "aiSummaryAttemptedAt": "2026-12-31T04:46:54.001Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -166,7 +166,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T03:15:17.634Z",
+      "aiSummaryAttemptedAt": "2026-12-31T04:46:54.826Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -306,7 +306,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T01:44:43.983Z",
+      "aiSummaryAttemptedAt": "2026-12-31T04:46:38.816Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -320,7 +320,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T01:44:44.155Z",
+      "aiSummaryAttemptedAt": "2026-12-31T04:46:39.539Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -334,7 +334,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T01:44:44.561Z",
+      "aiSummaryAttemptedAt": "2026-12-31T04:46:39.971Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -348,7 +348,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T01:44:45.028Z",
+      "aiSummaryAttemptedAt": "2026-12-31T04:46:40.413Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -376,7 +376,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "pending",
       "aiSummaryReason": "body-unavailable",
-      "aiSummaryAttemptedAt": "2026-12-31T01:44:46.083Z"
+      "aiSummaryAttemptedAt": "2026-12-31T04:46:41.495Z"
     },
     {
       "agency": "日本公認会計士協会",
@@ -389,7 +389,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "pending",
       "aiSummaryReason": "body-unavailable",
-      "aiSummaryAttemptedAt": "2026-12-31T03:15:10.727Z"
+      "aiSummaryAttemptedAt": "2026-12-31T04:46:48.264Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -402,7 +402,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T03:15:14.649Z",
+      "aiSummaryAttemptedAt": "2026-12-31T04:46:51.450Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -416,7 +416,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T03:15:15.318Z",
+      "aiSummaryAttemptedAt": "2026-12-31T04:46:52.280Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -430,7 +430,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T01:44:47.584Z",
+      "aiSummaryAttemptedAt": "2026-12-31T04:46:43.296Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -32622,6 +32622,12 @@
     "318AC0000000043": [],
     "fsa-privacy": [
       {
+        "title": "商品を買ったついでに「個人情報」を売り渡してませんか？──「加熱式タバコ」最新研究から見えてきたこと",
+        "url": "https://news.yahoo.co.jp/expert/articles/19ff3f08fc301f6f181287bf0975e4b14127a146",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "大林組、委託先の開発サーバから発注者氏名・施工場所住所が漏えい 2013年頃の情報も",
         "url": "https://news.yahoo.co.jp/articles/f04b60af1eab8246750e82b9d1d8ddf500f5d29e",
         "source": "Yahoo",
@@ -32648,18 +32654,18 @@
       {
         "title": "運転免許情報の不正流用、福島県警も 警備と組織犯罪対策部門へ横流し 失効免許証情報は、警察内部でも捜査への必要性などが認められなければ、個人情報保護法で共有が禁止されている。 警察庁によると、警備、組対両部門で確認さ",
         "url": "https://news.yahoo.co.jp/articles/89ee53ec60e26b8831afa3e21fd9849c8fb57b95",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "0:44青森県 個人情報記載の書類を紛失 対象者に謝罪",
-        "url": "https://news.yahoo.co.jp/articles/f68422f5d2d161f99eaf0667e0f8797b6d8cc79d",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "415AC0000000057": [
       {
+        "title": "商品を買ったついでに「個人情報」を売り渡してませんか？──「加熱式タバコ」最新研究から見えてきたこと",
+        "url": "https://news.yahoo.co.jp/expert/articles/19ff3f08fc301f6f181287bf0975e4b14127a146",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "大林組、委託先の開発サーバから発注者氏名・施工場所住所が漏えい 2013年頃の情報も",
         "url": "https://news.yahoo.co.jp/articles/f04b60af1eab8246750e82b9d1d8ddf500f5d29e",
         "source": "Yahoo",
@@ -32686,18 +32692,18 @@
       {
         "title": "運転免許情報の不正流用、福島県警も 警備と組織犯罪対策部門へ横流し 失効免許証情報は、警察内部でも捜査への必要性などが認められなければ、個人情報保護法で共有が禁止されている。 警察庁によると、警備、組対両部門で確認さ",
         "url": "https://news.yahoo.co.jp/articles/89ee53ec60e26b8831afa3e21fd9849c8fb57b95",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "0:44青森県 個人情報記載の書類を紛失 対象者に謝罪",
-        "url": "https://news.yahoo.co.jp/articles/f68422f5d2d161f99eaf0667e0f8797b6d8cc79d",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "415CO0000000507": [
       {
+        "title": "商品を買ったついでに「個人情報」を売り渡してませんか？──「加熱式タバコ」最新研究から見えてきたこと",
+        "url": "https://news.yahoo.co.jp/expert/articles/19ff3f08fc301f6f181287bf0975e4b14127a146",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "大林組、委託先の開発サーバから発注者氏名・施工場所住所が漏えい 2013年頃の情報も",
         "url": "https://news.yahoo.co.jp/articles/f04b60af1eab8246750e82b9d1d8ddf500f5d29e",
         "source": "Yahoo",
@@ -32724,18 +32730,18 @@
       {
         "title": "運転免許情報の不正流用、福島県警も 警備と組織犯罪対策部門へ横流し 失効免許証情報は、警察内部でも捜査への必要性などが認められなければ、個人情報保護法で共有が禁止されている。 警察庁によると、警備、組対両部門で確認さ",
         "url": "https://news.yahoo.co.jp/articles/89ee53ec60e26b8831afa3e21fd9849c8fb57b95",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "0:44青森県 個人情報記載の書類を紛失 対象者に謝罪",
-        "url": "https://news.yahoo.co.jp/articles/f68422f5d2d161f99eaf0667e0f8797b6d8cc79d",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "428M60020000003": [
       {
+        "title": "商品を買ったついでに「個人情報」を売り渡してませんか？──「加熱式タバコ」最新研究から見えてきたこと",
+        "url": "https://news.yahoo.co.jp/expert/articles/19ff3f08fc301f6f181287bf0975e4b14127a146",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "大林組、委託先の開発サーバから発注者氏名・施工場所住所が漏えい 2013年頃の情報も",
         "url": "https://news.yahoo.co.jp/articles/f04b60af1eab8246750e82b9d1d8ddf500f5d29e",
         "source": "Yahoo",
@@ -32762,12 +32768,6 @@
       {
         "title": "運転免許情報の不正流用、福島県警も 警備と組織犯罪対策部門へ横流し 失効免許証情報は、警察内部でも捜査への必要性などが認められなければ、個人情報保護法で共有が禁止されている。 警察庁によると、警備、組対両部門で確認さ",
         "url": "https://news.yahoo.co.jp/articles/89ee53ec60e26b8831afa3e21fd9849c8fb57b95",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "0:44青森県 個人情報記載の書類を紛失 対象者に謝罪",
-        "url": "https://news.yahoo.co.jp/articles/f68422f5d2d161f99eaf0667e0f8797b6d8cc79d",
         "source": "Yahoo",
         "date": ""
       }
