@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:43:50.877Z",
+  "generatedAt": "2026-12-31T03:14:28.690Z",
   "items": [
     {
       "agency": "日本取引所グループ",
@@ -12,7 +12,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T00:00:24.215Z",
+      "aiSummaryAttemptedAt": "2026-12-31T03:15:12.801Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -26,7 +26,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T01:44:37.660Z",
+      "aiSummaryAttemptedAt": "2026-12-31T03:15:18.538Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -82,7 +82,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T00:00:21.946Z",
+      "aiSummaryAttemptedAt": "2026-12-31T03:15:09.807Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -96,7 +96,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T00:00:22.249Z",
+      "aiSummaryAttemptedAt": "2026-12-31T03:15:10.317Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -110,7 +110,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T00:00:25.918Z",
+      "aiSummaryAttemptedAt": "2026-12-31T03:15:14.263Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -124,7 +124,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T00:00:27.763Z",
+      "aiSummaryAttemptedAt": "2026-12-31T03:15:15.884Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -138,7 +138,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T00:00:28.260Z",
+      "aiSummaryAttemptedAt": "2026-12-31T03:15:16.488Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -152,7 +152,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T01:44:35.414Z",
+      "aiSummaryAttemptedAt": "2026-12-31T03:15:16.911Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -166,7 +166,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T01:44:36.469Z",
+      "aiSummaryAttemptedAt": "2026-12-31T03:15:17.634Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -180,7 +180,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T01:44:36.884Z",
+      "aiSummaryAttemptedAt": "2026-12-31T03:15:18.029Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -194,7 +194,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T01:44:38.054Z",
+      "aiSummaryAttemptedAt": "2026-12-31T03:15:18.927Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -208,7 +208,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T01:44:39.171Z",
+      "aiSummaryAttemptedAt": "2026-12-31T03:15:19.952Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -236,7 +236,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T01:44:40.195Z",
+      "aiSummaryAttemptedAt": "2026-12-31T03:15:20.959Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -250,7 +250,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T01:44:40.878Z",
+      "aiSummaryAttemptedAt": "2026-12-31T03:15:21.432Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -278,7 +278,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T01:44:41.879Z",
+      "aiSummaryAttemptedAt": "2026-12-31T03:15:22.210Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -292,7 +292,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T01:44:42.618Z",
+      "aiSummaryAttemptedAt": "2026-12-31T03:15:22.737Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -362,7 +362,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T01:44:43.109Z",
+      "aiSummaryAttemptedAt": "2026-12-31T03:15:23.768Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -389,7 +389,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "pending",
       "aiSummaryReason": "body-unavailable",
-      "aiSummaryAttemptedAt": "2026-12-31T00:00:22.641Z"
+      "aiSummaryAttemptedAt": "2026-12-31T03:15:10.727Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -402,7 +402,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T00:00:26.330Z",
+      "aiSummaryAttemptedAt": "2026-12-31T03:15:14.649Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -416,7 +416,7 @@
       "enrichV": 3,
       "aiSummaryStatus": "failed",
       "aiSummaryReason": "api-http-error",
-      "aiSummaryAttemptedAt": "2026-12-31T00:00:27.149Z",
+      "aiSummaryAttemptedAt": "2026-12-31T03:15:15.318Z",
       "aiSummaryHttpStatus": 502
     },
     {
@@ -33211,6 +33211,12 @@
     ],
     "429M60000002007": [
       {
+        "title": "SBIが暗号資産交換業者を買収、野村は子会社売却へ──編集長が選ぶ2026年の10大ニュース",
+        "url": "https://news.yahoo.co.jp/articles/1fe9a7b8d288f6b0d8eea7f393e275d974e2679a",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "AI投資額は仮想通貨の「22倍」に急増、a16zらVCが戦略転換する理由",
         "url": "https://news.yahoo.co.jp/articles/77cd5686e5ae2f1b7d887cfdf63983c8a9d5451f",
         "source": "Yahoo",
@@ -33237,18 +33243,18 @@
       {
         "title": "JBA、2027年度の暗号資産税制改正要望を政府に提出",
         "url": "https://news.yahoo.co.jp/articles/c7257089ff1c15476c33d5a8f76bffa584582d30",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ビットコインETF実現に何が足りない？ 東京金融取引所が先物市場を検討するワケ 暗号資産を金融商品取引法の規制対象とする法改正が成立し、国内でも暗号資産ETF（上場投資信託）への期待が高まっている。ただ、運用会社が商品を組成・",
-        "url": "https://news.yahoo.co.jp/articles/3943bed571adf12e7daf995cc536cd5a87127f31",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-16": [
       {
+        "title": "SBIが暗号資産交換業者を買収、野村は子会社売却へ──編集長が選ぶ2026年の10大ニュース",
+        "url": "https://news.yahoo.co.jp/articles/1fe9a7b8d288f6b0d8eea7f393e275d974e2679a",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "AI投資額は仮想通貨の「22倍」に急増、a16zらVCが戦略転換する理由",
         "url": "https://news.yahoo.co.jp/articles/77cd5686e5ae2f1b7d887cfdf63983c8a9d5451f",
         "source": "Yahoo",
@@ -33275,12 +33281,6 @@
       {
         "title": "JBA、2027年度の暗号資産税制改正要望を政府に提出",
         "url": "https://news.yahoo.co.jp/articles/c7257089ff1c15476c33d5a8f76bffa584582d30",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "ビットコインETF実現に何が足りない？ 東京金融取引所が先物市場を検討するワケ 暗号資産を金融商品取引法の規制対象とする法改正が成立し、国内でも暗号資産ETF（上場投資信託）への期待が高まっている。ただ、運用会社が商品を組成・",
-        "url": "https://news.yahoo.co.jp/articles/3943bed571adf12e7daf995cc536cd5a87127f31",
         "source": "Yahoo",
         "date": ""
       }
