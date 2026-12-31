@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T19:08:48.614Z",
+  "generatedAt": "2026-12-31T20:53:54.357Z",
   "items": [
     {
       "agency": "JVCEA",
@@ -622,7 +622,9 @@
       "enrichV": 3,
       "aiSummaryStatus": "pending",
       "aiSummaryReason": "body-unavailable",
-      "aiSummaryAttemptedAt": "2026-12-31T19:09:34.197Z"
+      "aiSummaryAttemptedAt": "2026-12-31T20:54:33.246Z",
+      "aiSummaryAttempts": 2,
+      "aiSummaryRetryAt": "2026-12-31T22:54:34.385Z"
     },
     {
       "agency": "日本公認会計士協会",
@@ -635,7 +637,9 @@
       "enrichV": 3,
       "aiSummaryStatus": "pending",
       "aiSummaryReason": "body-unavailable",
-      "aiSummaryAttemptedAt": "2026-12-31T19:09:38.397Z"
+      "aiSummaryAttemptedAt": "2026-12-31T20:54:34.385Z",
+      "aiSummaryAttempts": 2,
+      "aiSummaryRetryAt": "2026-12-31T22:54:35.778Z"
     },
     {
       "agency": "日本取引所グループ",
@@ -32863,12 +32867,6 @@
         "date": ""
       },
       {
-        "title": "金融庁AIサイバー対策の「7つの重点領域」、金融機関がまず着手すべきこと 金融庁が2026年12月15日に公表した「AI時代における金融機関等のサイバーセキュリティ対策の高度化」レポートは、中長期的な高度化に向けた7つの",
-        "url": "https://news.yahoo.co.jp/articles/8a0d10022c6ff84228c7c3ab0e739cc2559ea5e7",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
         "title": "攻撃と防御の時間差をどう埋めるか--OpenAI「Daybreak」と官民・現場の戦略 OpenAI Japanが12月に都内で開催したサイバーセキュリティイベント「Intelligence at Work：Cyber Tokyo 2",
         "url": "https://news.yahoo.co.jp/articles/9ee295edb16b8120026182328c84f1293fd4735e",
         "source": "Yahoo",
@@ -32889,6 +32887,12 @@
       {
         "title": "3:39身代金約80億円の要求も 上場企業の個人情報漏えい延べ3.5億件 2026年は情報セキュリティの転換点になるか",
         "url": "https://news.yahoo.co.jp/articles/d0ce191721a011e16564728f8357e93c94a20b73",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "「AIの悪用が広がるほど儲かる株」は本当か？ サイバー株急騰の裏で専門家が教える“テーマ株の降り方”(藤村哲也 投資助言業)",
+        "url": "https://news.yahoo.co.jp/articles/217344576424351268dc51314ae1f2b0ecf9cfa3",
         "source": "Yahoo",
         "date": ""
       }
