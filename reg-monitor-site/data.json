@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T20:53:54.357Z",
+  "generatedAt": "2026-12-31T22:10:49.787Z",
   "items": [
     {
       "agency": "JVCEA",
@@ -33415,6 +33415,12 @@
     ],
     "421AC0000000059": [
       {
+        "title": "3メガバンク共同のステーブルコインで証券決済へ──三井住友FG、暗号資産ETFも準備",
+        "url": "https://news.yahoo.co.jp/articles/38efe8ddd4daa2795a4612d5c151f2c3ad8bf351",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "金融庁、暗号資産デリバティブ取引の証拠金利子に係る非課税措置の拡充について説明",
         "url": "https://news.yahoo.co.jp/articles/e869de069f08955137a3d0e5dafa5d7387239c94",
         "source": "Yahoo",
@@ -33441,18 +33447,18 @@
       {
         "title": "SBIらの円建てステーブルコイン「JPYSC」、来年1/6から外部ウォレットとの入出庫に対応へ",
         "url": "https://news.yahoo.co.jp/articles/96e350077fd9ce6126ba11d45213f3dbe5d48989",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "東京金融取引所ら3社、暗号資産デリバティブの共同検討でMOU締結",
-        "url": "https://news.yahoo.co.jp/articles/7307ca7faa1285798c23d85fa5ca36bcd44507bb",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "422CO0000000019": [
       {
+        "title": "3メガバンク共同のステーブルコインで証券決済へ──三井住友FG、暗号資産ETFも準備",
+        "url": "https://news.yahoo.co.jp/articles/38efe8ddd4daa2795a4612d5c151f2c3ad8bf351",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "金融庁、暗号資産デリバティブ取引の証拠金利子に係る非課税措置の拡充について説明",
         "url": "https://news.yahoo.co.jp/articles/e869de069f08955137a3d0e5dafa5d7387239c94",
         "source": "Yahoo",
@@ -33481,15 +33487,21 @@
         "url": "https://news.yahoo.co.jp/articles/96e350077fd9ce6126ba11d45213f3dbe5d48989",
         "source": "Yahoo",
         "date": ""
-      },
-      {
-        "title": "東京金融取引所ら3社、暗号資産デリバティブの共同検討でMOU締結",
-        "url": "https://news.yahoo.co.jp/articles/7307ca7faa1285798c23d85fa5ca36bcd44507bb",
-        "source": "Yahoo",
-        "date": ""
       }
     ],
     "429M60000002007": [
+      {
+        "title": "日本国債のトークン化で海外投資家の利便性向上へ──みずほの2027年戦略",
+        "url": "https://news.yahoo.co.jp/articles/2949f833e0c3c2f7985ab650daad17611dee260a",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "3メガバンク共同のステーブルコインで証券決済へ──三井住友FG、暗号資産ETFも準備",
+        "url": "https://news.yahoo.co.jp/articles/38efe8ddd4daa2795a4612d5c151f2c3ad8bf351",
+        "source": "Yahoo",
+        "date": ""
+      },
       {
         "title": "SBIが暗号資産交換業者を買収、野村は子会社売却へ──編集長が選ぶ2026年の10大ニュース",
         "url": "https://news.yahoo.co.jp/articles/1fe9a7b8d288f6b0d8eea7f393e275d974e2679a",
@@ -33511,24 +33523,24 @@
       {
         "title": "ネイバーの暗号資産取引所買収、韓国公取委が阻止 競争阻害を懸念",
         "url": "https://news.yahoo.co.jp/articles/36bad2e9dcd820b463e9af6d2fc643d18e4e1614",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "SBIグループ、「JPYSC」で中古建機1300万円の決済を実証。引渡記録NFTも活用",
-        "url": "https://news.yahoo.co.jp/articles/ca4808e30b7f1ae9447e6da9f5df610c8e3a3adf",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "JBA、2027年度の暗号資産税制改正要望を政府に提出",
-        "url": "https://news.yahoo.co.jp/articles/c7257089ff1c15476c33d5a8f76bffa584582d30",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-16": [
       {
+        "title": "日本国債のトークン化で海外投資家の利便性向上へ──みずほの2027年戦略",
+        "url": "https://news.yahoo.co.jp/articles/2949f833e0c3c2f7985ab650daad17611dee260a",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
+        "title": "3メガバンク共同のステーブルコインで証券決済へ──三井住友FG、暗号資産ETFも準備",
+        "url": "https://news.yahoo.co.jp/articles/38efe8ddd4daa2795a4612d5c151f2c3ad8bf351",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "SBIが暗号資産交換業者を買収、野村は子会社売却へ──編集長が選ぶ2026年の10大ニュース",
         "url": "https://news.yahoo.co.jp/articles/1fe9a7b8d288f6b0d8eea7f393e275d974e2679a",
         "source": "Yahoo",
@@ -33549,18 +33561,6 @@
       {
         "title": "ネイバーの暗号資産取引所買収、韓国公取委が阻止 競争阻害を懸念",
         "url": "https://news.yahoo.co.jp/articles/36bad2e9dcd820b463e9af6d2fc643d18e4e1614",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "SBIグループ、「JPYSC」で中古建機1300万円の決済を実証。引渡記録NFTも活用",
-        "url": "https://news.yahoo.co.jp/articles/ca4808e30b7f1ae9447e6da9f5df610c8e3a3adf",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "JBA、2027年度の暗号資産税制改正要望を政府に提出",
-        "url": "https://news.yahoo.co.jp/articles/c7257089ff1c15476c33d5a8f76bffa584582d30",
         "source": "Yahoo",
         "date": ""
       }
@@ -33683,6 +33683,12 @@
     ],
     "505M60000002048": [
       {
+        "title": "3メガバンク共同のステーブルコインで証券決済へ──三井住友FG、暗号資産ETFも準備",
+        "url": "https://news.yahoo.co.jp/articles/38efe8ddd4daa2795a4612d5c151f2c3ad8bf351",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "ステーブルコイン、米国では約3割が保有経験、日本は約4％──認知度にも大きな差",
         "url": "https://news.yahoo.co.jp/articles/5e01ca23b15f3a358d3821c846240dfb020c68d2",
         "source": "Yahoo",
@@ -33709,18 +33715,18 @@
       {
         "title": "コンビニで20秒は長すぎる──ステーブルコイン決済普及への道【NIKKEI・NADAデジタルアセットカンファレンス2026】",
         "url": "https://news.yahoo.co.jp/articles/fcaa012c2599313173330f02a9b01d44e07400c4",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "残高325億円の円建てステーブルコインJPYSC、1月6日に外部ウォレットとの入出庫を解禁 SBIホールディングスなど5社は12月25日、国内初の信託型円建てステーブルコイン「JPYSC」を2027年1月6日からパブリックチェーン上で流通させ",
-        "url": "https://news.yahoo.co.jp/articles/c35089ed887d092da4b14a807390604c0154ae13",
         "source": "Yahoo",
         "date": ""
       }
     ],
     "fsa-guide-17": [
       {
+        "title": "3メガバンク共同のステーブルコインで証券決済へ──三井住友FG、暗号資産ETFも準備",
+        "url": "https://news.yahoo.co.jp/articles/38efe8ddd4daa2795a4612d5c151f2c3ad8bf351",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "ステーブルコイン、米国では約3割が保有経験、日本は約4％──認知度にも大きな差",
         "url": "https://news.yahoo.co.jp/articles/5e01ca23b15f3a358d3821c846240dfb020c68d2",
         "source": "Yahoo",
@@ -33747,12 +33753,6 @@
       {
         "title": "コンビニで20秒は長すぎる──ステーブルコイン決済普及への道【NIKKEI・NADAデジタルアセットカンファレンス2026】",
         "url": "https://news.yahoo.co.jp/articles/fcaa012c2599313173330f02a9b01d44e07400c4",
-        "source": "Yahoo",
-        "date": ""
-      },
-      {
-        "title": "残高325億円の円建てステーブルコインJPYSC、1月6日に外部ウォレットとの入出庫を解禁 SBIホールディングスなど5社は12月25日、国内初の信託型円建てステーブルコイン「JPYSC」を2027年1月6日からパブリックチェーン上で流通させ",
-        "url": "https://news.yahoo.co.jp/articles/c35089ed887d092da4b14a807390604c0154ae13",
         "source": "Yahoo",
         "date": ""
       }
