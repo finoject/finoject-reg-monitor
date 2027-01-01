@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:11:54.651Z",
+  "generatedAt": "2027-01-01T04:56:21.191Z",
   "items": [
     {
       "agency": "日本証券業協会",
@@ -645,9 +645,9 @@
       "enrichV": 3,
       "aiSummaryStatus": "pending",
       "aiSummaryReason": "body-unavailable",
-      "aiSummaryAttemptedAt": "2026-12-31T23:55:24.882Z",
-      "aiSummaryAttempts": 3,
-      "aiSummaryRetryAt": "2027-01-01T03:55:26.409Z"
+      "aiSummaryAttemptedAt": "2027-01-01T04:56:58.676Z",
+      "aiSummaryAttempts": 4,
+      "aiSummaryRetryAt": "2027-01-01T12:56:59.499Z"
     },
     {
       "agency": "日本公認会計士協会",
@@ -660,9 +660,9 @@
       "enrichV": 3,
       "aiSummaryStatus": "pending",
       "aiSummaryReason": "body-unavailable",
-      "aiSummaryAttemptedAt": "2026-12-31T23:55:26.409Z",
-      "aiSummaryAttempts": 3,
-      "aiSummaryRetryAt": "2027-01-01T03:55:27.705Z"
+      "aiSummaryAttemptedAt": "2027-01-01T04:56:59.499Z",
+      "aiSummaryAttempts": 4,
+      "aiSummaryRetryAt": "2027-01-01T12:57:00.656Z"
     },
     {
       "agency": "日本取引所グループ",
