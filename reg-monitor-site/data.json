@@ -1,6 +1,29 @@
 {
-  "generatedAt": "2026-12-31T23:54:44.225Z",
+  "generatedAt": "2027-01-01T01:25:24.884Z",
   "items": [
+    {
+      "agency": "日本証券業協会",
+      "title": "令和９年 新年のご挨拶を掲載しました",
+      "url": "https://www.jsda.or.jp/houdou/danwa/index.html",
+      "date": "2027-01-01",
+      "detectedAt": "2027-01-01T01:25:24.884Z",
+      "enrichV": 3,
+      "updated": true,
+      "enriched": "2027-01-01T01:25:54.894Z",
+      "aiSummaryStatus": "available",
+      "aiSummaryReason": "generated",
+      "aiSummaryAttemptedAt": "2027-01-01T01:26:06.482Z",
+      "aiSummary": [
+        "令和9年度与党税制改正大綱でNISA制度のつみたて投資枠対象ETF要件整備、店頭デリバティブ証拠金利子非課税措置延長、リート登録免許税軽減措置延長が実現。",
+        "証券業協会・資産運用業協会等は今回措置されなかったNISA非課税保有限度額復活・上場株式相続税評価見直し・デリバティブ損益通算範囲拡大について引き続き実現を目指す。",
+        "令和7年度大綱では確定拠出年金拠出限度額引上げ、NISA利便性向上（ETF最低取引単位見直し・金融機関変更時即日買付等）、上場株式相続税物納要件見直しが実現。"
+      ],
+      "aiSumV": 3,
+      "aiSumFor": "令和９年 新年のご挨拶を掲載しました|2027-01-01",
+      "aiSummarySources": [
+        "https://www.jsda.or.jp/houdou/danwa/index.html"
+      ]
+    },
     {
       "agency": "JVCEA",
       "title": "2027年 年頭所感",
@@ -2809,25 +2832,6 @@
       ],
       "aiSumV": 3,
       "aiSumFor": "（論文）金融研究所DPS：グローバル・バリュー・チェーンにおける供給ショックとインフレ圧力：ネットワーク中心性の役割|2026-12-21",
-      "aiSummaryStatus": "available",
-      "aiSummaryReason": "summary-present"
-    },
-    {
-      "agency": "日本証券業協会",
-      "title": "令和９年度与党税制改正大綱に係る会長談話を掲載しました",
-      "url": "https://www.jsda.or.jp/houdou/danwa/index.html",
-      "date": "2026-12-21",
-      "detectedAt": "2026-12-21T00:32:39.734Z",
-      "enrichV": 3,
-      "updated": true,
-      "enriched": "2026-12-23T02:54:15.999Z",
-      "aiSummary": [
-        "NISA制度のつみたて投資枠対象ETF要件整備、店頭デリバティブ証拠金利子非課税措置延長、リート登録免許税軽減延長が令和9年度与党税制改正大綱に盛り込まれた。",
-        "証券・投資信託関係事業者は実現された措置に対応するとともに、当年中のNISA非課税保有限度額復活等の未実現課題について関係各方面への働きかけを継続すべき。",
-        "令和9年度与党税制改正大綱は2026年12月に自由民主党及び日本維新の会で取りまとめられ、証券業協会等が歓迎表明した2026年12月21日付。"
-      ],
-      "aiSumV": 3,
-      "aiSumFor": "令和９年度与党税制改正大綱に係る会長談話を掲載しました|2026-12-21",
       "aiSummaryStatus": "available",
       "aiSummaryReason": "summary-present"
     },
@@ -33643,6 +33647,12 @@
     ],
     "422M60000002003": [
       {
+        "title": "食事券付きの福袋を購入！ 実は有効期限が「6ヶ月以内」の商品券は、お店が倒産したときにお金が戻ってこないリスクがあるって本当？",
+        "url": "https://news.yahoo.co.jp/articles/e3aef299a14c956b52fefa078bedbb38a0ae30bf",
+        "source": "Yahoo",
+        "date": ""
+      },
+      {
         "title": "昔の商品券、発行をやめた会社は残高を払い戻す決まり。申し出の期間は60日以上、金融庁が10月15日に一覧を更新",
         "url": "https://news.yahoo.co.jp/articles/e3ac8d98db4e39c973c44458918ec654b054b9e6",
         "source": "Yahoo",
@@ -33662,6 +33672,12 @@
       }
     ],
     "fsa-guide-05": [
+      {
+        "title": "食事券付きの福袋を購入！ 実は有効期限が「6ヶ月以内」の商品券は、お店が倒産したときにお金が戻ってこないリスクがあるって本当？",
+        "url": "https://news.yahoo.co.jp/articles/e3aef299a14c956b52fefa078bedbb38a0ae30bf",
+        "source": "Yahoo",
+        "date": ""
+      },
       {
         "title": "昔の商品券、発行をやめた会社は残高を払い戻す決まり。申し出の期間は60日以上、金融庁が10月15日に一覧を更新",
         "url": "https://news.yahoo.co.jp/articles/e3ac8d98db4e39c973c44458918ec654b054b9e6",
